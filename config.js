@@ -18,7 +18,7 @@ export const config = {
 
   BOT_NAME:
     process.env.BOT_NAME ||
-    "𓉳 𝐏𝐫𝐢𝐧𝐜𝐞 🥀",
+    "୨୧ ♡ Princess Bot ♡ ୨୧",
 
   PREFIX:
     process.env.PREFIX ||
