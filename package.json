@@ -1,0 +1,20 @@
+{
+  "name": "prince-whatsapp-bot",
+  "version": "3.0.0",
+  "description": "𓉳 𝐏𝐫𝐢𝐧𝐜𝐞 🥀 — WhatsApp Multi-Device Bot",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "postinstall": "node scripts/patch-baileys-group-status.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "latest",
+    "pino": "^9.0.0",
+    "sharp": "^0.34.2",
+    "ffmpeg-static": "^5.2.0"
+  }
+}
