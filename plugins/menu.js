@@ -3,11 +3,11 @@ import { settings, saveSettings } from "../lib/database.js";
 import { config } from "../config.js";
 
 const FULL_MENU = String.raw`𓉳
-𝐓𝐇𝐄 𝐑𝐎𝐘𝐀𝐋 𝐄𝐌𝐏𝐈𝐑𝐄
-{{BOTNAME}} 🥀
+୨୧ ♡ 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐁𝐎𝐓 ♡ ୨୧
+{{BOTNAME}} 🎀
 ━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-╭━━━〔 ♛ 𝐁𝐎𝐓 𝐈𝐍𝐅𝐎𝐑𝐌𝐀𝐓𝐈𝐎𝐍 ☠️〕━━━╮
+╭━━━〔 ♡ 𝐁𝐎𝐓 𝐈𝐍𝐅𝐎𝐑𝐌𝐀𝐓𝐈𝐎𝐍 🎀〕━━━╮
 ┃
 ┃ ♛ 𝐕𝐄𝐑𝐒𝐈𝐎𝐍   »  {{VERSION}}
 ┃ ♛ 𝐎𝐖𝐍𝐄𝐑     »  {{OWNER}} 🌟
@@ -20,13 +20,13 @@ const FULL_MENU = String.raw`𓉳
 ┃ ♛ 𝐇𝐎𝐒𝐓      »  {{HOST}}
 ┃ ♛ 𝐏𝐋𝐀𝐓𝐅𝐎𝐑𝐌  »  {{PLATFORM}}
 ┃
-┃ ♛ ᴘʀᴏᴅᴜᴄᴛ ᴏꜰ 𓉳 {{BOTNAME}} 🥀
+┃ ♛ ᴘʀᴏᴅᴜᴄᴛ ᴏꜰ 𓉳 {{BOTNAME}} ♡
 
 ╰━━━━━━━━━━━━━━━━━━━━━━━━━━╯
 
-🔥𖤍 𝐓𝐇𝐄 𝐂𝐎𝐌𝐌𝐀𝐍𝐃 𝐀𝐑𝐂𝐇𝐈𝐕𝐄 𖤍🔥
+♡・𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐂𝐎𝐌𝐌𝐀𝐍𝐃 𝐀𝐑𝐂𝐇𝐈𝐕𝐄・♡
 
-ᴘᴏᴡᴇʀ • ᴄᴏɴᴛʀᴏʟ • ɪɴᴛᴇʟʟɪɢᴇɴᴄᴇ
+୨୧ ᴄᴜᴛᴇ • ᴘᴏᴡᴇʀ • ᴄᴏɴᴛʀᴏʟ ୨୧
 
 ╭━━〔 ♛ 𝐌𝐄𝐃𝐈𝐀 🧳〕━━╮
 ┃ ♛ .sticker
@@ -67,7 +67,7 @@ const FULL_MENU = String.raw`𓉳
 ┃ ♛ .album
 ╰━━━━━━━━━━━━━━━━━━━━━━╯
 
-╭━━〔 ♛ 𝐎𝐖𝐍𝐄𝐑 🪦〕━━╮
+╭━━〔 ♛ 𝐎𝐖𝐍𝐄𝐑 💗〕━━╮
 ┃ ♛ .owner
 ┃ ♛ .ping
 ┃ ♛ .runtime
@@ -115,7 +115,7 @@ const FULL_MENU = String.raw`𓉳
 ┃ ♛ .mbsearch
 ╰━━━━━━━━━━━━━━━━━━╯
 
-╭━━〔 ♛ 𝐒𝐄𝐓𝐓𝐈𝐍𝐆𝐒 🧑‍🔧〕━━╮
+╭━━〔 ♛ 𝐒𝐄𝐓𝐓𝐈𝐍𝐆𝐒 🎀〕━━╮
 ┃ ♛ .setprefix
 ┃ ♛ .public
 ┃ ♛ .private
@@ -197,7 +197,7 @@ const FULL_MENU = String.raw`𓉳
 ┃ ♛ .contact
 ╰━━━━━━━━━━━━━━━━━━━━━━━━━━╯
 
-╭━━〔 ♛ 𝐏𝐑𝐎𝐓𝐄𝐂𝐓𝐈𝐎𝐍 ⚓ 〕━━╮
+╭━━〔 ♛ 𝐏𝐑𝐎𝐓𝐄𝐂𝐓𝐈𝐎𝐍 🛡️ 〕━━╮
 ┃ ♛ .antilink
 ┃ ♛ .antifwd
 ┃ ♛ .antibot
