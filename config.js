@@ -11,7 +11,7 @@ const PHONE_NUMBER =
 const OWNER_NUMBER =
   (
     process.env.OWNER_NUMBER ||
-    "2347053098253"
+    ""
   ).replace(/[^0-9]/g, "");
 
 export const config = {
