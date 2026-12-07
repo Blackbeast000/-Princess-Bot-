@@ -5,14 +5,14 @@ registerCommand(
   {
     name: "owner",
     category: "general",
-    description: "Show the official Prince bot owner"
+    description: "Show the official Princess bot owner"
   },
   async ({ sock, message }) => {
     const ownerNumber = String(config.OWNER_NUMBER || "2347053098253").replace(/[^0-9]/g, "");
 
     const text = `╭━━〔 ♛ 𝐏𝐑𝐈𝐍𝐂𝐄 〕━━╮
            🛸Bot owner
-🪼 Name: Prince Bot Owner
+🪼 Name: Princess Bot Owner
 📱 Number: ${ownerNumber}
 💎 Status: Official Owner
 
