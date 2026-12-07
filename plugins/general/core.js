@@ -161,7 +161,7 @@ registerCommand(
   {
     name: "version",
     category: "general",
-    description: "Show Black Beast version"
+    description: "Show Princess Bot version"
   },
 
   async ({
@@ -172,7 +172,7 @@ registerCommand(
     await reply(
       sock,
       message,
-      `🪼 Black Beast MD v${config.VERSION}`
+      `🪼 Princess Bot MD v${config.VERSION}`
     );
   }
 );
@@ -368,7 +368,7 @@ registerCommand(
       sock,
       message,
 
-`📊 *BLACK BEAST STATS*
+`📊 *Princess Bot STATS*
 
 🧩 Commands: ${getCommands().length}
 ⏱️ Uptime: ${Math.floor(process.uptime())} sec
