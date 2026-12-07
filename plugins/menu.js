@@ -848,7 +848,7 @@ registerCommand({
 │       💒 𝐑𝐔𝐋𝐄 𝐘𝐎𝐔𝐑 𝐖𝐎𝐑𝐋𝐃 💒
 │
 ╰━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╯`;
-  await sendMenu(sock, message, shortMenu.replace(/\{\{BOTNAME\}\}/g, settings.botName || config.BOT_NAME || "Black Beast"));
+  await sendMenu(sock, message, shortMenu.replace(/\{\{BOTNAME\}\}/g, settings.botName || config.BOT_NAME || "Princess Bot"));
 });
 
 registerCommand({
