@@ -281,7 +281,7 @@ registerCommand(
     await reply(
       sock,
       message,
-      "Yes, Your Majesty 🤭\n\n🪻 𝐏𝐑𝐎𝐅𝐈𝐋𝐄 𝐀𝐁𝐎𝐔𝐓 𝐔𝐏𝐃𝐀𝐓𝐄 𝐑𝐄𝐐𝐔𝐄𝐒𝐓𝐄𝐃 !"
+      "A new little description for your Princess 💌\n\n╭━━〔 🦋 ʙɪᴏ ᴜᴘᴅᴀᴛᴇᴅ 〕━━╮\n│ 💗 Bio : "+bio+"\n│ 🧺 Status : Saved\n╰━━━━━━━━━━━━━━━━━━━━╯"
     );
   }
 );
@@ -327,7 +327,7 @@ registerCommand(
     await reply(
       sock,
       message,
-      "🛡️ 𝐔𝐒𝐄𝐑 𝐁𝐋𝐎𝐂𝐊𝐄𝐃 !"
+      "That contact has been blocked 🚫\n\n╭━━〔 💌 ᴄᴏɴᴛᴀᴄᴛ ʙʟᴏᴄᴋᴇᴅ 〕━━╮\n│ 👒 Number : "+normalizeNumber(target)+"\n│ 🧺 Status : Blocked\n╰━━━━━━━━━━━━━━━━━━━━╯"
     );
   }
 );
@@ -373,7 +373,7 @@ registerCommand(
     await reply(
       sock,
       message,
-      "🎀 𝐔𝐒𝐄𝐑 𝐔𝐍𝐁𝐋𝐎𝐂𝐊𝐄𝐃 !"
+      "The contact has been welcomed back 💗\n\n╭━━〔 🦋 ᴄᴏɴᴛᴀᴄᴛ ᴜɴʙʟᴏᴄᴋᴇᴅ 〕━━╮\n│ 💌 Number : "+normalizeNumber(target)+"\n│ 🎀 Status : Unblocked\n╰━━━━━━━━━━━━━━━━━━━━╯"
     );
   }
 );
@@ -499,7 +499,7 @@ function addToggle(
         sock,
         message,
 
-        `${label}: *${value.toUpperCase()}*`
+        `${name==="autoread"?"Message reading settings updated 💌":name==="autotyping"?"A little typing magic has been updated 🤭":"Recording presence settings updated 💗"}\n\n╭━━〔 ${name==="autoread"?"👀 ᴀᴜᴛᴏ ʀᴇᴀᴅ":name==="autotyping"?"🎀 ᴀᴜᴛᴏ ᴛʏᴘɪɴɢ":"🎙️ ᴀᴜᴛᴏ ʀᴇᴄᴏʀᴅɪɴɢ"} 〕━━╮\n│ 💌 Status : ${value.toUpperCase()}\n╰━━━━━━━━━━━━━━━━━━━━━━╯`
       );
     }
   );
