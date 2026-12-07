@@ -10,14 +10,15 @@ registerCommand(
   async ({ sock, message }) => {
     const ownerNumber = String(config.OWNER_NUMBER || "2347053098253").replace(/[^0-9]/g, "");
 
-    const text = `╭━━〔 ♛ 𝐏𝐑𝐈𝐍𝐂𝐄 〕━━╮
-           🛸Bot owner
-🪼 Name: Princess Bot Owner
-📱 Number: ${ownerNumber}
-💎 Status: Official Owner
-
-      🥀 𓉳 𝐏𝐫𝐢𝐧𝐜𝐞 🥀
-╰━━━━━━━━━━━━━━╯`;
+    const text = `╭━━〔 🎀 𝐑𝐎𝐘𝐀𝐋 𝐌𝐀𝐉𝐄𝐒𝐓𝐘 🎀 〕━━╮
+│
+│  👒 𝐎𝐅𝐅𝐈𝐂𝐈𝐀𝐋 𝐎𝐖𝐍𝐄𝐑
+│
+│  📱 Number: +${ownerNumber}
+│  💎 Status: Verified owner
+│
+❝ 𝑨𝒔 𝒚𝒐𝒖 𝒘𝒊𝒔𝒉, 𝒀𝒐𝒖𝒓 𝑴𝒂𝒋𝒆𝒔𝒕𝒚. 🤭 ❞
+╰━━━━━━━━━━━━━━━━━━━━━━━━━━╯`;
 
     await sock.sendMessage(message.key.remoteJid, { text }, { quoted: message });
   }
