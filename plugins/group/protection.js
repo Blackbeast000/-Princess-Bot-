@@ -312,12 +312,16 @@ export async function handleGroupStatusProtection(sock, message) {
   saveSettings(settings);
   const mention = "@" + normalizeNumber(sender);
   const lines = [
-    "🛡️ Group Status Protection",
-    mention + ": Only group admins are allowed to post Group Status updates.",
-    "🗑️ Group Status post " + (revoked ? "was revoked for everyone." : "could not be revoked. Make Princess Bot a group admin and ensure Group Status support is active."),
-    "⚠️ Warning: " + count + "/" + limit
+    "Excuse me, darling! This royal court has rules !🤭💒",
+    "",
+    "╭━━〔 💒 ᴘʀɪɴᴄᴇss ᴘʀᴏᴛᴇᴄᴛɪᴏɴ 💒 〕━━╮",
+    "│ 👒 ᴍᴇᴍʙᴇʀ : " + mention,
+    "│ 🏩 ʀᴜʟᴇ : ᴀᴅᴍɪɴs ᴏɴʟʏ ɢʀᴏᴜᴘ sᴛᴀᴛᴜs",
+    "│ 🧺 ᴀᴄᴛɪᴏɴ : " + (revoked ? "sᴛᴀᴛᴜs ʀᴇᴍᴏᴠᴇᴅ" : "status revoke failed — Princess Bot needs admin rights"),
+    "│ 🥲 ᴡᴀʀɴɪɴɢ : " + count + "/" + limit
   ];
-  if (count >= limit) lines.push(kicked ? "⛔ You have been removed from the group for repeated Group Status posting." : "⛔ Kick failed. Princess Bot must be a group admin.");
+  if (count >= limit) lines.push("│ 🚪 ᴀᴄᴛɪᴏɴ : " + (kicked ? "ᴍᴇᴍʙᴇʀ ᴋɪᴄᴋᴇᴅ" : "ᴋɪᴄᴋ ғᴀɪʟᴇᴅ — Princess Bot needs admin rights"));
+  lines.push("╰━━━━━━━━━━━━━━━━━━━━━━━━━━╯", "", "❝ 𝑵𝒐𝒕 𝒆𝒗𝒆𝒓𝒚 𝒔𝒕𝒂𝒈𝒆 𝒊𝒔 𝒐𝒑𝒆𝒏 𝒕𝒐 𝒆𝒗𝒆𝒓𝒚 𝒍𝒂𝒅𝒚. 👑 ❞");
   await sock.sendMessage(groupJid, { text: lines.join("\n"), mentions: [sender] });
   return true;
 }
@@ -362,7 +366,7 @@ export async function handleGroupAdminEvent(sock, update) {
     if (kicked.length) {
       try {
         await sock.groupParticipantsUpdate(jid, kicked, "remove");
-        await sock.sendMessage(jid, { text: "🚫 Banned participant(s) were removed when they rejoined: " + kicked.map(normalizeNumber).join(", ") });
+        await sock.sendMessage(jid, { text: "👑 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐏𝐑𝐎𝐓𝐄𝐂𝐓𝐈𝐎𝐍\\n\\n🚪 Banned member(s) were removed when they returned: " + kicked.map(normalizeNumber).join(", ") });
       } catch (error) { console.log("Could not enforce group ban:", error?.message || error); }
     }
     return;
@@ -388,7 +392,7 @@ export async function runGroupSchedules(sock, isGroupAllowed = async () => true)
       try {
         await sock.groupSettingUpdate(jid, action);
         settings.groupScheduleRuns[jid + "|" + kind] = day;
-        await sock.sendMessage(jid, { text: "⏰ Royal Empire scheduled action: group " + kind + "ed at " + hm + " (Africa/Lagos)." });
+        await sock.sendMessage(jid, { text: "⏰ 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐁𝐎𝐓 𝐒𝐂𝐇𝐄𝐃𝐔𝐋𝐄\\n\\nThe royal court has been " + (kind === "open" ? "opened" : "closed") + " at " + hm + " (Africa/Lagos). 🎀" });
       } catch (error) { console.log("Group schedule failed:", jid, kind, error?.message || error); }
     }
   }
@@ -401,5 +405,5 @@ export async function handleDeletedMessage(sock, update) {
   const protocol = update?.update?.message?.protocolMessage;
   if (!protocol || protocol.type !== 0) return;
   const author = protocol.key?.participant || update.key.participant || "unknown";
-  await sock.sendMessage(jid, { text: "🗑️ Royal Empire detected a deleted message by @" + normalizeNumber(author) + ". The original content may not be recoverable.", mentions: [author] });
+  await sock.sendMessage(jid, { text: "🗑️ 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐏𝐑𝐎𝐓𝐄𝐂𝐓𝐈𝐎𝐍\\n\\n👒 Deleted message detected from @" + normalizeNumber(author) + ". The original content may not be recoverable. 💌", mentions: [author] });
 }
