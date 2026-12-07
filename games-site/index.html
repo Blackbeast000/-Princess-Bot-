@@ -60,6 +60,43 @@ shell(`<style>
 #princess-snake-game .snake-mode{border:1px solid #a94d80;border-radius:999px;padding:8px 18px;color:#ffe5f1;background:#32182b;font-weight:700}
 #princess-snake-game .snake-mode.active{background:linear-gradient(100deg,#f28bc0,#bd347c);border-color:#ffc2e0;color:#fff}
 #princess-snake-game .snake-muted{color:#e8b6d1}
+/* Recreate the exact utility layout used by the in-chat Princess Snake */
+#princess-snake-game .flex{display:flex}
+#princess-snake-game .flex-col{flex-direction:column}
+#princess-snake-game .items-center{align-items:center}
+#princess-snake-game .justify-between{justify-content:space-between}
+#princess-snake-game .justify-center{justify-content:center}
+#princess-snake-game .grid{display:grid}
+#princess-snake-game .grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+#princess-snake-game .gap-2{gap:8px}
+#princess-snake-game .gap-3{gap:12px}
+#princess-snake-game .mx-auto{margin-left:auto;margin-right:auto}
+#princess-snake-game .px-4{padding-left:16px;padding-right:16px}
+#princess-snake-game .px-1{padding-left:4px;padding-right:4px}
+#princess-snake-game .py-2{padding-top:8px;padding-bottom:8px}
+#princess-snake-game .rounded-xl{border-radius:12px}
+#princess-snake-game .text-right{text-align:right}
+#princess-snake-game .text-center{text-align:center}
+#princess-snake-game .text-2xl{font-size:24px;line-height:1.2}
+#princess-snake-game .text-xs{font-size:12px;line-height:1.4}
+#princess-snake-game .text-\\[11px\\]{font-size:11px}
+#princess-snake-game .text-\\[10px\\]{font-size:10px}
+#princess-snake-game .text-\\[9px\\]{font-size:9px}
+#princess-snake-game .tracking-wide{letter-spacing:.025em}
+#princess-snake-game .tracking-widest{letter-spacing:.1em}
+#princess-snake-game .tracking-\\[\\.28em\\]{letter-spacing:.28em}
+#princess-snake-game .font-black{font-weight:900}
+#princess-snake-game .font-bold{font-weight:700}
+#princess-snake-game .font-bold{font-weight:700}
+#princess-snake-game .font-black{font-weight:900}
+#princess-snake-game .font-bold{font-weight:700}
+#princess-snake-game .font-black{font-weight:900}
+#princess-snake-game .snake-control,#princess-snake-game .snake-main,#princess-snake-game .snake-mode{cursor:pointer}
+#princess-snake-game .snake-control{border:0}
+#princess-snake-game .snake-control:focus-visible,#princess-snake-game .snake-main:focus-visible,#princess-snake-game .snake-mode:focus-visible{outline:2px solid #ffe0ef;outline-offset:3px}
+#princess-snake-game .snake-main{font-size:12px}
+#princess-snake-game .snake-mode{font-size:11px}
+@media(max-width:380px){#princess-snake-game{padding:11px}#princess-snake-game .snake-control{width:56px;height:48px}}
 </style>
 <div id="princess-snake-game" class="flex flex-col gap-3">
  <div class="flex justify-between items-center">
