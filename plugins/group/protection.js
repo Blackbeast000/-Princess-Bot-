@@ -20,6 +20,49 @@ const PROTECTIONS = {
   onlyadminpost: "Allow only admins to publish Group Status posts"
 };
 
+
+// Princess Bot's consistent royal protection reply style.
+const PROTECTION_LABELS = {
+  antilink: ["🔗", "Anti-Link", "A lady knows how to keep her court classy.", "no unauthorized links", "Message removed", "Some rules are made to be kept, not broken."],
+  antispam: ["🌀", "Anti-Spam", "Less noise, more class.", "no spamming", "Spam deleted", "Even a queen needs a little peace."],
+  antibadword: ["🌷", "Anti-Bad Word", "Sweet words suit a lady best.", "keep the chat clean", "Message removed", "A classy lady keeps her words pretty."],
+  antigroupmention: ["🦩", "Anti-Group Mention", "No need to call the whole court.", "no group mention", "Message removed", "The queen doesn't need to summon everyone."],
+  antiaudio: ["🐚", "Anti-Audio", "Silence can be a very lovely sound.", "no unauthorized audio", "Audio removed", "A little peace and quiet never hurt anyone."],
+  antifwd: ["🪻", "Anti-Forward", "Some messages are better left where they belong.", "no unauthorized forwards", "Message removed", "Stay classy, and keep the chat in order."],
+  antigroupstatus: ["🏩", "Anti-Group Status", "This court is not a stage for everyone.", "admins only group status", "Status removed", "Not every stage is open to every lady."],
+  antibot: ["🛡️", "Anti-Bot", "The court is for human charm, not bot chaos.", "no unauthorized bots", "Member removed", "The queen chooses who enters her court."],
+  antitag: ["👒", "Anti-Tag", "A little attention is lovely; a whole crowd is not.", "no excessive tagging", "Message removed", "A lady knows when not to call the whole court."],
+  flood: ["🌊", "Anti-Flood", "Keep the court calm, darling.", "no rapid message flooding", "Messages removed", "Graceful chats leave room for everyone."]
+};
+function protectionActiveText(key) {
+  const item = PROTECTION_LABELS[key] || ["🎀", key, "Soft in style, strong in protection.", key, "Action taken", "Royal rules keep the court in order."];
+  return "Yes, Your Majesty 🤭\\n\\n" + item[0] + " 𝐀𝐧𝐭𝐢-" + item[1] + " 𝐢𝐬 𝐀𝐜𝐭𝐢𝐯𝐞 ! 🎀\\n\\n❝ 𝑺𝒐𝒇𝒕 𝒊𝒏 𝒔𝒕𝒚𝒍𝒆, 𝒔𝒕𝒓𝒐𝒏𝒈 𝒊𝒏 𝒑𝒓𝒐𝒕𝒆𝒄𝒕𝒊𝒐𝒏. 💕 ❞";
+}
+function protectionOffText() {
+  return "As you wish, Your Majesty 🤭\\n\\n🎀 𝐏𝐫𝐨𝐭𝐞𝐜𝐭𝐢𝐨𝐧 𝐢𝐬 𝐍𝐨𝐰 𝐎𝐟𝐟 !\\n\\n❝ 𝑬𝒗𝒆𝒏 𝒂 𝒒𝒖𝒆𝒆𝒏 𝒌𝒏𝒐𝒘𝒔 𝒘𝒉𝒆𝒏 𝒕𝒐 𝒓𝒆𝒍𝒂𝒙. 💕 ❞";
+}
+function protectionViolationText(key, mention, count, limit, deleted, kicked, botAdmin, reason) {
+  const item = PROTECTION_LABELS[key] || ["🎀", "Protection", "Keep the royal court in order.", reason || "follow the group rules", "Message removed", "Pretty courts have their limits."];
+  const opener = key === "antilink" ? "Hey stop, Stop sending link !💌🤭"
+    : key === "antispam" ? "Darling, Easy with the messages !🌊🤭"
+    : key === "antibadword" ? "Oh darling, Mind your language !💌🙈"
+    : key === "antigroupmention" ? "Darling, No need to summon the whole kingdom !🤭💒"
+    : key === "antiaudio" ? "Darling, Let's keep the chat a little quieter !🎧🤭"
+    : key === "antifwd" ? "Hey darling, Don't forward that here !💌🤭"
+    : key === "antibot" ? "Oh my, A bot in the royal court !🤭"
+    : key === "antitag" ? "Darling, no need to tag the whole court !👒🤭"
+    : "Darling, let's keep the royal court calm !🌊🤭";
+  const lines = [opener, "", "╭━━〔 💒 ᴘʀɪɴᴄᴇss ᴘʀᴏᴛᴇᴄᴛɪᴏɴ 💒 〕━━╮",
+    "│ 👒 ᴍᴇᴍʙᴇʀ : " + mention,
+    "│ 🏩 ʀᴜʟᴇ : " + item[3],
+    "│ 🧺 ᴀᴄᴛɪᴏɴ : " + (deleted ? item[4].toLowerCase() : "could not remove; make Princess Bot a group admin"),
+    "│ 🥲 ᴡᴀʀɴɪɴɢ : " + count + "/" + limit,
+    "╰━━━━━━━━━━━━━━━━━━━━━━━━━━╯", "",
+    "❝ 𝑺𝒐𝒎𝒆 𝒓𝒖𝒍𝒆𝒔 𝒂𝒓𝒆 𝒎𝒂𝒅𝒆 𝒕𝒐 𝒃𝒆 𝒌𝒆𝒑𝒕, 𝒏𝒐𝒕 𝒃𝒓𝒐𝒌𝒆𝒏. 🎀 ❞"];
+  if (count >= limit) lines.splice(7, 0, "│ 🚪 ᴀᴄᴛɪᴏɴ : " + (kicked ? "ᴍᴇᴍʙᴇʀ ᴋɪᴄᴋᴇᴅ" : "ᴋɪᴄᴋ ғᴀɪʟᴇᴅ — Princess Bot needs admin rights"));
+  return lines.join("\\n");
+}
+
 const linkPattern = /(https?:\/\/|www\.|chat\.whatsapp\.com\/|wa\.me\/|t\.me\/|telegram\.me\/|bit\.ly\/|tinyurl\.com\/|\b[a-z0-9][a-z0-9-]*\.(com|net|org|io|co|me|info|biz|xyz|app|dev|ng|uk|site|online|store|link|live|tech|ai|gg|tv|edu|gov)\b)/i;
 const burst = new Map();
 const repeats = new Map();
@@ -140,12 +183,12 @@ for (const [name, description] of Object.entries(PROTECTIONS).filter(([name]) =>
       settings.groupPolicies[jid][name] = { warnings: { one: 1, two: 2, three: 3 }[value], action: "kick" };
       cfg[name] = true;
       saveSettings(settings);
-      return reply(c.sock, c.message, "🛡️ " + name + " is ON. Member will be removed after " + settings.groupPolicies[jid][name].warnings + " warning(s).");
+      return reply(c.sock, c.message, protectionActiveText(name) + "\\n\\n👑 𝐖𝐀𝐑𝐍𝐈𝐍𝐆 𝐋𝐈𝐌𝐈𝐓 : " + settings.groupPolicies[jid][name].warnings + " — member will be removed when reached.");
     }
-    if (!["on","off"].includes(value)) return reply(c.sock, c.message, "Usage: ." + name + " on/off OR ." + name + " one/two/three kick");
+    if (!["on","off"].includes(value)) return reply(c.sock, c.message, "🎀 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐏𝐑𝐎𝐓𝐄𝐂𝐓𝐈𝐎𝐍\\n\\nUsage: ." + name + " on/off OR ." + name + " one/two/three kick");
     cfg[name] = value === "on";
     saveSettings(settings);
-    return reply(c.sock, c.message, "🛡️ " + name + " is now " + value.toUpperCase() + " for this group.");
+    return reply(c.sock, c.message, value === "on" ? protectionActiveText(name) : protectionOffText());
   });
 }
 
@@ -160,9 +203,9 @@ async function toggleGroupStatusProtection(c) {
     settings.groupPolicies[jid].groupStatus = { warnings: { one: 1, two: 2, three: 3 }[value], action: "kick" };
     cfg.antigroupstatus = cfg.onlyadminpost = cfg.groupStatusOnlyAdmins = true;
     saveSettings(settings);
-    return reply(c.sock, c.message, "Group Status protection is ON. Every non-admin post will be revoked immediately; the member will be kicked after " + settings.groupPolicies[jid].groupStatus.warnings + " offence(s).");
+    return reply(c.sock, c.message, protectionActiveText("antigroupstatus") + "\\n\\n👑 𝐖𝐀𝐑𝐍𝐈𝐍𝐆 𝐋𝐈𝐌𝐈𝐓 : " + settings.groupPolicies[jid].groupStatus.warnings + " — non-admin status posts are revoked, then the member is kicked.");
   }
-  if (!["on", "off"].includes(value)) return reply(c.sock, c.message, "Usage: ." + c.command.name + " on/off OR ." + c.command.name + " one/two/three kick");
+  if (!["on", "off"].includes(value)) return reply(c.sock, c.message, "🎀 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐏𝐑𝐎𝐓𝐄𝐂𝐓𝐈𝐎𝐍\\n\\nUsage: ." + c.command.name + " on/off OR ." + c.command.name + " one/two/three kick");
   cfg.antigroupstatus = value === "on";
   cfg.onlyadminpost = value === "on";
   cfg.groupStatusOnlyAdmins = value === "on";
@@ -170,7 +213,7 @@ async function toggleGroupStatusProtection(c) {
   settings.groupPolicies[jid] ||= {};
   settings.groupPolicies[jid].groupStatus ||= { warnings: 1, action: "kick" };
   saveSettings(settings);
-  return reply(c.sock, c.message, "Group Status protection is now " + value.toUpperCase() + ". Non-admin Group Status posts will be revoked immediately; the second offence triggers a kick.");
+  return reply(c.sock, c.message, value === "on" ? protectionActiveText("antigroupstatus") + "\\n\\nNon-admin status posts will be revoked. The warning limit then triggers removal." : protectionOffText());
 }
 registerCommand({ name: "onlyadminpost", category: "protection", description: PROTECTIONS.onlyadminpost, groupOnly: true, adminOnly: true }, toggleGroupStatusProtection);
 registerCommand({ name: "antigroupstatus", category: "protection", description: PROTECTIONS.antigroupstatus, groupOnly: true, adminOnly: true }, toggleGroupStatusProtection);
@@ -182,14 +225,14 @@ registerCommand({ name: "antibadwords", category: "protection", description: "Ma
   const mode = String(c.args[0] || "list").toLowerCase();
   const words = c.args.slice(1).join(" ").toLowerCase().split(",").map(x => x.trim()).filter(Boolean);
   if (mode === "list") return reply(c.sock, c.message, "🤬 BADWORDS\n" + (settings.groupBadWords[jid].length ? settings.groupBadWords[jid].join(", ") : "No group-specific words added."));
-  if (!words.length || !["add","remove","del"].includes(mode)) return reply(c.sock, c.message, "Usage: .antibadwords add word,word OR .antibadwords remove word");
+  if (!words.length || !["add","remove","del"].includes(mode)) return reply(c.sock, c.message, "🎀 Usage: .antibadwords add word,word OR .antibadwords remove word");
   if (mode === "add") {
     for (const word of words) if (!settings.groupBadWords[jid].includes(word)) settings.groupBadWords[jid].push(word);
   } else {
     settings.groupBadWords[jid] = settings.groupBadWords[jid].filter(word => !words.includes(word));
   }
   saveSettings(settings);
-  return reply(c.sock, c.message, "✅ Group bad-word list updated.");
+  return reply(c.sock, c.message, "Yes, Your Majesty 🤭\\n\\n🌷 𝐆𝐫𝐨𝐮𝐩 𝐁𝐚𝐝-𝐖𝐨𝐫𝐝 𝐋𝐢𝐬𝐭 𝐔𝐩𝐝𝐚𝐭𝐞𝐝 ! 🎀\\n\\n❝ 𝑺𝒘𝒆𝒆𝒕 𝒘𝒐𝒓𝒅𝒔 𝒔𝒖𝒊𝒕 𝒂 𝒍𝒂𝒅𝒚 𝒃𝒆𝒔𝒕. 💕 ❞");
 });
 
 registerCommand({ name: "resetgroupwarns", category: "protection", description: "Reset a member's or all group warnings", groupOnly: true, adminOnly: true }, async c => {
@@ -198,7 +241,7 @@ registerCommand({ name: "resetgroupwarns", category: "protection", description: 
   const warnings = warningStore(jid);
   if (target) delete warnings[target]; else settings.groupWarnings[jid] = {};
   saveSettings(settings);
-  return reply(c.sock, c.message, target ? "♻️ Member warnings reset." : "♻️ All group warnings reset.");
+  return reply(c.sock, c.message, target ? "As you wish, Your Majesty 🤭\\n\\n♻️ 𝐌𝐞𝐦𝐛𝐞𝐫 𝐖𝐚𝐫𝐧𝐢𝐧𝐠𝐬 𝐑𝐞𝐬𝐞𝐭 ! 🎀" : "As you wish, Your Majesty 🤭\\n\\n♻️ 𝐀𝐥𝐥 𝐆𝐫𝐨𝐮𝐩 𝐖𝐚𝐫𝐧𝐢𝐧𝐠𝐬 𝐑𝐞𝐬𝐞𝐭 ! 🎀");
 });
 
 
@@ -305,14 +348,8 @@ export async function handleGroupProtection(sock, message) {
   }
   saveSettings(settings);
   const mention = "@" + normalizeNumber(sender);
-  const lines = [
-    "🛡️ Royal Empire Protection",
-    mention + ": Please stop " + description + ".",
-    "🗑️ Message " + (deleted ? "removed." : "could not be removed; make Princess Bot a group admin.") ,
-    "⚠️ Warning: " + count + "/" + (Math.max(1, Number(policy.warnings) || 3))
-  ];
-  if (count >= Math.max(1, Number(policy.warnings) || 3)) lines.push(kicked ? "⛔ You have been removed from the group after repeated violations." : "⛔ Removal failed. Princess Bot must be a group admin.");
-  await sock.sendMessage(jid, { text: lines.join("\n"), mentions: [sender] });
+  const limit = Math.max(1, Number(policy.warnings) || 3);
+  await sock.sendMessage(jid, { text: protectionViolationText(policyKey, mention, count, limit, deleted, kicked, botAdmin, description), mentions: [sender] });
   return true;
 }
 
