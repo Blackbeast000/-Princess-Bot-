@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff0f5">
+  <title>୨ৎ Princess Bot ♡ | Pairing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <div class="bow" aria-hidden="true">୨୧</div>
+    <h1>୨ৎ Princess Bot ♡</h1>
+    <p class="sub">A little pink place to connect your WhatsApp bot.</p>
+
+    <section class="status-card" aria-live="polite">
+      <span class="dot" id="status-dot"></span>
+      <div>
+        <strong id="server-status">Checking server…</strong>
+        <small id="status-detail">Princess Bot connection service</small>
+      </div>
+    </section>
+
+    <section class="pair-card">
+      <label for="phone">WhatsApp number</label>
+      <input id="phone" type="tel" inputmode="numeric" placeholder="2348012345678" autocomplete="tel">
+      <button id="pair-btn">Get Pairing Code</button>
+      <p class="hint">Enter your number with country code, without + or spaces.</p>
+      <div class="code-area" id="code-area" hidden>
+        <small>Your pairing code</small>
+        <strong id="pair-code"></strong>
+        <p id="pair-message"></p>
+      </div>
+    </section>
+
+    <footer>Made with love ♡ <span>୨ৎ</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
