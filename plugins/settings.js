@@ -11,11 +11,11 @@ const save = (key, value) => {
   saveSettings(settings);
 };
 
-const frame = (body) => `╭━━〔 ♛ 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒𝐒𝐒 〕━━╮
+const frame = (body) => `╭━━〔 🎀 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐁𝐎𝐓 🎀 〕━━╮
 ${body}
 
-      🥀 𓉳 𝐏𝐫𝐢𝐧𝐜𝐞𝐬𝐬𝐬𝐬 🥀
-╰━━━━━━━━━━━━━━╯`;
+❝ 𝑺𝒐𝒇𝒕 𝒊𝒏 𝒔𝒕𝒚𝒍𝒆, 𝒔𝒕𝒓𝒐𝒏𝒈 𝒊𝒏 𝒑𝒐𝒘𝒆𝒓. 💕 ❞
+╰━━━━━━━━━━━━━━━━━━━━━━━━━━╯`;
 
 const send = (sock, message, body) => sock.sendMessage(message.key.remoteJid, {
   text: frame(body)
@@ -28,7 +28,7 @@ register("setprefix", "Change the bot command prefix", async ({ sock, message, a
   }
   save("prefix", prefix);
   config.PREFIX = prefix;
-  return send(sock, message, `🔑 PREFIX UPDATED\n\nNew prefix: ${prefix}\nTry: ${prefix}menu`);
+  return send(sock, message, `🎀 𝐏𝐑𝐄𝐅𝐈𝐗 𝐔𝐏𝐃𝐀𝐓𝐄𝐃 !\n\n👒 New prefix: ${prefix}\n💒 Try: ${prefix}menu`);
 });
 
 async function changeMode(mode, sock, message) {
@@ -39,12 +39,12 @@ async function changeMode(mode, sock, message) {
   save("mode", mode);
   if (mode === "private") {
     return send(sock, message,
-      "🔒 PRIVATE MODE ENABLED\n\n" +
+      "As you wish, Your Majesty 🤭\n\n🔒 𝐏𝐑𝐈𝐕𝐀𝐓𝐄 𝐌𝐎𝐃𝐄 𝐈𝐒 𝐀𝐂𝐓𝐈𝐕𝐄 ! 🎀\n\n" +
       "Princess Bot will stay silent in every group where you are not an admin.\n" +
       "In groups where you are an admin, enable only the protections you want, for example .antilink on.\n" +
       "Existing group protections were switched OFF; turn on the ones you want in each group.");
   }
-  return send(sock, message, "🌍 PUBLIC MODE ENABLED\n\nThe bot can respond to everyone. Group protections remain controlled per group.");
+  return send(sock, message, "Yes, Your Majesty 🤭\n\n🌍 𝐏𝐔𝐁𝐋𝐈𝐂 𝐌𝐎𝐃𝐄 𝐈𝐒 𝐀𝐂𝐓𝐈𝐕𝐄 ! 🎀\n\nPrincess Bot can respond to everyone. Group protections remain controlled per group.");
 }
 
 register("mode", "Set bot mode: private or public", async ({ sock, message, args }) => {
@@ -64,7 +64,7 @@ register("setname", "Change the bot display name used by the bot", async ({ sock
   if (!name) throw new Error("Usage: .setname 𓉳 Princess 🥀");
   save("botName", name);
   config.BOT_NAME = name;
-  return send(sock, message, "👑 BOT NAME UPDATED\n\n" + name);
+  return send(sock, message, "🎀 𝐁𝐎𝐓 𝐍𝐀𝐌𝐄 𝐔𝐏𝐃𝐀𝐓𝐄𝐃 !\n\n" + name);
 });
 
 register("setowner", "Change the bot owner number", async ({ sock, message, args }) => {
@@ -74,7 +74,7 @@ register("setowner", "Change the bot owner number", async ({ sock, message, args
   }
   save("ownerNumber", number);
   config.OWNER_NUMBER = number;
-  return send(sock, message, "👑 OWNER NUMBER UPDATED\n\nNew owner: " + number);
+  return send(sock, message, "👑 𝐎𝐖𝐍𝐄𝐑 𝐍𝐔𝐌𝐁𝐄𝐑 𝐔𝐏𝐃𝐀𝐓𝐄𝐃 !\n\nNew owner: " + number);
 });
 
 register("setwelcome", "Set the welcome message for new group members", async ({ sock, message, args, isGroup }) => {
@@ -82,7 +82,7 @@ register("setwelcome", "Set the welcome message for new group members", async ({
   const value = args.join(" ").trim();
   if (!value) throw new Error("Usage: .setwelcome Welcome {user} to {group}!");
   save("welcomeText", value);
-  return send(sock, message, "👋 WELCOME MESSAGE SAVED\n\nUse {user} for the member mention and {group} for the group name.");
+  return send(sock, message, "💒 𝐖𝐄𝐋𝐂𝐎𝐌𝐄 𝐌𝐄𝐒𝐒𝐀𝐆𝐄 𝐒𝐀𝐕𝐄𝐃 ! 🎀\n\nUse {user} for the member mention and {group} for the group name.");
 });
 
 register("setgoodbye", "Set the goodbye message for group members who leave", async ({ sock, message, args, isGroup }) => {
@@ -90,20 +90,20 @@ register("setgoodbye", "Set the goodbye message for group members who leave", as
   const value = args.join(" ").trim();
   if (!value) throw new Error("Usage: .setgoodbye Goodbye {user}, see you again!");
   save("goodbyeText", value);
-  return send(sock, message, "👋 GOODBYE MESSAGE SAVED\n\nUse {user} for the member mention and {group} for the group name.");
+  return send(sock, message, "🪻 𝐆𝐎𝐎𝐃𝐁𝐘𝐄 𝐌𝐄𝐒𝐒𝐀𝐆𝐄 𝐒𝐀𝐕𝐄𝐃 ! 🎀\n\nUse {user} for the member mention and {group} for the group name.");
 });
 
 register("modstatus", "Enable or disable status moderation controls", async ({ sock, message, args }) => {
   const mode = String(args[0] || "").toLowerCase();
   if (!["on", "off"].includes(mode)) throw new Error("Usage: .modstatus on/off");
   save("statusModeration", mode === "on");
-  return send(sock, message, "🛡️ STATUS MODERATION " + mode.toUpperCase() + "\n\nStatus automation will follow the moderation setting.");
+  return send(sock, message, "🛡️ 𝐒𝐓𝐀𝐓𝐔𝐒 𝐌𝐎𝐃𝐄𝐑𝐀𝐓𝐈𝐎𝐍 " + mode.toUpperCase() + "\n\nStatus automation will follow the moderation setting.");
 });
 
 register("modsettings", "Show current bot and status moderation settings", async ({ sock, message }) => {
   const prefix = settings.prefix || config.PREFIX;
   return send(sock, message,
-    "⚙️ CURRENT SETTINGS\n\n" +
+    "╭━━〔 🎀 𝐂𝐔𝐑𝐑𝐄𝐍𝐓 𝐒𝐄𝐓𝐓𝐈𝐍𝐆𝐒 🎀 〕━━╮\n\n" +
     "🔑 Prefix: " + prefix + "\n" +
     "🌐 Mode: " + (settings.mode || config.MODE) + "\n" +
     "👑 Bot name: " + (settings.botName || config.BOT_NAME) + "\n" +
