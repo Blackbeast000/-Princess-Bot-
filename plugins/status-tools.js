@@ -7,11 +7,11 @@ const register = (name, description, handler, ownerOnly = false) => registerComm
   name, category: "status", description, ownerOnly
 }, handler);
 
-const frame = (body) => `╭━━〔 ♛ 𝐏𝐑𝐈𝐍𝐂𝐄 〕━━╮
+const frame = (body) => `╭━━〔 🎀 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐁𝐎𝐓 🎀 〕━━╮
 ${body}
 
-      🥀 𓉳 𝐏𝐫𝐢𝐧𝐜𝐞 🥀
-╰━━━━━━━━━━━━━━╯`;
+❝ 𝑺𝒐𝒇𝒕 𝒊𝒏 𝒔𝒕𝒚𝒍𝒆, 𝒔𝒕𝒓𝒐𝒏𝒈 𝒊𝒏 𝒑𝒐𝒘𝒆𝒓. 💕 ❞
+╰━━━━━━━━━━━━━━━━━━━━━━━━━━╯`;
 
 const send = (sock, message, body) => sock.sendMessage(message.key.remoteJid, {
   text: frame(body)
@@ -76,14 +76,14 @@ register("poststatus", "Publish a text, image or video WhatsApp status", async (
       : { image: media.buffer, caption: media.caption };
     await publishStatus(sock, payload);
   }
-  return send(sock, message, "📸 STATUS POSTED\n\nYour WhatsApp status was submitted successfully.");
+  return send(sock, message, "Yes, Your Majesty 🤭\n\n📸 𝐒𝐓𝐀𝐓𝐔𝐒 𝐏𝐎𝐒𝐓𝐄𝐃 ! 🎀\n\nYour WhatsApp status was submitted successfully.");
 });
 
 register("mstatus", "Publish a text-only WhatsApp status", async ({ sock, message, args }) => {
   const text = args.join(" ").trim();
   if (!text) throw new Error("Usage: .mstatus Your status message");
   await publishStatus(sock, { text });
-  return send(sock, message, "📝 TEXT STATUS POSTED\n\nYour status was submitted successfully.");
+  return send(sock, message, "Yes, Your Majesty 🤭\n\n📝 𝐓𝐄𝐗𝐓 𝐒𝐓𝐀𝐓𝐔𝐒 𝐏𝐎𝐒𝐓𝐄𝐃 ! 🎀");
 });
 
 register("reshare", "Repost a replied image or video to your WhatsApp status", async ({ sock, message }) => {
@@ -92,7 +92,7 @@ register("reshare", "Repost a replied image or video to your WhatsApp status", a
     ? { video: media.buffer, caption: media.caption }
     : { image: media.buffer, caption: media.caption };
   await publishStatus(sock, payload);
-  return send(sock, message, "🔁 STATUS RESHARED\n\nThe replied media was submitted to your status.");
+  return send(sock, message, "Certainly, Your Majesty 🤭\n\n🔁 𝐒𝐓𝐀𝐓𝐔𝐒 𝐑𝐄𝐒𝐇𝐀𝐑𝐄𝐃 ! 🎀");
 });
 
 register("totgstatus2", "Post replied media as a WhatsApp status", async ({ sock, message }) => {
@@ -101,7 +101,7 @@ register("totgstatus2", "Post replied media as a WhatsApp status", async ({ sock
     ? { video: media.buffer, caption: media.caption }
     : { image: media.buffer, caption: media.caption };
   await publishStatus(sock, payload);
-  return send(sock, message, "🌐 MEDIA SENT TO YOUR WHATSAPP STATUS.");
+  return send(sock, message, "🌐 𝐌𝐄𝐃𝐈𝐀 𝐒𝐄𝐍𝐓 𝐓𝐎 𝐘𝐎𝐔𝐑 𝐖𝐇𝐀𝐓𝐒𝐀𝐏𝐏 𝐒𝐓𝐀𝐓𝐔𝐒 ! 🎀");
 });
 
 register("togcstatus", "Share replied status media into the current group", async ({ sock, message, isGroup }) => {
@@ -111,7 +111,7 @@ register("togcstatus", "Share replied status media into the current group", asyn
     ? { video: media.buffer, caption: media.caption || "Shared status" }
     : { image: media.buffer, caption: media.caption || "Shared status" };
   await sock.sendMessage(message.key.remoteJid, payload, { quoted: message });
-  return send(sock, message, "👥 STATUS MEDIA SHARED TO THIS GROUP.");
+  return send(sock, message, "👥 𝐒𝐓𝐀𝐓𝐔𝐒 𝐌𝐄𝐃𝐈𝐀 𝐒𝐇𝐀𝐑𝐄𝐃 𝐓𝐎 𝐓𝐇𝐄 𝐂𝐎𝐔𝐑𝐓 ! 🎀");
 });
 
 register("groupstatus", "Show the current WhatsApp group information", async ({ sock, message, isGroup, groupMetadata }) => {
