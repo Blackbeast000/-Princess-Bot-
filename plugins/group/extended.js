@@ -71,13 +71,13 @@ reg("ban", "Ban a member from this group", async c => {
   for (const id of ids) if (!list.includes(id)) list.push(id);
   store();
   await c.sock.groupParticipantsUpdate(c.message.key.remoteJid, ids, "remove");
-  return reply(c.sock, c.message, "🚫 Banned and removed: " + ids.map(normalizeNumber).join(", "));
+  return reply(c.sock,c.message,"This member has lost their royal invitation 💌\n\n╭━━〔 🏩 ᴍᴇᴍʙᴇʀ ʙᴀɴɴᴇᴅ 🏩 〕━━╮\n│ 👒 ᴍᴇᴍʙᴇʀ : @"+normalizeNumber(ids[0])+"\n│ 🧺 sᴛᴀᴛᴜs : ʙᴀɴɴᴇᴅ\n│ 💌 ʀᴇᴀsᴏɴ : "+(c.args.slice(1).join(" ")||"Not specified")+"\n╰━━━━━━━━━━━━━━━━━━━━━━━━━━╯\n❝ 𝑵𝒐 𝒊𝒏𝒗𝒊𝒕𝒂𝒕𝒊𝒐𝒏, 𝒏𝒐 𝒆𝒏𝒕𝒓𝒚. 👒❞");
 }, { adminOnly: true, botAdminOnly: true });
 reg("unban", "Remove a member from this group's ban list", async c => {
   const ids = await targetJids(c.sock, c.message, c.args); if (!ids.length) throw new Error("Mention/reply or provide a number.");
   const map = groupMap("groupBans"), key = groupKey(c.message.key.remoteJid);
   map[key] = (map[key] || []).filter(x => !ids.includes(x)); store();
-  return reply(c.sock, c.message, "✅ Unbanned: " + ids.map(normalizeNumber).join(", "));
+  return reply(c.sock,c.message,"The royal invitation has been restored 💗\n\n╭━━〔 💒 ᴍᴇᴍʙᴇʀ ᴜɴʙᴀɴɴᴇᴅ 💒 〕━━╮\n│ 💌 ᴍᴇᴍʙᴇʀ : "+normalizeNumber(ids[0])+"\n│ 🧺 sᴛᴀᴛᴜs : ᴜɴʙᴀɴɴᴇᴅ\n╰━━━━━━━━━━━━━━━━━━━━━━━━━━╯\n❝ 𝑻𝒉𝒆 𝒈𝒂𝒕𝒆 𝒄𝒂𝒏 𝒐𝒑𝒆𝒏 𝒂𝒈𝒂𝒊𝒏. 🎀❞");
 }, { adminOnly: true });
 reg("listban", "List banned members in this group", async c => {
   const list = settings.groupBans?.[groupKey(c.message.key.remoteJid)] || [];
