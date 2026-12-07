@@ -25,6 +25,32 @@ async function getMedia(message) {
   const buffer=await downloadMediaMessage(target,"buffer",{}, {logger:{info(){},error(){},warn(){},debug(){},trace(){},child(){return this;}},reuploadRequest:async()=>{throw new Error("Media expired. Send it again.");}});
   return {buffer,node,isSticker:!!m.stickerMessage};
 }
+
+function commandName(message) {
+  const m=message.message||{};
+  const body=m.conversation||m.extendedTextMessage?.text||m.imageMessage?.caption||m.videoMessage?.caption||"";
+  return String(body).trim().split(/\\s+/)[0].replace(/^\\./,"").toLowerCase();
+}
+const mediaReplyTemplates = {
+stickerinfo:"Let's see what's inside this little sticker 💌\n\n╭━━〔 🦋 sᴛɪᴄᴋᴇʀ ɪɴғᴏ 〕━━╮\n│ 🎀 Pack : {{PACKNAME}}\n│ 💗 Author : {{AUTHOR}}\n│ 💌 Format : {{FORMAT}}\n╰━━━━━━━━━━━━━━━━━━━━━━━━━━╯",
+txtsticker:"Your words just became a sticker 🤭\n\n╭━━〔 💒 ᴛᴇxᴛ sᴛɪᴄᴋᴇʀ 〕━━╮\n│ 💌 Text : {{TEXT}}\n│ 🎀 Status : Created\n╰━━━━━━━━━━━━━━━━━━━━━━━━━━╯",
+tgsticker:"A little sticker collection from Telegram 💗\n\n╭━━〔 🎀 ᴛᴇʟᴇɢʀᴀᴍ sᴛɪᴄᴋᴇʀ 〕━━╮\n│ 💌 Pack : {{PACKNAME}}\n│ 🧺 Status : Retrieved\n╰━━━━━━━━━━━━━━━━━━━━━━━━━━╯",
+album:"Your media collection is ready 💒\n\n╭━━〔 🦋 ᴀʟʙᴜᴍ ᴍᴀɴᴀɢᴇᴅ 〕━━╮\n│ 💌 Status : Processed\n│ 🎀 Items : 1\n╰━━━━━━━━━━━━━━━━━━━━━━━━━━╯"
+};
+async function sendWithReply(sock,message,jid,content,options) {
+  const result=await sock.sendMessage(jid,content,options);
+  const command=commandName(message);
+  const template=mediaReplyTemplates[command];
+  if(template) {
+    const m=message.message||{};
+    const body=m.conversation||m.extendedTextMessage?.text||m.imageMessage?.caption||m.videoMessage?.caption||"";
+    const args=String(body).trim().split(/\\s+/).slice(1).join(" ");
+    const reply=template.replaceAll("{{TEXT}}",args||"—").replaceAll("{{VOLUME}}",String(Number(args)||100)).replaceAll("{{FILENAME}}",args||"media-file").replaceAll("{{PACKNAME}}",args||"Not available");
+    await sock.sendMessage(jid,{text:reply},{quoted:message});
+  }
+  return result;
+}
+
 const brand=(body)=>String(body??"")+"\n\n╭━━〔 ♛ 𝐏𝐑𝐈𝐍𝐂𝐄 〕━━╮\n┃ 🥀 𓉳 𝐏𝐫𝐢𝐧𝐜𝐞 🥀\n╰━━━━━━━━━━━━━━╯";
 function reg(name,description,handler) {
   registerCommand({name,category:"sticker tools",description},handler);
@@ -40,7 +66,7 @@ reg("stickerinfo","Show sticker metadata",async({sock,message})=>{
     "MIME: "+(node.mimetype||"image/webp"),
     "File length: "+(node.fileLength||"Unknown")
   ].join("\n");
-  return sock.sendMessage(message.key.remoteJid,{text:brand(text)},{quoted:message});
+  return sendWithReply(sock,message,message.key.remoteJid,{text:brand(text)},{quoted:message});
 });
 reg("txtsticker","Create a sticker with text over an image",async({sock,message,args})=>{
   const label=args.join(" ").trim();
@@ -85,11 +111,11 @@ reg("tgsticker","Import a Telegram sticker pack",async({sock,message,args})=>{
     await sock.sendMessage(message.key.remoteJid,{sticker:webp},{quoted:message});
     sent++;
   }
-  return sock.sendMessage(message.key.remoteJid,{text:brand("✅ Imported "+sent+" static stickers from: "+pack.title)},{quoted:message});
+  return sendWithReply(sock,message,message.key.remoteJid,{text:brand("✅ Imported "+sent+" static stickers from: "+pack.title)},{quoted:message});
 });
 reg("album","Send an image as a neatly formatted image post",async({sock,message,args})=>{
   const {buffer}=await getMedia(message);
   const caption=args.join(" ").trim();
   const image=await sharp(buffer).jpeg({quality:92}).toBuffer();
-  return sock.sendMessage(message.key.remoteJid,{image,caption:brand("🖼️ 𝐀𝐋𝐁𝐔𝐌 𝐏𝐎𝐒𝐓\n"+(caption||"A moment captured in style."))},{quoted:message});
+  return sendWithReply(sock,message,message.key.remoteJid,{image,caption:brand("🖼️ 𝐀𝐋𝐁𝐔𝐌 𝐏𝐎𝐒𝐓\n"+(caption||"A moment captured in style."))},{quoted:message});
 });
