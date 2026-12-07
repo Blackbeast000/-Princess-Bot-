@@ -2,7 +2,7 @@ import { registerCommand, getCommands } from "../lib/command.js";
 import { reply } from "../lib/message.js";
 const has=n=>getCommands().some(c=>c.name===n||c.aliases?.includes(n));
 function reg(name,desc,fn,aliases=[]){if(!has(name)&&!aliases.some(has))registerCommand({name,aliases,category:"anime",description:desc},fn);}
-const frame=s=>"╭━━〔 ♛ 𝐏𝐑𝐈𝐍𝐂𝐄 〕━━╮\n"+String(s)+"\n\n      🥀 𓉳 𝐏𝐫𝐢𝐧𝐜𝐞 🥀\n╰━━━━━━━━━━━━━━╯";
+const frame=s=>`╭━━〔 🎀 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐁𝐎𝐓 🎀 〕━━╮\n${String(s)}\n\n❝ 𝑺𝒐𝒇𝒕 𝒊𝒏 𝒔𝒕𝒚𝒍𝒆, 𝒔𝒕𝒓𝒐𝒏𝒈 𝒊𝒏 𝒑𝒐𝒘𝒆𝒓. ❞\n╰━━━━━━━━━━━━━━━━━━━━━━━━━━╯`;
 const q=s=>encodeURIComponent(String(s||"").trim());
 async function j(url){const r=await fetch(url,{headers:{"user-agent":"PrinceBot/3.0"},signal:AbortSignal.timeout(12000)});if(!r.ok)throw new Error("Anime service HTTP "+r.status);return r.json();}
 async function send(sock,message,text){return sock.sendMessage(message.key.remoteJid,{text:frame(text)},{quoted:message});}
