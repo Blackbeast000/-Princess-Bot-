@@ -93,8 +93,8 @@ reg("warn", "Issue a warning to a member", async c => {
 reg("unwarn", "Remove one warning from a member", async c => {
   const ids = await targetJids(c.sock, c.message, c.args); if (!ids.length) throw new Error("Mention/reply or provide a number.");
   const map = groupMap("groupWarnings"), key = groupKey(c.message.key.remoteJid); map[key] ||= {};
-  for (const id of ids) { map[key][id] = Math.max(0, (map[key][id] || 0)-1); if (!map[key][id]) delete map[key][id]; }
-  store(); return reply(c.sock, c.message, "✅ Warning count updated.");
+  for (const id of ids) delete map[key][id];
+  store(); return reply(c.sock,c.message,"Your warning record has been cleared 💗\n\n╭━━〔 💌 ᴡᴀʀɴɪɴɢ ʀᴇᴍᴏᴠᴇᴅ 💌 〕━━╮\n│ 👒 ᴍᴇᴍʙᴇʀ : @"+normalizeNumber(ids[0])+"\n│ 🧺 ᴡᴀʀɴɪɴɢs : 0\n╰━━━━━━━━━━━━━━━━━━━━━━━━━━╯\n❝ 𝑬𝒗𝒆𝒓𝒚𝒐𝒏𝒆 𝒅𝒆𝒔𝒆𝒓𝒗𝒆𝒔 𝒂 𝒇𝒓𝒆𝒔𝒉 𝒔𝒕𝒂𝒓𝒕. 🦋❞");
 }, { adminOnly: true });
 reg("listwarn", "Show warning counts in this group", async c => {
   const list = settings.groupWarnings?.[groupKey(c.message.key.remoteJid)] || {};
