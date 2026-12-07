@@ -1,0 +1,28 @@
+:root{--pink:#f6a9c8;--pink-dark:#d85d91;--pale:#fff0f6;--white:#fff;--blue:#eaf5ff;--ink:#553746}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:linear-gradient(145deg,var(--pale),var(--white) 55%,var(--blue));font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);display:grid;place-items:center;padding:24px}
+.wrap{width:min(100%,390px);text-align:center}
+.bow{color:var(--pink-dark);font-size:30px;margin-bottom:4px}
+h1{font-size:27px;margin:0;font-weight:750;letter-spacing:-.5px}
+.sub{font-size:13px;color:#9b7184;margin:9px 0 23px}
+.status-card,.pair-card{background:#ffffffd9;border:1px solid #f8d9e7;border-radius:20px;box-shadow:0 10px 35px #df9db51a}
+.status-card{display:flex;align-items:center;gap:12px;text-align:left;padding:15px 17px;margin-bottom:14px}
+.dot{width:11px;height:11px;border-radius:50%;background:#e6a5b9;box-shadow:0 0 0 5px #fdeaf1;flex:none}
+.dot.online{background:#45b982;box-shadow:0 0 0 5px #e3f8ed}
+.status-card strong,.status-card small{display:block}
+.status-card strong{font-size:14px}
+.status-card small{font-size:11px;color:#a17e8e;margin-top:3px}
+.pair-card{text-align:left;padding:20px}
+label{font-size:12px;font-weight:700;display:block;margin-bottom:8px}
+input{width:100%;border:1px solid #f1c8da;background:#fffafd;border-radius:12px;padding:13px 14px;font-size:15px;outline:none;color:var(--ink)}
+input:focus{border-color:var(--pink-dark);box-shadow:0 0 0 3px #fce2ed}
+button{width:100%;margin-top:12px;border:0;border-radius:12px;padding:14px;background:linear-gradient(90deg,#f4a3c5,#e887b1);color:white;font-weight:750;font-size:14px;cursor:pointer}
+button:disabled{opacity:.65;cursor:wait}
+.hint{font-size:11px;line-height:1.5;color:#a17e8e;margin:10px 0 0}
+.code-area{margin-top:15px;padding:14px;border-radius:12px;background:#fff0f6;text-align:center}
+.code-area small{display:block;color:#9b7184;font-size:11px}
+.code-area strong{display:block;letter-spacing:4px;font-size:24px;color:var(--pink-dark);margin:6px}
+.code-area p{font-size:12px;margin:5px 0;color:#805a6c}
+footer{font-size:11px;color:#ad8a9b;margin-top:22px}
+footer span{color:var(--pink-dark)}
+@media(prefers-reduced-motion:no-preference){button{transition:transform .15s,filter .15s}button:hover{transform:translateY(-1px);filter:saturate(1.08)}}
