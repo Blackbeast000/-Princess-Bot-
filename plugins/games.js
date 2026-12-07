@@ -32,8 +32,10 @@ for (const [name, game] of gameCommands) {
     async ({ sock, message }) => {
       const base = BASE_URL();
       const url = game === "menu" ? `${base}/games/` : `${base}/games/?game=${encodeURIComponent(game)}`;
-      const title = game === "menu" ? "🪭 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐆𝐀𝐌𝐄𝐒" : `🎮 𝐏𝐋𝐀𝐘 ${name.toUpperCase()}`;
-      const text = `${title}\n\nTap the link below to open your game. It runs in your phone browser — no separate app installation needed.\n\n${url}\n\n💕 Have fun!`;
+      const title = game === "menu" ? "🪭 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐆𝐀𝐌𝐄𝐒" : game === "snake" ? "🎀 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐒𝐍𝐀𝐊𝐄" : `🎮 𝐏𝐋𝐀𝐘 ${name.toUpperCase()}`;
+      const text = game === "snake"
+        ? `🐍 ${title}\n\nA pink royal snake game is ready! Tap below to play. Choose EASY for a slower pace or HARD for a faster challenge. Use the on-screen arrows or swipe to guide your snake.\n\n${url}\n\n💕 Princess Games`
+        : `${title}\n\nTap the link below to open your game. It runs in your phone browser — no separate app installation needed.\n\n${url}\n\n💕 Have fun!`;
       await sock.sendMessage(message.key.remoteJid, { text }, { quoted: message });
     }
   );
