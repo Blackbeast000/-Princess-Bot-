@@ -15,7 +15,7 @@ const gameCommands = [
   ["rps","rps"],["rpsgame","rps"],
   ["trivia","trivia"],["answer","trivia"],["scramble","scramble"],["unscramble","scramble"],
   ["hangman","hangman"],["hmguess","hangman"],["hangmangame","hangman"],
-  ["mathquiz","2048"],["mathans","2048"],["dice","dice"],["coinflip","coin"],
+  ["mathquiz","mathquiz"],["mathans","mathquiz"],["dice","dice"],["coinflip","coin"],
   ["wouldyou","wouldyou"],["wyr","wouldyou"],["wordchain","wordchain"],["wcg","wordchain"],
   ["emojiquiz","emojiquiz"],["eqanswer","emojiquiz"],["sporttrivia","sporttrivia"],["sportanswer","sporttrivia"],
   ["endgame","menu"],["tetris","tetris"],["2048","2048"],["flappy","flappy"],
