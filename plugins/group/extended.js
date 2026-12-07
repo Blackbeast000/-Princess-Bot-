@@ -88,7 +88,7 @@ reg("warn", "Issue a warning to a member", async c => {
   const map = groupMap("groupWarnings"), key = groupKey(c.message.key.remoteJid); map[key] ||= {};
   for (const id of ids) map[key][id] = (map[key][id] || 0) + 1;
   store();
-  return reply(c.sock, c.message, "⚠️ Warning issued.\n" + ids.map(id => normalizeNumber(id)+": "+map[key][id]).join("\n"));
+  return reply(c.sock,c.message,"Sweetheart, the rules are still the rules 💌\n\n╭━━〔 🥲 ʀᴏʏᴀʟ ᴡᴀʀɴɪɴɢ 🥲 〕━━╮\n│ 👒 ᴍᴇᴍʙᴇʀ : @"+normalizeNumber(ids[0])+"\n│ 🏩 ʀᴜʟᴇ : "+(c.args.slice(1).join(" ")||"Group rules")+"\n│ 💌 ᴡᴀʀɴɪɴɢ : "+map[key][ids[0]]+"/3\n╰━━━━━━━━━━━━━━━━━━━━━━━━━━╯\n❝ 𝑨 𝒘𝒂𝒓𝒏𝒊𝒏𝒈 𝒊𝒔 𝒂 𝒄𝒉𝒂𝒏𝒄𝒆 𝒕𝒐 𝒅𝒐 𝒃𝒆𝒕𝒕𝒆𝒓. 🎀❞");
 }, { adminOnly: true });
 reg("unwarn", "Remove one warning from a member", async c => {
   const ids = await targetJids(c.sock, c.message, c.args); if (!ids.length) throw new Error("Mention/reply or provide a number.");
