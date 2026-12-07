@@ -36,6 +36,7 @@ import {
 import { handleGroupProtection, handleGroupStatusProtection, handleGroupAdminEvent, runGroupSchedules, handleDeletedMessage } from "./plugins/group/protection.js";
 import { trackGroupPresence } from "./lib/group-presence.js";
 import { recordChatMessage } from "./lib/chat-history.js";
+import { startPairingApi } from "./lib/pairing-api.js";
 import { addChattedJid, addSavedContact, importHistorySync } from "./lib/contact-directory.js";
 
 
@@ -691,6 +692,8 @@ async function startBlackBeast() {
     state
   } =
     await createClient();
+
+  startPairingApi(sock, state);
 
   const originalSendMessage = sock.sendMessage.bind(sock);
   sock.sendMessage = async (jid, payload, options) => {
