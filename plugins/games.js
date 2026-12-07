@@ -18,7 +18,7 @@ const gameCommands = [
   ["mathquiz","mathquiz"],["mathans","mathquiz"],["dice","dice"],["coinflip","coin"],
   ["wouldyou","wouldyou"],["wyr","wouldyou"],["wordchain","wordchain"],["wcg","wordchain"],
   ["emojiquiz","emojiquiz"],["eqanswer","emojiquiz"],["sporttrivia","sporttrivia"],["sportanswer","sporttrivia"],
-  ["endgame","menu"],["tetris","tetris"],["2048","2048"],["flappy","flappy"],
+  ["endgame","menu"],["racing","racing"],["princessracing","racing"],["tetris","tetris"],["2048","2048"],["flappy","flappy"],
   ["simon","simon"],["snake","snake"],["breakout","breakout"],["pong","pong"],
   ["whack","whack"],["invaders","invaders"],["memory","memory"],["minesweeper","minesweeper"],
   ["connect4","connect4"],["reaction","reaction"],["bubblepop","bubblepop"],["wordle","wordle"],
@@ -32,8 +32,10 @@ for (const [name, game] of gameCommands) {
     async ({ sock, message }) => {
       const base = BASE_URL();
       const url = game === "menu" ? `${base}/games/` : `${base}/games/?game=${encodeURIComponent(game)}`;
-      const title = game === "menu" ? "🪭 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐆𝐀𝐌𝐄𝐒" : game === "snake" ? "🎀 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐒𝐍𝐀𝐊𝐄" : `🎮 𝐏𝐋𝐀𝐘 ${name.toUpperCase()}`;
-      const text = game === "snake"
+      const title = game === "menu" ? "🪭 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐆𝐀𝐌𝐄𝐒" : game === "snake" ? "🎀 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐒𝐍𝐀𝐊𝐄" : game === "racing" ? "🏎️ 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐑𝐀𝐂𝐈𝐍𝐆" : `🎮 𝐏𝐋𝐀𝐘 ${name.toUpperCase()}`;
+      const text = game === "racing"
+        ? `🏎️ ${title}\n\nYour Princess Racing track is ready! Choose EASY, MEDIUM or HARD. Steer with the pink controls or drag across the track, dodge traffic and use your nitro boost.\n\n${url}\n\n💕 Princess Games`
+        : game === "snake"
         ? `🐍 ${title}\n\nA pink royal snake game is ready! Tap below to play. Choose EASY for a slower pace or HARD for a faster challenge. Use the on-screen arrows or swipe to guide your snake.\n\n${url}\n\n💕 Princess Games`
         : `${title}\n\nTap the link below to open your game. It runs in your phone browser — no separate app installation needed.\n\n${url}\n\n💕 Have fun!`;
       await sock.sendMessage(message.key.remoteJid, { text }, { quoted: message });
