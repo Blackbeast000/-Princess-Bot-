@@ -11,10 +11,10 @@ const save = (key, value) => {
   saveSettings(settings);
 };
 
-const frame = (body) => `╭━━〔 ♛ 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 〕━━╮
+const frame = (body) => `╭━━〔 ♛ 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒𝐒𝐒 〕━━╮
 ${body}
 
-      🥀 𓉳 𝐏𝐫𝐢𝐧𝐜𝐞𝐬𝐬 🥀
+      🥀 𓉳 𝐏𝐫𝐢𝐧𝐜𝐞𝐬𝐬𝐬𝐬 🥀
 ╰━━━━━━━━━━━━━━╯`;
 
 const send = (sock, message, body) => sock.sendMessage(message.key.remoteJid, {
