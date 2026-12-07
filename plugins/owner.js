@@ -6,7 +6,7 @@ import { getSender, normalizeNumber } from "../lib/message.js";
 const started=Date.now();
 const reg=(name,description,handler,aliases=[])=>registerCommand({name,aliases,category:"owner",description,ownerOnly:true},handler);
 const jidOf=(n)=>String(n||"").replace(/[^0-9]/g,"")+"@s.whatsapp.net";
-const say=(sock,jid,text,quoted)=>sock.sendMessage(jid,{text:String(text??"")+"\n\n╭━━〔 ♛ 𝐏𝐑𝐈𝐍𝐂𝐄 〕━━╮\n┃ 🥀 𓉳 𝐏𝐫𝐢𝐧𝐜𝐞 🥀\n╰━━━━━━━━━━━━━━╯"},{quoted});
+const say=(sock,jid,text,quoted)=>sock.sendMessage(jid,{text:String(text??"")+"\n\n💒 𝑷𝒓𝒊𝒏𝒄𝒆𝒔𝒔 𝑩𝒐𝒕 — 𝑹𝒐𝒚𝒂𝒍 𝑬𝒎𝒑𝒊𝒓𝒆\n👑 𝑹𝒖𝒍𝒆 𝒘𝒊𝒕𝒉 𝒈𝒓𝒂𝒄𝒆, 𝒑𝒓𝒐𝒕𝒆𝒄𝒕 𝒘𝒊𝒕𝒉 𝒍𝒐𝒗𝒆. 🎀"},{quoted});
 const store=(key,value)=>{settings[key]=value;saveSettings(settings);};
 function quotedInfo(message){
  const m=message.message||{};
@@ -17,7 +17,11 @@ function formatTime(ms){
  const s=Math.floor(ms/1000),d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60),sec=s%60;
  return [d+"d",h+"h",m+"m",sec+"s"].join(" ");
 }
-reg("support","Show support contact",async({sock,message})=>say(sock,message.key.remoteJid,"♛ Princess support\nContact the bot owner: wa.me/"+config.OWNER_NUMBER,message));
+reg("owner","Show the royal owner contact",async({sock,message})=>say(sock,message.key.remoteJid,"Your royal contact is right here 🤭💗\n\n╭━━〔 👑 ᴏᴡɴᴇʀ 〕━━╮\n│ 💌 Contact the owner below.\n│ wa.me/"+String(config.OWNER_NUMBER||"").replace(/[^0-9]/g,"")+"\n╰━━━━━━━━━━━━━━━━━━╯",message));
+reg("profile","Show the Princess Bot profile",async({sock,message})=>say(sock,message.key.remoteJid,"A little royal profile for you 🎀\n\n╭━━〔 💒 ᴘʀᴏғɪʟᴇ 〕━━╮\n│ 👒 Here's the profile.\n│ 💗 Name : "+(settings.botName||config.BOT_NAME||"Princess Bot")+"\n╰━━━━━━━━━━━━━━━━━━╯",message));
+reg("support","Show support contact",async({sock,message})=>say(sock,message.key.remoteJid,"Need a little assistance, sweetheart? 💗\n\n╭━━〔 💌 sᴜᴘᴘᴏʀᴛ 〕━━╮\n│ 🦋 Support information is ready.\n│ wa.me/"+String(config.OWNER_NUMBER||"").replace(/[^0-9]/g,"")+"\n╰━━━━━━━━━━━━━━━━━━╯",message));
+reg("ping","Check bot response speed",async({sock,message})=>{const start=Date.now();await sock.sendMessage(message.key.remoteJid,{text:"Did you blink? Princess already replied 🤭\n\n╭━━〔 ⚡ ᴘɪɴɢ 〕━━╮\n│ 💌 Speed : "+(Date.now()-start)+" ms\n│ 🎀 Status : Excellent\n╰━━━━━━━━━━╯"},{quoted:message});});
+reg("runtime","Show bot uptime",async({sock,message})=>say(sock,message.key.remoteJid,"Still awake, still running 💒\n\n╭━━〔 ⏳ ᴜᴘᴛɪᴍᴇ 〕━━╮\n│ 💌 Runtime : "+formatTime(Date.now()-started)+"\n│ 🧺 Status : Active\n╰━━━━━━━━━━━━━━━━━━╯",message));
 reg("feedback","Send feedback to the owner",async({sock,message,args})=>{
  const body=args.join(" ").trim(); if(!body) throw new Error("Usage: .feedback your message");
  await sock.sendMessage(jidOf(config.OWNER_NUMBER),{text:"📩 BOT FEEDBACK\nFrom: "+message.key.remoteJid+"\n\n"+body});
