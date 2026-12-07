@@ -36,14 +36,19 @@ const PROTECTION_LABELS = {
 };
 function protectionActiveText(key) {
   const item = PROTECTION_LABELS[key] || ["🎀", "Protection", "Pretty protection, royal power.", key, "Action taken", "Soft in style, strong in protection. 👑"];
-  const title = key === "antibadword" ? "🌷 𝐁𝐚𝐝 𝐖𝐨𝐫𝐝 𝐏𝐫𝐨𝐭𝐞𝐜𝐭𝐢𝐨𝐧 𝐢𝐬 𝐀𝐜𝐭𝐢𝐯𝐞 !" : item[0] + " 𝐀𝐧𝐭𝐢-" + item[1] + " 𝐢𝐬 𝐀𝐜𝐭𝐢𝐯𝐞 !";
+  const title = key === "antibadword" ? "🌷 𝐁𝐚𝐝 𝐖𝐨𝐫𝐝 𝐏𝐫𝐨𝐭𝐞𝐜𝐭𝐢𝐨𝐧 𝐢𝐬 𝐀𝐜𝐭𝐢𝐯𝐞 !"
+    : key === "antigroupmention" ? "🦩 𝐆𝐫𝐨𝐮𝐩 𝐌𝐞𝐧𝐭𝐢𝐨𝐧 𝐏𝐫𝐨𝐭𝐞𝐜𝐭𝐢𝐨𝐧 𝐢𝐬 𝐀𝐜𝐭𝐢𝐯𝐞 !"
+    : key === "antiaudio" ? "🐚 𝐀𝐧𝐭𝐢-𝐀𝐮𝐝𝐢𝐨 𝐏𝐫𝐨𝐭𝐞𝐜𝐭𝐢𝐨𝐧 𝐢𝐬 𝐀𝐜𝐭𝐢𝐯𝐞 !"
+    : key === "antigroupstatus" ? "🏩 𝐆𝐫𝐨𝐮𝐩 𝐒𝐭𝐚𝐭𝐮𝐬 𝐏𝐫𝐨𝐭𝐞𝐜𝐭𝐢𝐨𝐧 𝐢𝐬 𝐀𝐜𝐭𝐢𝐯𝐞 !"
+    : key === "antibot" ? "🛡️ 𝐀𝐧𝐭𝐢-𝐁𝐨𝐭 𝐏𝐫𝐨𝐭𝐞𝐜𝐭𝐢𝐨𝐧 𝐢𝐬 𝐀𝐜𝐭𝐢𝐯𝐞 !"
+    : item[0] + " 𝐀𝐧𝐭𝐢-" + item[1] + " 𝐢𝐬 𝐀𝐜𝐭𝐢𝐯𝐞 !";
   const opener = key === "antispam" ? "Of course, Your Majesty 🤭"
     : key === "antigroupmention" ? "As you wish, Your Majesty 🤭"
     : key === "antiaudio" ? "Yes, Your Majesty 🎀"
     : key === "antifwd" ? "Certainly, Your Majesty 🤭"
     : key === "antigroupstatus" ? "Yes, Your Majesty 💒"
     : "Yes, Your Majesty 🤭";
-  return opener + "\n\n" + title + (key === "antibadword" ? "" : " 🎀") + "\n\n❝ 𝑺𝒐𝒇𝒕 𝒊𝒏 𝒔𝒕𝒚𝒍𝒆, 𝒔𝒕𝒓𝒐𝒏𝒈 𝒊𝒏 𝒑𝒓𝒐𝒕𝒆𝒄𝒕𝒊𝒐𝒏. 💕 ❞";
+  return opener + "\n\n" + title + "\n\n❝ 𝑺𝒐𝒇𝒕 𝒊𝒏 𝒔𝒕𝒚𝒍𝒆, 𝒔𝒕𝒓𝒐𝒏𝒈 𝒊𝒏 𝒑𝒓𝒐𝒕𝒆𝒄𝒕𝒊𝒐𝒏. 💕 ❞";
 }
 function protectionOffText() {
   return "As you wish, Your Majesty 🤭\n\n🎀 𝐏𝐫𝐨𝐭𝐞𝐜𝐭𝐢𝐨𝐧 𝐢𝐬 𝐍𝐨𝐰 𝐎𝐟𝐟 !\n\n❝ 𝑬𝒗𝒆𝒏 𝒂 𝒒𝒖𝒆𝒆𝒏 𝒌𝒏𝒐𝒘𝒔 𝒘𝒉𝒆𝒏 𝒕𝒐 𝒓𝒆𝒍𝒂𝒙. 💕 ❞";
