@@ -148,7 +148,7 @@ registerCommand(
       sock,
       message,
 
-`👥 *GROUP INFO*
+`╭━━〔 💒 𝐑𝐎𝐘𝐀𝐋 𝐂𝐎𝐔𝐑𝐓 𝐈𝐍𝐅𝐎 💒 〕━━╮
 
 📛 Name:
 ${meta.subject}
@@ -204,7 +204,7 @@ registerCommand(
       return reply(
         sock,
         message,
-        "🔓 Group opened."
+        "Yes, Your Majesty 🤭\n\n🔓 𝐓𝐇𝐄 𝐑𝐎𝐘𝐀𝐋 𝐂𝐎𝐔𝐑𝐓 𝐈𝐒 𝐎𝐏𝐄𝐍 ! 🎀"
       );
     }
 
@@ -222,7 +222,7 @@ registerCommand(
       return reply(
         sock,
         message,
-        "🔒 Group closed."
+        "As you wish, Your Majesty 🤭\n\n🔒 𝐓𝐇𝐄 𝐑𝐎𝐘𝐀𝐋 𝐂𝐎𝐔𝐑𝐓 𝐈𝐒 𝐂𝐋𝐎𝐒𝐄𝐃 ! 🎀"
       );
     }
 
@@ -264,7 +264,7 @@ registerCommand(
       sock,
       message,
 
-      `🔗 https://chat.whatsapp.com/${code}`
+      `💒 𝐆𝐑𝐎𝐔𝐏 𝐈𝐍𝐕𝐈𝐓𝐄 𝐋𝐈𝐍𝐊 💌\n\nhttps://chat.whatsapp.com/${code}`
     );
   }
 );
