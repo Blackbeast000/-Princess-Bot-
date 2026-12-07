@@ -36,7 +36,7 @@ function need(t, usage) {
 }
 
 reg("ask", "Ask Princess AI using Groq", async ({ sock, message, text }) =>
-  send(sock, message, "🧠 PRINCE AI · GROQ", await chat(need(text, ".ask your question"))), ["ai", "gpt", "chatbot"]);
+  send(sock, message, "🧠 PRINCESS AI · GROQ", await chat(need(text, ".ask your question"))), ["ai", "gpt", "chatbot"]);
 reg("codeai", "Groq coding assistant", async ({ sock, message, text }) =>
   send(sock, message, "💻 CODE INTELLIGENCE", await chat(need(text, ".codeai describe your coding task"), "You are a senior software engineer. Give correct, secure, runnable code with a brief explanation. Ask for missing requirements only when essential.")), ["codegen"]);
 reg("summarize", "Summarize text with Groq", async ({ sock, message, text }) =>
