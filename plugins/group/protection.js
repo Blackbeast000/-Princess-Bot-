@@ -50,6 +50,15 @@ function protectionOffText() {
 }
 function protectionViolationText(key, mention, count, limit, deleted, kicked, botAdmin, reason) {
   const item = PROTECTION_LABELS[key] || ["🎀", "Protection", "Keep the royal court in order.", reason || "follow the group rules", "ᴍᴇssᴀɢᴇ ʀᴇᴍᴏᴠᴇᴅ", "Pretty courts have their limits."];
+  const finalQuote = key === "antilink" ? "❝ 𝑺𝒐𝒎𝒆 𝒓𝒖𝒍𝒆𝒔 𝒂𝒓𝒆 𝒎𝒂𝒅𝒆 𝒕𝒐 𝒃𝒆 𝒌𝒆𝒑𝒕, 𝒏𝒐𝒕 𝒃𝒓𝒐𝒌𝒆𝒏. 🫦❞"
+    : key === "antispam" ? "❝ 𝑬𝒗𝒆𝒏 𝒂 𝒒𝒖𝒆𝒆𝒏 𝒏𝒆𝒆𝒅𝒔 𝒂 𝒍𝒊𝒕𝒕𝒍𝒆 𝒑𝒆𝒂𝒄𝒆. 👑 ❞"
+    : key === "antibadword" ? "❝ 𝑨 𝒄𝒍𝒂𝒔𝒔𝒚 𝒍𝒂𝒅𝒚 𝒌𝒆𝒆𝒑𝒔 𝒉𝒆𝒓 𝒘𝒐𝒓𝒅𝒔 𝒑𝒓𝒆𝒕𝒕𝒚. 💕 ❞"
+    : key === "antigroupmention" ? "❝ 𝑻𝒉𝒆 𝒒𝒖𝒆𝒆𝒏 𝒅𝒐𝒆𝒔𝒏'𝒕 𝒏𝒆𝒆𝒅 𝒕𝒐 𝒔𝒖𝒎𝒎𝒐𝒏 𝒆𝒗𝒆𝒓𝒚𝒐𝒏𝒆. 🫦 ❞"
+    : key === "antiaudio" ? "❝ 𝑨 𝒍𝒊𝒕𝒕𝒍𝒆 𝒑𝒆𝒂𝒄𝒆 𝒂𝒏𝒅 𝒒𝒖𝒊𝒆𝒕 𝒏𝒆𝒗𝒆𝒓 𝒉𝒖𝒓𝒕 𝒂𝒏𝒚𝒐𝒏𝒆. 🦋 ❞"
+    : key === "antifwd" ? "❝ 𝑺𝒕𝒂𝒚 𝒄𝒍𝒂𝒔𝒔𝒚, 𝒂𝒏𝒅 𝒌𝒆𝒆𝒑 𝒕𝒉𝒆 𝒄𝒉𝒂𝒕 𝒊𝒏 𝒐𝒓𝒅𝒆𝒓. 👑 ❞"
+    : key === "antigroupstatus" ? "❝ 𝑵𝒐𝒕 𝒆𝒗𝒆𝒓𝒚 𝒔𝒕𝒂𝒈𝒆 𝒊𝒔 𝒐𝒑𝒆𝒏 𝒕𝒐 𝒆𝒗𝒆𝒓𝒚 𝒍𝒂𝒅𝒚. 👑 ❞"
+    : key === "antibot" ? "❝ 𝑻𝒉𝒆 𝒒𝒖𝒆𝒆𝒏 𝒄𝒉𝒐𝒐𝒔𝒆𝒔 𝒘𝒉𝒐 𝒆𝒏𝒕𝒆𝒓𝒔 𝒉𝒆𝒓 𝒄𝒐𝒖𝒓𝒕. 🫦 ❞"
+    : item[5];
   const opener = key === "antilink" ? "Hey stop, Stop sending link !💌🤭"
     : key === "antispam" ? "Darling, Easy with the messages !🌊🤭"
     : key === "antibadword" ? "Oh darling, Mind your language !💌🙈"
@@ -67,7 +76,7 @@ function protectionViolationText(key, mention, count, limit, deleted, kicked, bo
     "│ 🧺 ᴀᴄᴛɪᴏɴ : " + action,
     "│ 🥲 ᴡᴀʀɴɪɴɢ : " + count,
     "╰━━━━━━━━━━━━━━━━━━━━━━━━━━╯", "",
-    "❝ 𝑺𝒐𝒎𝒆 𝒓𝒖𝒍𝒆𝒔 𝒂𝒓𝒆 𝒎𝒂𝒅𝒆 𝒕𝒐 𝒃𝒆 𝒌𝒆𝒑𝒕, 𝒏𝒐𝒕 𝒃𝒓𝒐𝒌𝒆𝒏. 🫦❞"];
+    finalQuote];
   if (count >= limit) lines.splice(7, 0, "│ 🚪 ᴀᴄᴛɪᴏɴ : " + (kicked ? "ᴍᴇᴍʙᴇʀ ᴋɪᴄᴋᴇᴅ" : "ᴋɪᴄᴋ ғᴀɪʟᴇᴅ — Princess Bot needs admin rights"));
   return lines.join("\n");
 }
