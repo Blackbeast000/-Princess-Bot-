@@ -5,8 +5,7 @@ const reg = (name, description, handler) =>
   registerCommand({ name, category: "owner", description, ownerOnly: true }, handler);
 
 const frame = body =>
-  "╭━━〔 ♛ 𝐏𝐑𝐈𝐍𝐂𝐄 〕━━╮\n" + body +
-  "\n\n      🥀 𓉳 𝐏𝐫𝐢𝐧𝐜𝐞 🥀\n╰━━━━━━━━━━━━━━╯";
+  `╭━━〔 🎀 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐁𝐎𝐓 🎀 〕━━╮\n${body}\n\n❝ 𝑺𝒐𝒇𝒕 𝒊𝒏 𝒔𝒕𝒚𝒍𝒆, 𝒔𝒕𝒓𝒐𝒏𝒈 𝒊𝒏 𝒑𝒐𝒘𝒆𝒓. ❞\n╰━━━━━━━━━━━━━━━━━━━━━━━━━━╯`;
 
 reg("chatted", "List phone numbers from previous private WhatsApp chats", async ({ sock, message, args }) => {
   const rows = getContactDirectory("chatted");
