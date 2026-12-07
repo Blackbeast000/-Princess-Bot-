@@ -143,7 +143,7 @@ registerCommand(
     await reply(
       sock,
       message,
-      "🌍 Princess Bot is now PUBLIC."
+      "Yes, Your Majesty 🤭\n\n🌍 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐁𝐎𝐓 𝐈𝐒 𝐍𝐎𝐖 𝐏𝐔𝐁𝐋𝐈𝐂 ! 🎀"
     );
   }
 );
@@ -171,7 +171,7 @@ registerCommand(
     await reply(
       sock,
       message,
-      "🔐 Princess Bot is now PRIVATE."
+      "As you wish, Your Majesty 🤭\n\n🔒 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐁𝐎𝐓 𝐈𝐒 𝐍𝐎𝐖 𝐏𝐑𝐈𝐕𝐀𝐓𝐄 ! 🎀"
     );
   }
 );
@@ -220,7 +220,7 @@ registerCommand(
     await reply(
       sock,
       message,
-      `✅ Prefix changed to: ${prefix}`
+      `🎀 𝐏𝐑𝐄𝐅𝐈𝐗 𝐂𝐇𝐀𝐍𝐆𝐄𝐃 !\n\n👒 New prefix: ${prefix}`
     );
   }
 );
@@ -235,14 +235,14 @@ registerCommand(
   },
   async ({ sock, message, args }) => {
     const name = args.join(" ").trim();
-    if (!name) return reply(sock, message, "Usage: .setname Princess Bot");
+    if (!name) return reply(sock, message, "🎀 Usage: .setname Princess Bot");
     settings.botName = name;
     config.BOT_NAME = name;
     save();
     await sock.updateProfileName(name).catch(error => {
       console.log("WhatsApp profile name update failed:", error?.message || error);
     });
-    return reply(sock, message, "✅ Bot name changed everywhere to: " + name + "\nThe new name is saved and will remain after restart.");
+    return reply(sock, message, "🎀 𝐁𝐎𝐓 𝐍𝐀𝐌𝐄 𝐔𝐏𝐃𝐀𝐓𝐄𝐃 !\n\nNew name: " + name + "\nThe new name is saved and will remain after restart.");
   }
 );
 
@@ -281,7 +281,7 @@ registerCommand(
     await reply(
       sock,
       message,
-      "✅ Profile About update requested."
+      "Yes, Your Majesty 🤭\n\n🪻 𝐏𝐑𝐎𝐅𝐈𝐋𝐄 𝐀𝐁𝐎𝐔𝐓 𝐔𝐏𝐃𝐀𝐓𝐄 𝐑𝐄𝐐𝐔𝐄𝐒𝐓𝐄𝐃 !"
     );
   }
 );
@@ -313,7 +313,7 @@ registerCommand(
       return reply(
         sock,
         message,
-        "❌ Reply, mention, or provide a number."
+        "💌 Please reply, mention the member, or provide their number."
       );
     }
 
@@ -327,7 +327,7 @@ registerCommand(
     await reply(
       sock,
       message,
-      "🚫 User blocked."
+      "🛡️ 𝐔𝐒𝐄𝐑 𝐁𝐋𝐎𝐂𝐊𝐄𝐃 !"
     );
   }
 );
@@ -373,7 +373,7 @@ registerCommand(
     await reply(
       sock,
       message,
-      "✅ User unblocked."
+      "🎀 𝐔𝐒𝐄𝐑 𝐔𝐍𝐁𝐋𝐎𝐂𝐊𝐄𝐃 !"
     );
   }
 );
@@ -400,7 +400,7 @@ registerCommand(
       return reply(
         sock,
         message,
-        "✅ Blocklist is empty."
+        "🎀 The blocklist is empty, Your Majesty."
       );
     }
 
@@ -611,7 +611,7 @@ registerCommand(
     await reply(
       sock,
       message,
-      "🔄 Restarting Princess Bot..."
+      "As you wish, Your Majesty 🤭\n\n🔄 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐁𝐎𝐓 𝐈𝐒 𝐑𝐄𝐒𝐓𝐀𝐑𝐓𝐈𝐍𝐆 ..."
     );
 
 
