@@ -82,6 +82,7 @@ reg("txtsticker","Create a sticker with text over an image",async({sock,message,
   const out=await sharp(base).composite([{input:Buffer.from(svg)}]).webp({quality:82}).toBuffer();
   await sock.sendMessage(message.key.remoteJid,{sticker:out},{quoted:message});
   await sock.sendMessage(message.key.remoteJid,{text:brand("✨ Your custom sticker is ready!")},{quoted:message});
+  await sock.sendMessage(message.key.remoteJid,{text:mediaReplyTemplates.txtsticker.replaceAll("{{TEXT}}",label)},{quoted:message});
 });
 reg("tgsticker","Import a Telegram sticker pack",async({sock,message,args})=>{
   const link=args.join(" ").trim();
