@@ -71,7 +71,7 @@ reg("delsudo","Remove a sudo user",async({sock,message,args})=>{
  const c=message.message?.extendedTextMessage?.contextInfo;const num=normalizeNumber(c?.mentionedJid?.[0]||args[0]||"");if(!num)throw new Error("Mention or provide a sudo number.");
  store("sudo",(settings.sudo||[]).filter(x=>x!==num));return say(sock,message.key.remoteJid,"Royal assistant access withdrawn 💌\n\n╭━━〔 🎀 sᴜᴅᴏ ʀᴇᴍᴏᴠᴇᴅ 🎀 〕━━╮\n│ 👒 User : @"+num+"\n│ 🧺 Access : Revoked\n╰━━━━━━━━━━━━━━━━━━━━╯",message);
 });
-reg("listsudo","List sudo users",async({sock,message})=>say(sock,message.key.remoteJid,"♛ SUDO USERS\n"+((settings.sudo||[]).map((n,i)=>(i+1)+". "+n).join("\n")||"No sudo users."),message));
+reg("listsudo","List sudo users",async({sock,message})=>{const list=settings.sudo||[];return say(sock,message.key.remoteJid,"Here is the royal assistant list 🤭\n\n╭━━〔 👑 sᴜᴅᴏ ʟɪsᴛ 👑 〕━━╮\n│ 💌 Total : "+list.length+"\n│ 🎀 Members : "+(list.map(n=>"@"+n).join(", ")||"None")+"\n╰━━━━━━━━━━━━━━━━━━╯",message);});
 reg("listblocked","List blocked contacts",async({sock,message})=>{
  const rows=await sock.fetchBlocklist();return say(sock,message.key.remoteJid,"Your blocked contacts are ready 💌\n\n╭━━〔 🚫 ʙʟᴏᴄᴋᴇᴅ ʟɪsᴛ 〕━━╮\n│ 🎀 Total : "+(rows||[]).length+"\n│ 💌 Contacts : "+((rows||[]).join(", ")||"None")+"\n╰━━━━━━━━━━━━━━━━━━╯",message);
 });
