@@ -25,7 +25,7 @@ reg("runtime","Show bot uptime",async({sock,message})=>say(sock,message.key.remo
 reg("feedback","Send feedback to the owner",async({sock,message,args})=>{
  const body=args.join(" ").trim(); if(!body) throw new Error("Usage: .feedback your message");
  await sock.sendMessage(jidOf(config.OWNER_NUMBER),{text:"📩 BOT FEEDBACK\nFrom: "+message.key.remoteJid+"\n\n"+body});
- return say(sock,message.key.remoteJid,"✅ Feedback sent to the owner.",message);
+ return say(sock,message.key.remoteJid,"Your thoughts have reached the royal desk 🥹💌\n\n╭━━〔 🎀 ғᴇᴇᴅʙᴀᴄᴋ 〕━━╮\n│ 💗 Message received.\n│ 🧺 Status : Submitted\n╰━━━━━━━━━━━━━━━━━━━━╯",message);
 });
 reg("command","Rename any bot command; the old name stops working",async({sock,message,args})=>{
  const oldName=String(args[0]||"").replace(/^\./,"").trim().toLowerCase();
@@ -34,7 +34,7 @@ reg("command","Rename any bot command; the old name stops working",async({sock,m
  const result=renameCommand(oldName,newName);
  return say(sock,message.key.remoteJid,"👑 COMMAND RENAMED\n\n✅ Old command: ."+result.oldName+" (disabled)\n✨ New command: ."+result.newName+"\n\nThe new name is saved permanently, including after Railway restarts.",message);
 });
-reg("setalive","Change the alive message",async({sock,message,args})=>{const v=args.join(" ").trim();if(!v)throw new Error("Usage: .setalive your message");store("aliveText",v);return say(sock,message.key.remoteJid,"✅ Alive message updated.",message);});
+reg("setalive","Change the alive message",async({sock,message,args})=>{const v=args.join(" ").trim();if(!v)throw new Error("Usage: .setalive your message");store("aliveText",v);return say(sock,message.key.remoteJid,"A new royal greeting has been saved 🤭💗\n\n╭━━〔 🎀 ᴀʟɪᴠᴇ ᴜᴘᴅᴀᴛᴇᴅ 🎀 〕━━╮\n│ 💌 New message : "+v+"\n│ 🧺 Status : Saved\n╰━━━━━━━━━━━━━━━━━━━━━━━━━━╯",message);});
 
 reg("setaliveimage","Set the image displayed by .alive",async({sock,message,args})=>{
  const input=args.join(" ").trim();
@@ -65,11 +65,11 @@ reg("delaliveimage","Remove the image displayed by .alive",async({sock,message})
 reg("setsudo","Add a sudo user",async({sock,message,args})=>{
  const c=message.message?.extendedTextMessage?.contextInfo; const num=normalizeNumber(c?.mentionedJid?.[0]||args[0]||"");
  if(!num)throw new Error("Mention a user or provide a phone number.");
- const list=settings.sudo||[]; if(!list.includes(num))list.push(num);store("sudo",list);return say(sock,message.key.remoteJid,"✅ Added "+num+" as sudo.",message);
+ const list=settings.sudo||[]; if(!list.includes(num))list.push(num);store("sudo",list);return say(sock,message.key.remoteJid,"A new royal assistant has arrived 👑\n\n╭━━〔 💒 sᴜᴅᴏ ᴀᴅᴅᴇᴅ 💒 〕━━╮\n│ 💌 User : @"+num+"\n│ 🎀 Access : Granted\n╰━━━━━━━━━━━━━━━━━━╯",message);
 });
 reg("delsudo","Remove a sudo user",async({sock,message,args})=>{
  const c=message.message?.extendedTextMessage?.contextInfo;const num=normalizeNumber(c?.mentionedJid?.[0]||args[0]||"");if(!num)throw new Error("Mention or provide a sudo number.");
- store("sudo",(settings.sudo||[]).filter(x=>x!==num));return say(sock,message.key.remoteJid,"✅ Removed "+num+" from sudo.",message);
+ store("sudo",(settings.sudo||[]).filter(x=>x!==num));return say(sock,message.key.remoteJid,"Royal assistant access withdrawn 💌\n\n╭━━〔 🎀 sᴜᴅᴏ ʀᴇᴍᴏᴠᴇᴅ 🎀 〕━━╮\n│ 👒 User : @"+num+"\n│ 🧺 Access : Revoked\n╰━━━━━━━━━━━━━━━━━━━━╯",message);
 });
 reg("listsudo","List sudo users",async({sock,message})=>say(sock,message.key.remoteJid,"♛ SUDO USERS\n"+((settings.sudo||[]).map((n,i)=>(i+1)+". "+n).join("\n")||"No sudo users."),message));
 reg("listblocked","List blocked contacts",async({sock,message})=>{
@@ -85,7 +85,7 @@ reg("setpp","Set bot profile picture from replied image",async({sock,message})=>
 reg("delpp","Remove bot profile picture",async({sock,message})=>{await sock.removeProfilePicture(sock.user.id);return say(sock,message.key.remoteJid,"✅ Bot profile picture removed.",message);});
 reg("setppname","Change bot WhatsApp display name",async({sock,message,args})=>{const n=args.join(" ").trim();if(!n)throw new Error("Usage: .setppname Princess 🥀");await sock.updateProfileName(n);return say(sock,message.key.remoteJid,"✅ Bot name updated.",message);});
 reg("getpp","Get profile picture URL for this chat/user",async({sock,message})=>{const jid=message.message?.extendedTextMessage?.contextInfo?.participant||message.key.remoteJid;const url=await sock.profilePictureUrl(jid,"image").catch(()=>null);if(!url)throw new Error("No profile picture is available.");return sock.sendMessage(message.key.remoteJid,{image:{url},caption:"🖼️ 𝐏𝐑𝐎𝐅𝐈𝐋𝐄 𝐏𝐈𝐂𝐓𝐔𝐑𝐄\n\n╭━━〔 ♛ 𝐏𝐑𝐈𝐍𝐂𝐄 〕━━╮\n┃ 🥀 𓉳 𝐏𝐫𝐢𝐧𝐜𝐞 🥀\n╰━━━━━━━━━━━━━━╯"},{quoted:message});});
-reg("getname","Show the sender's WhatsApp name",async({sock,message})=>{const name=message.pushName||"Name not available";return say(sock,message.key.remoteJid,"👤 WhatsApp name: "+name,message);});
+reg("getname","Show the sender's WhatsApp name",async({sock,message})=>{const name=message.pushName||"Name not available";return say(sock,message.key.remoteJid,"Here is the current profile name 💗\n\n╭━━〔 👒 ᴘʀᴏғɪʟᴇ ɴᴀᴍᴇ 〕━━╮\n│ 💌 Name : "+name+"\n╰━━━━━━━━━━━━━━━━━━╯",message);});
 reg("pinchat","Pin this chat",async({sock,message})=>{await sock.chatModify({pin:true},message.key.remoteJid);return say(sock,message.key.remoteJid,"📌 Chat pinned (if supported by this WhatsApp session).",message);});
 reg("unpinchat","Unpin this chat",async({sock,message})=>{await sock.chatModify({pin:false},message.key.remoteJid);return say(sock,message.key.remoteJid,"📌 Chat unpinned (if supported by this WhatsApp session).",message);});
 reg("join","Join a WhatsApp group invite link",async({sock,message,text})=>{const code=String(text||"").match(/chat\.whatsapp\.com\/([A-Za-z0-9]+)/)?.[1];if(!code)throw new Error("Usage: .join https://chat.whatsapp.com/INVITECODE");const result=await sock.groupAcceptInvite(code);return say(sock,message.key.remoteJid,"✅ Joined group: "+result,message);});
