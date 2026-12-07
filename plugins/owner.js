@@ -73,7 +73,7 @@ reg("delsudo","Remove a sudo user",async({sock,message,args})=>{
 });
 reg("listsudo","List sudo users",async({sock,message})=>say(sock,message.key.remoteJid,"♛ SUDO USERS\n"+((settings.sudo||[]).map((n,i)=>(i+1)+". "+n).join("\n")||"No sudo users."),message));
 reg("listblocked","List blocked contacts",async({sock,message})=>{
- const rows=await sock.fetchBlocklist();return say(sock,message.key.remoteJid,"🚫 BLOCKED CONTACTS\n"+(rows||[]).map((x,i)=>(i+1)+". "+x).join("\n")||"No blocked contacts.",message);
+ const rows=await sock.fetchBlocklist();return say(sock,message.key.remoteJid,"Your blocked contacts are ready 💌\n\n╭━━〔 🚫 ʙʟᴏᴄᴋᴇᴅ ʟɪsᴛ 〕━━╮\n│ 🎀 Total : "+(rows||[]).length+"\n│ 💌 Contacts : "+((rows||[]).join(", ")||"None")+"\n╰━━━━━━━━━━━━━━━━━━╯",message);
 });
 reg("setpp","Set bot profile picture from replied image",async({sock,message})=>{
  const q=quotedInfo(message);const m=q?.message||message.message;const img=m.imageMessage;
@@ -84,62 +84,62 @@ reg("setpp","Set bot profile picture from replied image",async({sock,message})=>
 });
 reg("delpp","Remove bot profile picture",async({sock,message})=>{await sock.removeProfilePicture(sock.user.id);return say(sock,message.key.remoteJid,"The old profile picture is gone 🤭\n\n╭━━〔 💒 ᴘɪᴄᴛᴜʀᴇ ʀᴇᴍᴏᴠᴇᴅ 〕━━╮\n│ 🧺 Status : Removed\n╰━━━━━━━━━━━━━━━━━━╯",message);});
 reg("setppname","Change bot WhatsApp display name",async({sock,message,args})=>{const n=args.join(" ").trim();if(!n)throw new Error("Usage: .setppname Princess 🥀");await sock.updateProfileName(n);return say(sock,message.key.remoteJid,"A fresh identity has been chosen 🎀\n\n╭━━〔 💗 ɴᴀᴍᴇ ᴜᴘᴅᴀᴛᴇᴅ 〕━━╮\n│ 👒 New name : "+n+"\n│ 🧺 Status : Saved\n╰━━━━━━━━━━━━━━━━━━╯",message);});
-reg("getpp","Get profile picture URL for this chat/user",async({sock,message})=>{const jid=message.message?.extendedTextMessage?.contextInfo?.participant||message.key.remoteJid;const url=await sock.profilePictureUrl(jid,"image").catch(()=>null);if(!url)throw new Error("No profile picture is available.");return sock.sendMessage(message.key.remoteJid,{image:{url},caption:"🖼️ 𝐏𝐑𝐎𝐅𝐈𝐋𝐄 𝐏𝐈𝐂𝐓𝐔𝐑𝐄\n\n╭━━〔 ♛ 𝐏𝐑𝐈𝐍𝐂𝐄 〕━━╮\n┃ 🥀 𓉳 𝐏𝐫𝐢𝐧𝐜𝐞 🥀\n╰━━━━━━━━━━━━━━╯"},{quoted:message});});
-reg("getname","Show the sender's WhatsApp name",async({sock,message})=>{const name=message.pushName||"Name not available";return say(sock,message.key.remoteJid,"Here is the current profile name 💗\n\n╭━━〔 👒 ᴘʀᴏғɪʟᴇ ɴᴀᴍᴇ 〕━━╮\n│ 💌 Name : "+name+"\n╰━━━━━━━━━━━━━━━━━━╯",message);});
+reg("getpp","Get profile picture URL for this chat/user",async({sock,message})=>{const jid=message.message?.extendedTextMessage?.contextInfo?.participant||message.key.remoteJid;const url=await sock.profilePictureUrl(jid,"image").catch(()=>null);if(!url)throw new Error("No profile picture is available.");return sock.sendMessage(message.key.remoteJid,{image:{url},caption:"Here is the profile picture you requested 🤭\n\n╭━━〔 💒 ᴘʀᴏғɪʟᴇ ᴘɪᴄᴛᴜʀᴇ 〕━━╮\n│ 🎀 Picture retrieved successfully.\n╰━━━━━━━━━━━━━━━━━━╯\n\n💒 𝑷𝒓𝒊𝒏𝒄𝒆𝒔𝒔 𝑩𝒐𝒕 — 𝑹𝒐𝒚𝒂𝒍 𝑬𝒎𝒑𝒊𝒓𝒆\n👑 𝑹𝒖𝒍𝒆 𝒘𝒊𝒕𝒉 𝒈𝒓𝒂𝒄𝒆, 𝒑𝒓𝒐𝒕𝒆𝒄𝒕 𝒘𝒊𝒕𝒉 𝒍𝒐𝒗𝒆. 🎀"},{quoted:message});});
+reg("getname","Show the sender's WhatsApp name",async({sock,message})=>{const name=message.pushName||"Name not available";return say(sock,message.key.remoteJid,"Here's the current profile name 💗\n\n╭━━〔 👒 ᴘʀᴏғɪʟᴇ ɴᴀᴍᴇ 〕━━╮\n│ 💌 Name : "+name+"\n╰━━━━━━━━━━━━━━━━━━╯",message);});
 reg("pinchat","Pin this chat",async({sock,message})=>{await sock.chatModify({pin:true},message.key.remoteJid);return say(sock,message.key.remoteJid,"This conversation has been pinned 📌\n\n╭━━〔 🎀 ᴄʜᴀᴛ ᴘɪɴɴᴇᴅ 〕━━╮\n│ 💌 Status : Pinned\n╰━━━━━━━━━━━━━━━━━━╯",message);});
 reg("unpinchat","Unpin this chat",async({sock,message})=>{await sock.chatModify({pin:false},message.key.remoteJid);return say(sock,message.key.remoteJid,"The conversation has been unpinned 💌\n\n╭━━〔 🦋 ᴄʜᴀᴛ ᴜɴᴘɪɴɴᴇᴅ 〕━━╮\n│ 🧺 Status : Unpinned\n╰━━━━━━━━━━━━━━━━━━╯",message);});
-reg("join","Join a WhatsApp group invite link",async({sock,message,text})=>{const code=String(text||"").match(/chat\.whatsapp\.com\/([A-Za-z0-9]+)/)?.[1];if(!code)throw new Error("Usage: .join https://chat.whatsapp.com/INVITECODE");const result=await sock.groupAcceptInvite(code);return say(sock,message.key.remoteJid,"✅ Joined group: "+result,message);});
-reg("joinch","Join a WhatsApp channel invite link",async({sock,message,text})=>{const code=String(text||"").match(/(?:whatsapp\.com\/channel\/|wa\.me\/channel\/)([A-Za-z0-9]+)/)?.[1];if(!code)throw new Error("Usage: .joinch channel invite link");if(!sock.newsletterAcceptInvite)throw new Error("This Baileys version does not expose channel invite joining.");const result=await sock.newsletterAcceptInvite(code);return say(sock,message.key.remoteJid,"✅ Channel joined: "+JSON.stringify(result),message);});
+reg("join","Join a WhatsApp group invite link",async({sock,message,text})=>{const code=String(text||"").match(/chat\.whatsapp\.com\/([A-Za-z0-9]+)/)?.[1];if(!code)throw new Error("Usage: .join https://chat.whatsapp.com/INVITECODE");const result=await sock.groupAcceptInvite(code);return say(sock,message.key.remoteJid,"A new royal garden awaits 🤭💒\n\n╭━━〔 🎀 ɢʀᴏᴜᴘ ᴊᴏɪɴᴇᴅ 〕━━╮\n│ 💌 Status : Successfully joined\n╰━━━━━━━━━━━━━━━━━━╯",message);});
+reg("joinch","Join a WhatsApp channel invite link",async({sock,message,text})=>{const code=String(text||"").match(/(?:whatsapp\.com\/channel\/|wa\.me\/channel\/)([A-Za-z0-9]+)/)?.[1];if(!code)throw new Error("Usage: .joinch channel invite link");if(!sock.newsletterAcceptInvite)throw new Error("This Baileys version does not expose channel invite joining.");const result=await sock.newsletterAcceptInvite(code);return say(sock,message.key.remoteJid,"Princess has entered the channel 💗\n\n╭━━〔 🦋 ᴄʜᴀɴɴᴇʟ ᴊᴏɪɴᴇᴅ 〕━━╮\n│ 💌 Status : Successfully joined\n╰━━━━━━━━━━━━━━━━━━╯",message);});
 reg("leave","Leave the current group",async({sock,message,isGroup})=>{if(!isGroup)throw new Error("Use .leave inside a group.");await sock.groupLeave(message.key.remoteJid);return say(sock,message.key.remoteJid,"Princess is leaving this little space 💌\n\n╭━━〔 🥲 ɢʀᴏᴜᴘ ʟᴇғᴛ 〕━━╮\n│ 🧺 Status : Successfully left\n╰━━━━━━━━━━━━━━━━━━╯",message);});
 reg("broadcast2","Send text to a specific number",async({sock,message,args,text})=>{
  const n=normalizeNumber(args[0]||"");const body=args.slice(1).join(" ").trim();if(!n||!body)throw new Error("Usage: .broadcast2 234XXXXXXXXX message");
- await sock.sendMessage(jidOf(n),{text:body});return say(sock,message.key.remoteJid,"✅ Message sent to "+n,message);
+ await sock.sendMessage(jidOf(n),{text:body});return say(sock,message.key.remoteJid,"The second royal announcement is on its way 💒\n\n╭━━〔 💌 ʙʀᴏᴀᴅᴄᴀsᴛ ʀᴇᴘᴏʀᴛ 〕━━╮\n│ 🎀 Sent : 1\n│ 🥲 Failed : 0\n│ 🧺 Total : 1\n╰━━━━━━━━━━━━━━━━━━╯",message);
 });
 reg("save","Save replied media to the bot's own chat",async({sock,message})=>{
  const q=quotedInfo(message);if(!q)throw new Error("Reply to a media/message with .save.");
- await sock.sendMessage(sock.user.id,q.message);return say(sock,message.key.remoteJid,"✅ Sent the replied message to the bot's saved chat.",message);
+ await sock.sendMessage(sock.user.id,q.message);return say(sock,message.key.remoteJid,"Your requested media has been saved 💗\n\n╭━━〔 💾 ᴍᴇᴅɪᴀ sᴀᴠᴇᴅ 〕━━╮\n│ 💌 Status : Successful\n╰━━━━━━━━━━━━━━━━━━━━━━╯",message);
 });
 reg("sendgclink","Send current group invite link to a number",async({sock,message,args,isGroup})=>{
  if(!isGroup)throw new Error("Use this command in a group.");
  const n=normalizeNumber(args[0]||"");if(!n)throw new Error("Usage: .sendgclink 234XXXXXXXXX");
  const code=await sock.groupInviteCode(message.key.remoteJid);await sock.sendMessage(jidOf(n),{text:"Group invite: https://chat.whatsapp.com/"+code});
- return say(sock,message.key.remoteJid,"✅ Group link sent to "+n,message);
+ return say(sock,message.key.remoteJid,"The group invitation has been delivered 💌\n\n╭━━〔 💒 ɢʀᴏᴜᴘ ʟɪɴᴋ sᴇɴᴛ 〕━━╮\n│ 🎀 Status : Delivered\n╰━━━━━━━━━━━━━━━━━━━━━━━━━━╯",message);
 });
 reg("reactch","React to a replied message with an emoji",async({sock,message,args})=>{
  const q=quotedInfo(message);const emoji=args[0];if(!q||!emoji)throw new Error("Reply to a message with .reactch ❤️");
  return sock.sendMessage(message.key.remoteJid,{react:{text:emoji,key:q.key}});
 });
-reg("idch","Show current chat/channel ID",async({sock,message})=>say(sock,message.key.remoteJid,"🆔 Chat ID: "+message.key.remoteJid,message));
+reg("idch","Show current chat/channel ID",async({sock,message})=>say(sock,message.key.remoteJid,"Here is the channel identification 💒\n\n╭━━〔 💌 ᴄʜᴀɴɴᴇʟ ɪᴅ 〕━━╮\n│ 🎀 ID : "+message.key.remoteJid+"\n╰━━━━━━━━━━━━━━━━━━━━━━╯",message));
 reg("checkidch","Check a WhatsApp channel invite/link",async({sock,message,args})=>{
  const id=args.join(" ").trim();if(!id)throw new Error("Usage: .checkidch channel ID or invite link");
  if(!sock.newsletterMetadata)throw new Error("Channel metadata lookup is unavailable in this Baileys version.");
- const code=id.match(/([A-Za-z0-9_-]{15,})/)?.[1]||id;const data=await sock.newsletterMetadata("invite",code);return say(sock,message.key.remoteJid,JSON.stringify(data,null,2),message);
+ const code=id.match(/([A-Za-z0-9_-]{15,})/)?.[1]||id;const data=await sock.newsletterMetadata("invite",code);return say(sock,message.key.remoteJid,"Checking the channel records 🔎\n\n╭━━〔 🦋 ᴄʜᴀɴɴᴇʟ ᴄʜᴇᴄᴋ 〕━━╮\n│ 💌 ID : "+id+"\n│ 🎀 Result : "+(data?.name||data?.id||"Channel found")+"\n╰━━━━━━━━━━━━━━━━━━━━━━━━━━╯",message);
 });
 for(const [name,key,desc] of [["autoviewstatus","autoViewStatus","Toggle automatic status viewing"],["alwaysonline","alwaysOnline","Toggle always-online presence"],["autoreact","autoReactMsg","Toggle automatic message reactions"],["anticall","antiCall","Toggle incoming-call rejection"]]){
  if (!getCommands().some(command => command.name === name)) reg(name,desc,async({sock,message,args})=>{
   const v=String(args[0]||"").toLowerCase();if(!["on","off"].includes(v))throw new Error("Usage: ."+name+" on/off");
-  store(key,v==="on");if(name==="alwaysonline")await sock.sendPresenceUpdate(v==="on"?"available":"unavailable").catch(()=>{});return say(sock,message.key.remoteJid,"✅ "+name+" "+v.toUpperCase(),message);
+  store(key,v==="on");if(name==="alwaysonline")await sock.sendPresenceUpdate(v==="on"?"available":"unavailable").catch(()=>{});return say(sock,message.key.remoteJid,({autoviewstatus:"Status viewing preference updated 🦋",alwaysonline:"Online presence has been updated 🤭",autoreact:"Automatic reactions have been updated 🎀",anticall:"Call protection settings updated 💌"}[name]+"\n\n╭━━〔 "+({autoviewstatus:"💒 ᴀᴜᴛᴏ ᴠɪᴇᴡ sᴛᴀᴛᴜs",alwaysonline:"💗 ᴀʟᴡᴀʏs ᴏɴʟɪɴᴇ",autoreact:"🦋 ᴀᴜᴛᴏ ʀᴇᴀᴄᴛ",anticall:"🚫 ᴀɴᴛɪᴄᴀʟʟ"}[name])+" 〕━━╮\n│ 💌 Status : "+v.toUpperCase()+"\n╰━━━━━━━━━━━━━━━━━━━━━━╯"),message);
  });
 }
 reg("listgc","List groups the bot belongs to",async({sock,message})=>{
- const groups=await sock.groupFetchAllParticipating();const rows=Object.values(groups);return say(sock,message.key.remoteJid,"👥 GROUPS ("+rows.length+")\n"+rows.map((g,i)=>(i+1)+". "+g.subject+" — "+g.id).join("\n"),message);
+ const groups=await sock.groupFetchAllParticipating();const rows=Object.values(groups);return say(sock,message.key.remoteJid,"Here are the groups in the royal archive 💒\n\n╭━━〔 🏩 ɢʀᴏᴜᴘ ᴀʀᴄʜɪᴠᴇ 〕━━╮\n│ 💌 Total groups : "+rows.length+"\n│ 🎀 Groups : "+rows.map((g,i)=>(i+1)+". "+g.subject).join(" | ")+"\n╰━━━━━━━━━━━━━━━━━━━━━━━━━━╯",message);
 });
-reg("totalcmd","Count registered commands",async({sock,message})=>say(sock,message.key.remoteJid,"⚙️ Registered commands: "+getCommands().length,message));
+reg("totalcmd","Count registered commands",async({sock,message})=>say(sock,message.key.remoteJid,"The command archive is ready 🤭\n\n╭━━〔 🎀 ᴄᴏᴍᴍᴀɴᴅ sᴛᴀᴛs 〕━━╮\n│ 💌 Total commands : "+getCommands().length+"\n╰━━━━━━━━━━━━━━━━━━╯",message));
 reg("totalmembers","Count all members across bot groups",async({sock,message})=>{
- const groups=await sock.groupFetchAllParticipating();const total=Object.values(groups).reduce((n,g)=>n+(g.participants?.length||0),0);return say(sock,message.key.remoteJid,"👥 Groups: "+Object.keys(groups).length+"\nTotal group memberships: "+total,message);
+ const groups=await sock.groupFetchAllParticipating();const total=Object.values(groups).reduce((n,g)=>n+(g.participants?.length||0),0);return say(sock,message.key.remoteJid,"Look how big the royal family has grown 💗\n\n╭━━〔 💒 ᴛᴏᴛᴀʟ ᴍᴇᴍʙᴇʀs 〕━━╮\n│ 🎀 Members : "+total+"\n╰━━━━━━━━━━━━━━━━━━╯",message);
 });
 reg("membercount","Count members in current group",async({sock,message,isGroup,groupMetadata})=>{
- if(!isGroup)throw new Error("Use .membercount inside a group.");const meta=groupMetadata||await sock.groupMetadata(message.key.remoteJid);return say(sock,message.key.remoteJid,"👥 "+meta.subject+": "+meta.participants.length+" members",message);
+ if(!isGroup)throw new Error("Use .membercount inside a group.");const meta=groupMetadata||await sock.groupMetadata(message.key.remoteJid);return say(sock,message.key.remoteJid,"Here is the member count 💌\n\n╭━━〔 👒 ᴍᴇᴍʙᴇʀ ᴄᴏᴜɴᴛ 〕━━╮\n│ 🏩 Group : "+meta.subject+"\n│ 💗 Members : "+meta.participants.length+"\n╰━━━━━━━━━━━━━━━━━━╯"",message);
 });
 reg("mblock","Block a number from messaging the bot",async({sock,message,args})=>{
  const n=normalizeNumber(args[0]||message.message?.extendedTextMessage?.contextInfo?.mentionedJid?.[0]||"");
  if(!n)throw new Error("Usage: .mblock 234XXXXXXXXX");
  await sock.updateBlockStatus(jidOf(n),"block");
- return say(sock,message.key.remoteJid,"🚫 Message access blocked for "+n,message);
+ return say(sock,message.key.remoteJid,"The contact has been added to the block list 🤭\n\n╭━━〔 🚫 ᴍᴀss ʙʟᴏᴄᴋ 〕━━╮\n│ 💌 Number : "+n+"\n│ 🧺 Status : Blocked\n╰━━━━━━━━━━━━━━━━━━━━━━╯",message);
 });
 reg("mbsearch","Search the bot's known group member list",async({sock,message,args})=>{
  const q=args.join(" ").trim().toLowerCase();if(!q)throw new Error("Usage: .mbsearch name or number");
  const groups=await sock.groupFetchAllParticipating();const hits=[];
  for(const g of Object.values(groups))for(const p of g.participants||[]){const n=normalizeNumber(p.id);if(n.includes(q)||String(p.notify||"").toLowerCase().includes(q))hits.push(g.subject+": "+(p.notify||n)+" ("+n+")");}
- return say(sock,message.key.remoteJid,"🔎 Matches: "+hits.length+"\n"+hits.slice(0,50).join("\n"),message);
+ return say(sock,message.key.remoteJid,"Searching the royal block records 💗\n\n╭━━〔 🔎 ʙʟᴏᴄᴋ sᴇᴀʀᴄʜ 〕━━╮\n│ 💌 Search : "+q+"\n│ 🎀 Result : "+(hits.slice(0,50).join(" | ")||"No matching contact found")+"\n╰━━━━━━━━━━━━━━━━━━━━━━━━━━╯",message);
 });
