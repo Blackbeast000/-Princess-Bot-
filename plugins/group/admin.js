@@ -293,7 +293,7 @@ registerCommand(
     await reply(
       sock,
       message,
-      "✅ Group invite link revoked."
+      "The old invitation has been retired 👒"
     );
   }
 );
@@ -543,7 +543,7 @@ registerCommand(
   context =>
     participantAction(
       "add",
-      "✅ Add request sent.",
+      "Welcome to the royal garden 💒🤭\n\n╭━━〔 🎀 ɴᴇᴡ ᴍᴇᴍʙᴇʀ ᴀᴅᴅᴇᴅ 🎀 〕━━╮\n│ 👒 ᴀᴄᴛɪᴏɴ : ᴀᴅᴅᴇᴅ\n╰━━━━━━━━━━━━━━━━━━━━━━━━━━╯\n❝ 𝑬𝒗𝒆𝒓𝒚 𝒏𝒆𝒘 𝒇𝒂𝒄𝒆 𝒃𝒓𝒊𝒏𝒈𝒔 𝒂 𝒏𝒆𝒘 𝒔𝒕𝒐𝒓𝒚. 💗❞",
       context
     )
 );
@@ -562,7 +562,7 @@ registerCommand(
   context =>
     participantAction(
       "remove",
-      "✅ Member removed.",
+      "A little royal goodbye for you 🤭💌\n\n╭━━〔 💒 ᴍᴇᴍʙᴇʀ ʀᴇᴍᴏᴠᴇᴅ 💒 〕━━╮\n│ 🧺 ᴀᴄᴛɪᴏɴ : ᴋɪᴄᴋᴇᴅ ᴏᴜᴛ\n╰━━━━━━━━━━━━━━━━━━━━━━━━━━╯\n❝ 𝑵𝒐 𝒅𝒓𝒂𝒎𝒂, 𝒋𝒖𝒔𝒕 𝒂 𝒍𝒊𝒕𝒕𝒍𝒆 𝒓𝒐𝒚𝒂𝒍 𝒅𝒆𝒄𝒊𝒔𝒊𝒐𝒏. 🎀❞",
       context
     )
 );
@@ -580,7 +580,7 @@ registerCommand(
   context =>
     participantAction(
       "promote",
-      "👑 Member promoted.",
+      "Someone just received a royal badge 👑💌\n\n╭━━〔 👑 ɴᴇᴡ ᴀᴅᴍɪɴ ᴀᴘᴘᴏɪɴᴛᴍᴇɴᴛ 👑 〕━━╮\n│ 🎀 ʀᴏʟᴇ : ɢʀᴏᴜᴘ ᴀᴅᴍɪɴ\n╰━━━━━━━━━━━━━━━━━━━━━━━━━━╯\n❝ 𝑨 𝒄𝒓𝒐𝒘𝒏 𝒊𝒔 𝒂 𝒓𝒆𝒔𝒑𝒐𝒏𝒔𝒊𝒃𝒊𝒍𝒊𝒕𝒚, 𝒏𝒐𝒕 𝒋𝒖𝒔𝒕 𝒂 𝒋𝒆𝒘𝒆𝒍. 👑❞",
       context
     )
 );
@@ -598,7 +598,7 @@ registerCommand(
   context =>
     participantAction(
       "demote",
-      "✅ Admin demoted.",
+      "The royal badge has been returned 💒🥲\n\n╭━━〔 👒 ᴀᴅᴍɪɴ ʀᴏʟᴇ ʀᴇᴍᴏᴠᴇᴅ 👒 〕━━╮\n│ 🧺 ɴᴇᴡ ʀᴏʟᴇ : ᴍᴇᴍʙᴇʀ\n╰━━━━━━━━━━━━━━━━━━━━━━━━━━╯\n❝ 𝑺𝒐𝒎𝒆 𝒓𝒐𝒍𝒆𝒔 𝒄𝒉𝒂𝒏𝒈𝒆, 𝒃𝒖𝒕 𝒓𝒆𝒔𝒑𝒆𝒄𝒕 𝒔𝒕𝒂𝒚𝒔. 💗❞",
       context
     )
 );
@@ -926,7 +926,7 @@ registerCommand(
     await reply(
       sock,
       message,
-      "🔒 Group muted."
+      "The garden is taking a little quiet time 🤭\n\n╭━━〔 💌 ɢʀᴏᴜᴘ ᴍᴜᴛᴇᴅ 💌 〕━━╮\n│ 🧺 ᴍᴏᴅᴇ : ᴀᴅᴍɪɴs ᴏɴʟʏ\n╰━━━━━━━━━━━━━━━━━━━━━━━━━━╯\n❝ 𝑬𝒗𝒆𝒏 𝒂 𝒍𝒐𝒗𝒆𝒍𝒚 𝒈𝒂𝒓𝒅𝒆𝒏 𝒏𝒆𝒆𝒅𝒔 𝒔𝒊𝒍𝒆𝒏𝒄𝒆. 🎀❞"
     );
   }
 );
@@ -955,7 +955,7 @@ registerCommand(
     await reply(
       sock,
       message,
-      "🔓 Group unmuted."
+      "The royal garden is lively again 💗\n\n╭━━〔 🦋 ɢʀᴏᴜᴘ ᴜɴᴍᴜᴛᴇᴅ 🦋 〕━━╮\n│ 💌 ᴍᴏᴅᴇ : ᴍᴇᴍʙᴇʀs ᴄᴀɴ sᴇɴᴅ\n╰━━━━━━━━━━━━━━━━━━━━━━━━━━╯\n❝ 𝑳𝒆𝒕 𝒕𝒉𝒆 𝒍𝒐𝒗𝒆𝒍𝒚 𝒗𝒐𝒊𝒄𝒆𝒔 𝒓𝒆𝒕𝒖𝒓𝒏. 💗❞
     );
   }
 );
