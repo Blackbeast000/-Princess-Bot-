@@ -1,5 +1,5 @@
 // Set this to the public URL of the Railway pairing API, without a trailing slash.
-const API_BASE = "https://YOUR-RAILWAY-SERVICE.up.railway.app";
+const API_BASE = "https://YOUR-RAILWAY-APP.up.railway.app";
 
 const statusText = document.getElementById("server-status");
 const statusDetail = document.getElementById("status-detail");
