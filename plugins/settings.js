@@ -11,10 +11,10 @@ const save = (key, value) => {
   saveSettings(settings);
 };
 
-const frame = (body) => `╭━━〔 ♛ 𝐏𝐑𝐈𝐍𝐂𝐄 〕━━╮
+const frame = (body) => `╭━━〔 ♛ 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 〕━━╮
 ${body}
 
-      🥀 𓉳 𝐏𝐫𝐢𝐧𝐜𝐞 🥀
+      🥀 𓉳 𝐏𝐫𝐢𝐧𝐜𝐞𝐬𝐬 🥀
 ╰━━━━━━━━━━━━━━╯`;
 
 const send = (sock, message, body) => sock.sendMessage(message.key.remoteJid, {
@@ -40,7 +40,7 @@ async function changeMode(mode, sock, message) {
   if (mode === "private") {
     return send(sock, message,
       "🔒 PRIVATE MODE ENABLED\n\n" +
-      "Black Beast will stay silent in every group where you are not an admin.\n" +
+      "Princess Bot will stay silent in every group where you are not an admin.\n" +
       "In groups where you are an admin, enable only the protections you want, for example .antilink on.\n" +
       "Existing group protections were switched OFF; turn on the ones you want in each group.");
   }
@@ -61,7 +61,7 @@ register("private", "Enable owner-admin-only group operation", async ({ sock, me
 
 register("setname", "Change the bot display name used by the bot", async ({ sock, message, args }) => {
   const name = args.join(" ").trim();
-  if (!name) throw new Error("Usage: .setname 𓉳 Prince 🥀");
+  if (!name) throw new Error("Usage: .setname 𓉳 Princess 🥀");
   save("botName", name);
   config.BOT_NAME = name;
   return send(sock, message, "👑 BOT NAME UPDATED\n\n" + name);
