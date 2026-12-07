@@ -13,17 +13,17 @@ const gameCommands = [
   ["tictactoe","tictactoe"],["ttt","tictactoe"],["tttmove","tictactoe"],["xo","tictactoe"],
   ["numguess","number"],["numbergame","number"],["guess","number"],
   ["rps","rps"],["rpsgame","rps"],
-  ["trivia","wordle"],["answer","wordle"],["scramble","wordle"],["unscramble","wordle"],
-  ["hangman","wordle"],["hmguess","wordle"],["hangmangame","wordle"],
+  ["trivia","trivia"],["answer","trivia"],["scramble","scramble"],["unscramble","scramble"],
+  ["hangman","hangman"],["hmguess","hangman"],["hangmangame","hangman"],
   ["mathquiz","2048"],["mathans","2048"],["dice","dice"],["coinflip","coin"],
-  ["wouldyou","memory"],["wyr","memory"],["wordchain","wordle"],["wcg","wordle"],
-  ["emojiquiz","memory"],["eqanswer","memory"],["sporttrivia","wordle"],["sportanswer","wordle"],
-  ["endgame","menu"],["tetris","2048"],["2048","2048"],["flappy","flappy"],
-  ["simon","memory"],["snake","snake"],["breakout","breakout"],["pong","pong"],
-  ["whack","whack"],["invaders","flappy"],["memory","memory"],["minesweeper","minesweeper"],
-  ["connect4","tictactoe"],["reaction","reaction"],["bubblepop","bubblepop"],["wordle","wordle"],
-  ["wordsearch","wordle"],["checkers","tictactoe"],["stacktower","breakout"],["sudoku","2048"],
-  ["fruitslicer","bubblepop"],["archery","reaction"],["airhockey","pong"],["chess","tictactoe"],["ludo","tictactoe"]
+  ["wouldyou","wouldyou"],["wyr","wouldyou"],["wordchain","wordchain"],["wcg","wordchain"],
+  ["emojiquiz","emojiquiz"],["eqanswer","emojiquiz"],["sporttrivia","sporttrivia"],["sportanswer","sporttrivia"],
+  ["endgame","menu"],["tetris","tetris"],["2048","2048"],["flappy","flappy"],
+  ["simon","simon"],["snake","snake"],["breakout","breakout"],["pong","pong"],
+  ["whack","whack"],["invaders","invaders"],["memory","memory"],["minesweeper","minesweeper"],
+  ["connect4","connect4"],["reaction","reaction"],["bubblepop","bubblepop"],["wordle","wordle"],
+  ["wordsearch","wordsearch"],["checkers","checkers"],["stacktower","stacktower"],["sudoku","sudoku"],
+  ["fruitslicer","fruitslicer"],["archery","archery"],["airhockey","airhockey"],["chess","chess"],["ludo","ludo"]
 ];
 
 for (const [name, game] of gameCommands) {
@@ -34,7 +34,7 @@ for (const [name, game] of gameCommands) {
       const url = game === "menu" ? `${base}/games/` : `${base}/games/?game=${encodeURIComponent(game)}`;
       const title = game === "menu" ? "🪭 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐆𝐀𝐌𝐄𝐒" : `🎮 𝐏𝐋𝐀𝐘 ${name.toUpperCase()}`;
       const text = `${title}\n\nTap the link below to open your game. It runs in your phone browser — no separate app installation needed.\n\n${url}\n\n💕 Have fun!`;
-      await sock.sendMessage(message.key.remoteJid, { text, contextInfo: { externalAdReply: { title: "Princess Games", body: "Play mini games on your phone", mediaType: 1, sourceUrl: url, renderLargerThumbnail: false } } }, { quoted: message });
+      await sock.sendMessage(message.key.remoteJid, { text }, { quoted: message });
     }
   );
 }
