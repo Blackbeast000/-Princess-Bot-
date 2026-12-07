@@ -21,28 +21,35 @@ const PROTECTIONS = {
 };
 
 
-// Princess Bot's consistent royal protection reply style.
+// Replies follow the owner's Princess Protection sample wording and layout.
 const PROTECTION_LABELS = {
-  antilink: ["🔗", "Anti-Link", "A lady knows how to keep her court classy.", "no unauthorized links", "Message removed", "Some rules are made to be kept, not broken."],
-  antispam: ["🌀", "Anti-Spam", "Less noise, more class.", "no spamming", "Spam deleted", "Even a queen needs a little peace."],
-  antibadword: ["🌷", "Anti-Bad Word", "Sweet words suit a lady best.", "keep the chat clean", "Message removed", "A classy lady keeps her words pretty."],
-  antigroupmention: ["🦩", "Anti-Group Mention", "No need to call the whole court.", "no group mention", "Message removed", "The queen doesn't need to summon everyone."],
-  antiaudio: ["🐚", "Anti-Audio", "Silence can be a very lovely sound.", "no unauthorized audio", "Audio removed", "A little peace and quiet never hurt anyone."],
-  antifwd: ["🪻", "Anti-Forward", "Some messages are better left where they belong.", "no unauthorized forwards", "Message removed", "Stay classy, and keep the chat in order."],
-  antigroupstatus: ["🏩", "Anti-Group Status", "This court is not a stage for everyone.", "admins only group status", "Status removed", "Not every stage is open to every lady."],
-  antibot: ["🛡️", "Anti-Bot", "The court is for human charm, not bot chaos.", "no unauthorized bots", "Member removed", "The queen chooses who enters her court."],
-  antitag: ["👒", "Anti-Tag", "A little attention is lovely; a whole crowd is not.", "no excessive tagging", "Message removed", "A lady knows when not to call the whole court."],
-  flood: ["🌊", "Anti-Flood", "Keep the court calm, darling.", "no rapid message flooding", "Messages removed", "Graceful chats leave room for everyone."]
+  antilink: ["🔗", "Anti-Link", "A lady knows how to keep her court classy.", "ɴᴏ ᴜɴᴀᴜᴛʜᴏʀɪᴢᴇᴅ ʟɪɴᴋs", "ᴍᴇssᴀɢᴇ ʀᴇᴍᴏᴠᴇᴅ", "Some rules are made to be kept, not broken. 🫦"],
+  antispam: ["🌀", "Anti-Spam", "Less noise, more class. 🦋", "ɴᴏ sᴘᴀᴍᴍɪɴɢ", "sᴘᴀᴍ ᴅᴇʟᴇᴛᴇᴅ", "Even a queen needs a little peace. 👑"],
+  antibadword: ["🌷", "Bad Word Protection", "Sweet words suit a lady best. 🎀", "ᴋᴇᴇᴘ ᴛʜᴇ ᴄʜᴀᴛ ᴄʟᴇᴀɴ", "ᴍᴇssᴀɢᴇ ʀᴇᴍᴏᴠᴇᴅ", "A classy lady keeps her words pretty. 💕"],
+  antigroupmention: ["🦩", "Group Mention Protection", "No need to call the whole court. 👑", "ɴᴏ ɢʀᴏᴜᴘ ᴍᴇɴᴛɪᴏɴ", "ᴍᴇssᴀɢᴇ ʀᴇᴍᴏᴠᴇᴅ", "The queen doesn't need to summon everyone. 🫦"],
+  antiaudio: ["🐚", "Anti-Audio Protection", "Silence can be a very lovely sound. 🎀", "ɴᴏ ᴜɴᴀᴜᴛʜᴏʀɪᴢᴇᴅ ᴀᴜᴅɪᴏ", "ᴀᴜᴅɪᴏ ʀᴇᴍᴏᴠᴇᴅ", "A little peace and quiet never hurt anyone. 🦋"],
+  antifwd: ["🪻", "Anti-Forward", "Some messages are better left where they belong. 💌", "ɴᴏ ᴜɴᴀᴜᴛʜᴏʀɪᴢᴇᴅ ғᴏʀᴡᴀʀᴅs", "ᴍᴇssᴀɢᴇ ʀᴇᴍᴏᴠᴇᴅ", "Stay classy, and keep the chat in order. 👑"],
+  antigroupstatus: ["🏩", "Group Status Protection", "This court is not a stage for everyone. 🎀", "ᴀᴅᴍɪɴs ᴏɴʟʏ ɢʀᴏᴜᴘ sᴛᴀᴛᴜs", "sᴛᴀᴛᴜs ʀᴇᴍᴏᴠᴇᴅ", "Not every stage is open to every lady. 👑"],
+  antibot: ["🛡️", "Anti-Bot Protection", "The court is for human charm, not bot chaos. 👑", "ɴᴏ ᴜɴᴀᴜᴛʜᴏʀɪᴢᴇᴅ ʙᴏᴛs", "ᴍᴇᴍʙᴇʀ ʀᴇᴍᴏᴠᴇᴅ", "The queen chooses who enters her court. 🫦"],
+  antitag: ["👒", "Anti-Tag", "A little attention is lovely; a whole crowd is not. 👒", "ɴᴏ ᴇxᴄᴇssɪᴠᴇ ᴛᴀɢɢɪɴɢ", "ᴍᴇssᴀɢᴇ ʀᴇᴍᴏᴠᴇᴅ", "A lady knows when not to call the whole court."],
+  flood: ["🌊", "Anti-Flood", "Keep the court calm, darling. 🌊", "ɴᴏ ʀᴀᴘɪᴅ ᴍᴇssᴀɢᴇ ғʟᴏᴏᴅɪɴɢ", "ᴍᴇssᴀɢᴇs ʀᴇᴍᴏᴠᴇᴅ", "Graceful chats leave room for everyone."]
 };
 function protectionActiveText(key) {
-  const item = PROTECTION_LABELS[key] || ["🎀", key, "Soft in style, strong in protection.", key, "Action taken", "Royal rules keep the court in order."];
-  return "Yes, Your Majesty 🤭\n\n" + item[0] + " 𝐀𝐧𝐭𝐢-" + item[1] + " 𝐢𝐬 𝐀𝐜𝐭𝐢𝐯𝐞 ! 🎀\n\n❝ 𝑺𝒐𝒇𝒕 𝒊𝒏 𝒔𝒕𝒚𝒍𝒆, 𝒔𝒕𝒓𝒐𝒏𝒈 𝒊𝒏 𝒑𝒓𝒐𝒕𝒆𝒄𝒕𝒊𝒐𝒏. 💕 ❞";
+  const item = PROTECTION_LABELS[key] || ["🎀", "Protection", "Pretty protection, royal power.", key, "Action taken", "Soft in style, strong in protection. 👑"];
+  const title = key === "antibadword" ? "🌷 𝐁𝐚𝐝 𝐖𝐨𝐫𝐝 𝐏𝐫𝐨𝐭𝐞𝐜𝐭𝐢𝐨𝐧 𝐢𝐬 𝐀𝐜𝐭𝐢𝐯𝐞 !" : item[0] + " 𝐀𝐧𝐭𝐢-" + item[1] + " 𝐢𝐬 𝐀𝐜𝐭𝐢𝐯𝐞 !";
+  const opener = key === "antispam" ? "Of course, Your Majesty 🤭"
+    : key === "antigroupmention" ? "As you wish, Your Majesty 🤭"
+    : key === "antiaudio" ? "Yes, Your Majesty 🎀"
+    : key === "antifwd" ? "Certainly, Your Majesty 🤭"
+    : key === "antigroupstatus" ? "Yes, Your Majesty 💒"
+    : "Yes, Your Majesty 🤭";
+  return opener + "\n\n" + title + (key === "antibadword" ? "" : " 🎀") + "\n\n❝ 𝑺𝒐𝒇𝒕 𝒊𝒏 𝒔𝒕𝒚𝒍𝒆, 𝒔𝒕𝒓𝒐𝒏𝒈 𝒊𝒏 𝒑𝒓𝒐𝒕𝒆𝒄𝒕𝒊𝒐𝒏. 💕 ❞";
 }
 function protectionOffText() {
   return "As you wish, Your Majesty 🤭\n\n🎀 𝐏𝐫𝐨𝐭𝐞𝐜𝐭𝐢𝐨𝐧 𝐢𝐬 𝐍𝐨𝐰 𝐎𝐟𝐟 !\n\n❝ 𝑬𝒗𝒆𝒏 𝒂 𝒒𝒖𝒆𝒆𝒏 𝒌𝒏𝒐𝒘𝒔 𝒘𝒉𝒆𝒏 𝒕𝒐 𝒓𝒆𝒍𝒂𝒙. 💕 ❞";
 }
 function protectionViolationText(key, mention, count, limit, deleted, kicked, botAdmin, reason) {
-  const item = PROTECTION_LABELS[key] || ["🎀", "Protection", "Keep the royal court in order.", reason || "follow the group rules", "Message removed", "Pretty courts have their limits."];
+  const item = PROTECTION_LABELS[key] || ["🎀", "Protection", "Keep the royal court in order.", reason || "follow the group rules", "ᴍᴇssᴀɢᴇ ʀᴇᴍᴏᴠᴇᴅ", "Pretty courts have their limits."];
   const opener = key === "antilink" ? "Hey stop, Stop sending link !💌🤭"
     : key === "antispam" ? "Darling, Easy with the messages !🌊🤭"
     : key === "antibadword" ? "Oh darling, Mind your language !💌🙈"
@@ -50,15 +57,17 @@ function protectionViolationText(key, mention, count, limit, deleted, kicked, bo
     : key === "antiaudio" ? "Darling, Let's keep the chat a little quieter !🎧🤭"
     : key === "antifwd" ? "Hey darling, Don't forward that here !💌🤭"
     : key === "antibot" ? "Oh my, A bot in the royal court !🤭"
+    : key === "antigroupstatus" ? "Excuse me, darling! This royal court has rules !🤭💒"
     : key === "antitag" ? "Darling, no need to tag the whole court !👒🤭"
     : "Darling, let's keep the royal court calm !🌊🤭";
+  const action = deleted ? item[4] : "ᴄᴏᴜʟᴅ ɴᴏᴛ ʀᴇᴍᴏᴠᴇ — ᴍᴀᴋᴇ ᴘʀɪɴᴄᴇss ʙᴏᴛ ᴀ ɢʀᴏᴜᴘ ᴀᴅᴍɪɴ";
   const lines = [opener, "", "╭━━〔 💒 ᴘʀɪɴᴄᴇss ᴘʀᴏᴛᴇᴄᴛɪᴏɴ 💒 〕━━╮",
     "│ 👒 ᴍᴇᴍʙᴇʀ : " + mention,
     "│ 🏩 ʀᴜʟᴇ : " + item[3],
-    "│ 🧺 ᴀᴄᴛɪᴏɴ : " + (deleted ? item[4].toLowerCase() : "could not remove; make Princess Bot a group admin"),
-    "│ 🥲 ᴡᴀʀɴɪɴɢ : " + count + "/" + limit,
+    "│ 🧺 ᴀᴄᴛɪᴏɴ : " + action,
+    "│ 🥲 ᴡᴀʀɴɪɴɢ : " + count,
     "╰━━━━━━━━━━━━━━━━━━━━━━━━━━╯", "",
-    "❝ 𝑺𝒐𝒎𝒆 𝒓𝒖𝒍𝒆𝒔 𝒂𝒓𝒆 𝒎𝒂𝒅𝒆 𝒕𝒐 𝒃𝒆 𝒌𝒆𝒑𝒕, 𝒏𝒐𝒕 𝒃𝒓𝒐𝒌𝒆𝒏. 🎀 ❞"];
+    "❝ 𝑺𝒐𝒎𝒆 𝒓𝒖𝒍𝒆𝒔 𝒂𝒓𝒆 𝒎𝒂𝒅𝒆 𝒕𝒐 𝒃𝒆 𝒌𝒆𝒑𝒕, 𝒏𝒐𝒕 𝒃𝒓𝒐𝒌𝒆𝒏. 🫦❞"];
   if (count >= limit) lines.splice(7, 0, "│ 🚪 ᴀᴄᴛɪᴏɴ : " + (kicked ? "ᴍᴇᴍʙᴇʀ ᴋɪᴄᴋᴇᴅ" : "ᴋɪᴄᴋ ғᴀɪʟᴇᴅ — Princess Bot needs admin rights"));
   return lines.join("\n");
 }
