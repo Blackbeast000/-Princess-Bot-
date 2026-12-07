@@ -753,9 +753,9 @@ function menuText(message, sock) {
   const host = process.env.PTERODACTYL ? "Pterodactyl" : process.env.RAILWAY_ENVIRONMENT ? "Railway" : "Node.js";
   const values = {
     VERSION: config.VERSION || "3.0.0",
-    BOTNAME: settings.botName || config.BOT_NAME || "Black Beast",
+    BOTNAME: settings.botName || config.BOT_NAME || "🍧 Princess Bot 🍧",
     OWNER: settings.ownerName || "Owner name not set",
-    BOT: settings.botName || config.BOT_NAME || "Princess Bot",
+    BOT: settings.botName || config.BOT_NAME || "🦨 Princess Bot 🦨",
     RUNTIME: runtime(),
     MODE: String(settings.mode || config.MODE || "public").toUpperCase(),
     PREFIX: settings.prefix || config.PREFIX || ".",
@@ -794,45 +794,60 @@ registerCommand({
   description: "Show a shorter {{BOTNAME}} menu"
 }, async ({ sock, message }) => {
   const prefix = settings.prefix || config.PREFIX || ".";
-  const shortMenu = `💒 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐁𝐎𝐓 — 𝐐𝐔𝐈𝐂𝐊 𝐌𝐄𝐍𝐔
+  const shortMenu = `╭━━━〔 💒 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐁𝐎𝐓 💒 〕━━━╮
+│
+│      🎀 𝐐𝐔𝐈𝐂𝐊 𝐌𝐄𝐍𝐔 🎀
+│      ♡ 𝐒𝐨𝐟𝐭 • 𝐒𝐭𝐲𝐥𝐢𝐬𝐡 • 𝐏𝐨𝐰𝐞𝐫 ♡
+│
+╰━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╯
 
-♛ 𝐁𝐎𝐓
-┃ \${prefix}menu
-┃ \${prefix}alive
-┃ \${prefix}ping
-┃ \${prefix}runtime
-┃ \${prefix}owner
-┃ \${prefix}botinfo
+╭━━〔 👒 𝐁𝐎𝐓 〕━━╮
+┃ 💒 ${prefix}menu
+┃ 💒 ${prefix}alive
+┃ 💒 ${prefix}ping
+┃ 💒 ${prefix}runtime
+┃ 💒 ${prefix}owner
+┃ 💒 ${prefix}botinfo
+╰━━━━━━━━━━━━━━╯
 
-♛ 𝐌𝐄𝐃𝐈𝐀
-┃ \${prefix}sticker
-┃ \${prefix}toimage
-┃ \${prefix}toaudio
-┃ \${prefix}tourl
+╭━━〔 🧚 𝐌𝐄𝐃𝐈𝐀 〕━━╮
+┃ 🧚 ${prefix}sticker
+┃ 🧚 ${prefix}toimage
+┃ 🧚 ${prefix}toaudio
+┃ 🧚 ${prefix}tourl
+╰━━━━━━━━━━━━━━╯
 
-♛ 𝐆𝐑𝐎𝐔𝐏
-┃ \${prefix}kick
-┃ \${prefix}add
-┃ \${prefix}promote
-┃ \${prefix}demote
-┃ \${prefix}tagall
-┃ \${prefix}hidetag
+╭━━〔 🦩 𝐆𝐑𝐎𝐔𝐏 〕━━╮
+┃ 🦩 ${prefix}kick
+┃ 🦩 ${prefix}add
+┃ 🦩 ${prefix}promote
+┃ 🦩 ${prefix}demote
+┃ 🦩 ${prefix}tagall
+┃ 🦩 ${prefix}hidetag
+╰━━━━━━━━━━━━━━╯
 
-♛ 𝐒𝐄𝐓𝐓𝐈𝐍𝐆𝐒
-┃ \${prefix}public
-┃ \${prefix}private
-┃ \${prefix}setprefix
-┃ \${prefix}setmenuimage
+╭━━〔 🎀 𝐒𝐄𝐓𝐓𝐈𝐍𝐆𝐒 〕━━╮
+┃ 🎀 ${prefix}public
+┃ 🎀 ${prefix}private
+┃ 🎀 ${prefix}setprefix
+┃ 🎀 ${prefix}setmenuimage
+╰━━━━━━━━━━━━━━╯
 
-♛ 𝐒𝐄𝐀𝐑𝐂𝐇 & 𝐀𝐈
-┃ \${prefix}google
-┃ \${prefix}wiki
-┃ \${prefix}weather
-┃ \${prefix}ask
-┃ \${prefix}imagine
+╭━━〔 🪸 𝐒𝐄𝐀𝐑𝐂𝐇 & 𝐀𝐈 〕━━╮
+┃ 🪸 ${prefix}google
+┃ 🪸 ${prefix}wiki
+┃ 🪸 ${prefix}weather
+┃ 🪸 ${prefix}ask
+┃ 🪸 ${prefix}imagine
+╰━━━━━━━━━━━━━━╯
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━
-👑 𝑩𝒐𝒕 𝑶𝒘𝒏𝒆𝒓: {{OWNER}}`;
+╭━━━━━━━━〔 ♡ 𝐑𝐎𝐘𝐀𝐋 𝐄𝐌𝐏𝐈𝐑𝐄 ♡ 〕━━━━━━━━╮
+│
+│  👑 𝑩𝒐𝒕 𝑶𝒘𝒏𝒆𝒓: {{OWNER}}
+│
+│       💒 𝐑𝐔𝐋𝐄 𝐘𝐎𝐔𝐑 𝐖𝐎𝐑𝐋𝐃 💒
+│
+╰━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╯`;
   await sendMenu(sock, message, shortMenu.replace(/\{\{BOTNAME\}\}/g, settings.botName || config.BOT_NAME || "Black Beast"));
 });
 
