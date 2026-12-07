@@ -143,7 +143,7 @@ registerCommand(
     await reply(
       sock,
       message,
-      "🌍 Black Beast is now PUBLIC."
+      "🌍 Princess Bot is now PUBLIC."
     );
   }
 );
@@ -171,7 +171,7 @@ registerCommand(
     await reply(
       sock,
       message,
-      "🔐 Black Beast is now PRIVATE."
+      "🔐 Princess Bot is now PRIVATE."
     );
   }
 );
@@ -235,7 +235,7 @@ registerCommand(
   },
   async ({ sock, message, args }) => {
     const name = args.join(" ").trim();
-    if (!name) return reply(sock, message, "Usage: .setname Black Beast");
+    if (!name) return reply(sock, message, "Usage: .setname Princess Bot");
     settings.botName = name;
     config.BOT_NAME = name;
     save();
@@ -550,7 +550,7 @@ registerCommand(
       sock,
       message,
 
-`⚙️ *BLACK BEAST SETTINGS*
+`⚙️ *Princess Bot SETTINGS*
 
 Mode: ${settings.mode}
 Prefix: ${settings.prefix || config.PREFIX}
@@ -611,7 +611,7 @@ registerCommand(
     await reply(
       sock,
       message,
-      "🔄 Restarting Black Beast..."
+      "🔄 Restarting Princess Bot..."
     );
 
 
