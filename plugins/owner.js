@@ -17,7 +17,7 @@ function formatTime(ms){
  const s=Math.floor(ms/1000),d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60),sec=s%60;
  return [d+"d",h+"h",m+"m",sec+"s"].join(" ");
 }
-reg("support","Show support contact",async({sock,message})=>say(sock,message.key.remoteJid,"♛ Prince support\nContact the bot owner: wa.me/"+config.OWNER_NUMBER,message));
+reg("support","Show support contact",async({sock,message})=>say(sock,message.key.remoteJid,"♛ Princess support\nContact the bot owner: wa.me/"+config.OWNER_NUMBER,message));
 reg("feedback","Send feedback to the owner",async({sock,message,args})=>{
  const body=args.join(" ").trim(); if(!body) throw new Error("Usage: .feedback your message");
  await sock.sendMessage(jidOf(config.OWNER_NUMBER),{text:"📩 BOT FEEDBACK\nFrom: "+message.key.remoteJid+"\n\n"+body});
@@ -79,7 +79,7 @@ reg("setpp","Set bot profile picture from replied image",async({sock,message})=>
  await sock.updateProfilePicture(sock.user.id,buffer);return say(sock,message.key.remoteJid,"✅ Bot profile picture updated.",message);
 });
 reg("delpp","Remove bot profile picture",async({sock,message})=>{await sock.removeProfilePicture(sock.user.id);return say(sock,message.key.remoteJid,"✅ Bot profile picture removed.",message);});
-reg("setppname","Change bot WhatsApp display name",async({sock,message,args})=>{const n=args.join(" ").trim();if(!n)throw new Error("Usage: .setppname Prince 🥀");await sock.updateProfileName(n);return say(sock,message.key.remoteJid,"✅ Bot name updated.",message);});
+reg("setppname","Change bot WhatsApp display name",async({sock,message,args})=>{const n=args.join(" ").trim();if(!n)throw new Error("Usage: .setppname Princess 🥀");await sock.updateProfileName(n);return say(sock,message.key.remoteJid,"✅ Bot name updated.",message);});
 reg("getpp","Get profile picture URL for this chat/user",async({sock,message})=>{const jid=message.message?.extendedTextMessage?.contextInfo?.participant||message.key.remoteJid;const url=await sock.profilePictureUrl(jid,"image").catch(()=>null);if(!url)throw new Error("No profile picture is available.");return sock.sendMessage(message.key.remoteJid,{image:{url},caption:"🖼️ 𝐏𝐑𝐎𝐅𝐈𝐋𝐄 𝐏𝐈𝐂𝐓𝐔𝐑𝐄\n\n╭━━〔 ♛ 𝐏𝐑𝐈𝐍𝐂𝐄 〕━━╮\n┃ 🥀 𓉳 𝐏𝐫𝐢𝐧𝐜𝐞 🥀\n╰━━━━━━━━━━━━━━╯"},{quoted:message});});
 reg("getname","Show the sender's WhatsApp name",async({sock,message})=>{const name=message.pushName||"Name not available";return say(sock,message.key.remoteJid,"👤 WhatsApp name: "+name,message);});
 reg("pinchat","Pin this chat",async({sock,message})=>{await sock.chatModify({pin:true},message.key.remoteJid);return say(sock,message.key.remoteJid,"📌 Chat pinned (if supported by this WhatsApp session).",message);});
