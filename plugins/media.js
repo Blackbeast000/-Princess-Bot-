@@ -104,7 +104,7 @@ async function sendWithReply(sock,message,jid,content,options) {
     const m=message.message||{};
     const body=m.conversation||m.extendedTextMessage?.text||m.imageMessage?.caption||m.videoMessage?.caption||"";
     const args=String(body).trim().split(/\\s+/).slice(1).join(" ");
-    const reply=template.replaceAll("{{TEXT}}",args||"—").replaceAll("{{VOLUME}}",String(Number(args)||100)).replaceAll("{{FILENAME}}",args||"media-file").replaceAll("{{PACKNAME}}",args||"Not available");
+    const reply=template.replaceAll("{{TEXT}}",args||"—").replaceAll("{{VOLUME}}",String(Number(args)||100)).replaceAll("{{FILENAME}}",args||"media-file").replaceAll("{{PACKNAME}}",args||"Not available").replace(/\\{\\{[^}]+\\}\\}/g,"Not available");
     await sock.sendMessage(jid,{text:reply},{quoted:message});
   }
   return result;
