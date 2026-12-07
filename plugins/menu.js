@@ -3,16 +3,16 @@ import { settings, saveSettings } from "../lib/database.js";
 import { config } from "../config.js";
 
 const FULL_MENU = String.raw`𓉳
-୨୧ ♡ 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐁𝐎𝐓 ♡ ୨୧
+୨୧ ♡ 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐁𝐎𝐓 ♡ ୨୧\n🌷 𝑺𝒐𝒇𝒕 • 𝑺𝒕𝒚𝒍𝒊𝒔𝒉 • 𝑺𝒂𝒇𝒆 🌷
 {{BOTNAME}} 🎀
 ━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 ╭━━━〔 ♡ 𝐁𝐎𝐓 𝐈𝐍𝐅𝐎𝐑𝐌𝐀𝐓𝐈𝐎𝐍 🎀〕━━━╮
 ┃
 ┃ ♛ 𝐕𝐄𝐑𝐒𝐈𝐎𝐍   »  {{VERSION}}
-┃ ♛ 𝐎𝐖𝐍𝐄𝐑     »  {{OWNER}} 🌟
-┃ ♛ 𝐔𝐒𝐄𝐑      »  {{BOTNAME}} 𝐄𝐝𝐢𝐭
-┃ ♛ 𝐁𝐎𝐓       »  {{BOT}}
+┃ ♡ 𝐎𝐖𝐍𝐄𝐑     »  {{OWNER}} 🌸
+┃ ♡ 𝐂𝐑𝐄𝐀𝐓𝐄𝐃 𝐁𝐘 »  {{OWNER}}
+┃ ♡ 𝐁𝐎𝐓       »  {{BOT}}
 ┃ ♛ 𝐑𝐔𝐍𝐓𝐈𝐌𝐄   »  {{RUNTIME}}
 ┃ ♛ 𝐌𝐎𝐃𝐄      »  {{MODE}}
 ┃ ♛ 𝐏𝐑𝐄𝐅𝐈𝐗    »  {{PREFIX}}
@@ -28,7 +28,7 @@ const FULL_MENU = String.raw`𓉳
 
 ୨୧ ᴄᴜᴛᴇ • ᴘᴏᴡᴇʀ • ᴄᴏɴᴛʀᴏʟ ୨୧
 
-╭━━〔 ♛ 𝐌𝐄𝐃𝐈𝐀 🧳〕━━╮
+╭━━〔 ♡ 𝐌𝐄𝐃𝐈𝐀 🎀〕━━╮
 ┃ ♛ .sticker
 ┃ ♛ .stickervid
 ┃ ♛ .toimage
@@ -67,7 +67,7 @@ const FULL_MENU = String.raw`𓉳
 ┃ ♛ .album
 ╰━━━━━━━━━━━━━━━━━━━━━━╯
 
-╭━━〔 ♛ 𝐎𝐖𝐍𝐄𝐑 💗〕━━╮
+╭━━〔 ♡ 𝐎𝐖𝐍𝐄𝐑 💖〕━━╮
 ┃ ♛ .owner
 ┃ ♛ .ping
 ┃ ♛ .runtime
@@ -115,12 +115,12 @@ const FULL_MENU = String.raw`𓉳
 ┃ ♛ .mbsearch
 ╰━━━━━━━━━━━━━━━━━━╯
 
-╭━━〔 ♛ 𝐒𝐄𝐓𝐓𝐈𝐍𝐆𝐒 🎀〕━━╮
+╭━━〔 ♡ 𝐒𝐄𝐓𝐓𝐈𝐍𝐆𝐒 🌷〕━━╮
 ┃ ♛ .setprefix
 ┃ ♛ .public
 ┃ ♛ .private
 ┃ ♛ .setname
-┃ ♛ .setowner
+┃ ♛ .setownername\n┃ ♛ .setowner
 ┃ ♛ .setmenuimage
 ┃ ♛ .setwelcome
 ┃ ♛ .setgoodbye
@@ -128,7 +128,7 @@ const FULL_MENU = String.raw`𓉳
 ┃ ♛ .modsettings
 ╰━━━━━━━━━━━━━━━━━━━━╯
 
-╭━━〔 ♛ 𝐒𝐓𝐀𝐓𝐔𝐒 🌚〕━━╮
+╭━━〔 ♡ 𝐒𝐓𝐀𝐓𝐔𝐒 🌸〕━━╮
 ┃ ♛ .togcstatus
 ┃ ♛ .totgstatus2
 ┃ ♛ .poststatus
@@ -136,7 +136,7 @@ const FULL_MENU = String.raw`𓉳
 ┃ ♛ .groupstatus
 ╰━━━━━━━━━━━━━━━━━━╯
 
-╭━━〔 ♛ 𝐆𝐑𝐎𝐔𝐏 🧑‍🧑‍🧒‍🧒〕━━╮
+╭━━〔 ♡ 𝐆𝐑𝐎𝐔𝐏 💌〕━━╮
 ┃ ♛ .kick
 ┃ ♛ .add
 ┃ ♛ .promote
@@ -406,7 +406,7 @@ const FULL_MENU = String.raw`𓉳
 ┃ ♛ .bail
 ╰━━━━━━━━━━━━━━━━━━╯
 
-╭━━〔 ♛ 𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅 👹〕━━╮
+╭━━〔 ♡ 𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅 🌷〕━━╮
 ┃ ♛ .animenews
 ┃ ♛ .animewlp
 ┃ ♛ .animewallpaper
@@ -528,7 +528,7 @@ const FULL_MENU = String.raw`𓉳
 ┃ ♛ .vaporwave
 ╰━━━━━━━━━━━━━━━━━━╯
 
-╭━━〔 ♛ 𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 🫅〕━━╮
+╭━━〔 ♡ 𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 💗〕━━╮
 ┃ ♛ .play
 ┃ ♛ .song
 ┃ ♛ .sing
@@ -707,8 +707,8 @@ function menuText(message, sock) {
   const values = {
     VERSION: config.VERSION || "3.0.0",
     BOTNAME: settings.botName || config.BOT_NAME || "Black Beast",
-    OWNER: config.OWNER_NUMBER || "Not set",
-    BOT: botNumber,
+    OWNER: settings.ownerName || "Owner name not set",
+    BOT: settings.botName || config.BOT_NAME || "Princess Bot",
     RUNTIME: runtime(),
     MODE: String(settings.mode || config.MODE || "public").toUpperCase(),
     PREFIX: settings.prefix || config.PREFIX || ".",
