@@ -564,7 +564,7 @@ async function handleCommand(
     return reply(
       sock,
       message,
-      "❌ Make Black Beast an admin first."
+      "❌ Make Princess Bot an admin first."
     );
   }
 
@@ -577,7 +577,7 @@ async function handleCommand(
   try {
 
     // Give every command a branded socket so direct text replies and
-    // media captions use the same Prince frame as the reply() helper.
+    // media captions use the same Princess frame as the reply() helper.
     const commandSock = new Proxy(sock, {
       get(target, property) {
         if (property === "sendMessage") {
@@ -666,7 +666,7 @@ async function handleCommand(
 
 
 /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-   START BLACK BEAST
+   START Princess Bot
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
 
 async function startBlackBeast() {
@@ -804,7 +804,7 @@ async function startBlackBeast() {
         try {
           await sock.rejectCall(call.id, call.from);
           await sock.sendMessage(call.from, {
-            text: "📵 Prince does not accept WhatsApp calls. Please send a message instead."
+            text: "📵 Princess does not accept WhatsApp calls. Please send a message instead."
           });
         } catch (error) {
           console.log("⚠️ Could not reject call:", error?.message || error);
@@ -902,7 +902,7 @@ async function startBlackBeast() {
                 const number = remoteJid.split("@")[0].replace(/[^0-9]/g, "");
                 settings.bulkOptIns = (settings.bulkOptIns || []).filter(value => value !== number);
                 saveSettings(settings);
-                await sock.sendMessage(remoteJid, { text: "You have been opted out of Prince bulk messages. No further bulk messages will be sent to this number." });
+                await sock.sendMessage(remoteJid, { text: "You have been opted out of Princess bulk messages. No further bulk messages will be sent to this number." });
               }
             }
           } catch (error) { console.log("History incoming log error:", error?.message || error); }
@@ -1015,7 +1015,7 @@ async function startBlackBeast() {
 
         console.log("");
         console.log(
-          "✅ BLACK BEAST MD CONNECTED"
+          "✅ Princess Bot MD CONNECTED"
         );
         console.log(
           `🌐 Mode: ${settings.mode}`
@@ -1178,7 +1178,7 @@ async function boot() {
 
 
   console.log(
-    "🧩 Loading Black Beast plugins..."
+    "🧩 Loading Princess Bot plugins..."
   );
 
 
@@ -1194,7 +1194,7 @@ boot().catch(
   error => {
 
     console.error(
-      "❌ BLACK BEAST STARTUP FAILED:",
+      "❌ Princess Bot STARTUP FAILED:",
       error
     );
 
