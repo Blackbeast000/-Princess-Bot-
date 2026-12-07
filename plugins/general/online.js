@@ -15,7 +15,7 @@ registerCommand(
   {
     name: "online",
     category: "general",
-    description: "Check if Black Beast is online"
+    description: "Check if Princess Bot is online"
   },
 
   async ({
@@ -37,7 +37,7 @@ ${connected ? "✅ ONLINE" : "❌ OFFLINE"}
 
 📡 WhatsApp: ${connected ? "Connected" : "Disconnected"}
 ⚡ Status: Running
-🪼 Black Beast MD`
+🪼 Princess Bot MD`
     );
   }
 );
