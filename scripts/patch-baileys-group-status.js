@@ -19,7 +19,7 @@ async function walk(dir) {
 
 const files = await walk(root);
 if (!files.length) {
-  throw new Error("Black Beast Group Status patch: Baileys messages-recv.js was not found. Refusing to deploy without Group Status receive support.");
+  throw new Error("Princess Bot Group Status patch: Baileys messages-recv.js was not found. Refusing to deploy without Group Status receive support.");
 }
 
 let patched = false;
@@ -31,7 +31,7 @@ for (const file of files) {
       patched = true;
       continue;
     }
-    throw new Error("Black Beast Group Status patch: this Baileys version already has a CB:status handler with an unsupported shape. Update the patch for this version before deploying.");
+    throw new Error("Princess Bot Group Status patch: this Baileys version already has a CB:status handler with an unsupported shape. Update the patch for this version before deploying.");
   }
   const pattern = /ws\.on\(\s*['"]CB:message['"]\s*,\s*async\s*(?:\(\s*([A-Za-z_$][\w$]*)\s*\)|([A-Za-z_$][\w$]*))\s*=>\s*\{\s*await\s+processNode\(\s*['"]message['"]\s*,\s*(?:\1|\2)\s*,\s*['"]processing message['"]\s*,\s*handleMessage\s*\)\s*;?\s*\}\s*\)\s*;?/;
   const match = source.match(pattern);
@@ -56,5 +56,5 @@ for (const file of files) {
   console.log("Patched Baileys Group Status receiver:", file);
 }
 if (!patched) {
-  throw new Error("Black Beast Group Status patch: could not find a supported Baileys CB:message receiver. Refusing to deploy with Group Status moderation silently disabled.");
+  throw new Error("Princess Bot Group Status patch: could not find a supported Baileys CB:message receiver. Refusing to deploy with Group Status moderation silently disabled.");
 }
