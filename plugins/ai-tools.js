@@ -5,7 +5,7 @@ const has = n => getCommands().some(c => c.name === n || c.aliases?.includes(n))
 function reg(name, desc, fn, aliases = []) {
   if (!has(name) && !aliases.some(has)) registerCommand({ name, aliases, category: "ai", description: desc }, fn);
 }
-const frame = s => "╭━━〔 ♛ 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 〕━━╮\\n" + String(s) + "\\n\\n      🥀 𓉳 𝐏𝐫𝐢𝐧𝐜𝐞𝐬𝐬 🥀\\n╰━━━━━━━━━━━━━━╯";
+const frame = s => `╭━━〔 🎀 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐁𝐎𝐓 🎀 〕━━╮\n${String(s)}\n\n❝ 𝑺𝒐𝒇𝒕 𝒊𝒏 𝒔𝒕𝒚𝒍𝒆, 𝒔𝒕𝒓𝒐𝒏𝒈 𝒊𝒏 𝒑𝒐𝒘𝒆𝒓. ❞\n╰━━━━━━━━━━━━━━━━━━━━━━━━━━╯`;
 const groqKey = () => process.env.GROQ_API_KEY;
 const groqModel = () => process.env.GROQ_MODEL || "llama-3.3-70b-versatile";
 const visionModel = () => process.env.GROQ_VISION_MODEL || "meta-llama/llama-4-scout-17b-16e-instruct";
