@@ -747,7 +747,7 @@ registerCommand({
   description: "Show a shorter {{BOTNAME}} menu"
 }, async ({ sock, message }) => {
   const prefix = settings.prefix || config.PREFIX || ".";
-  const shortMenu = `🪼 𝑩𝑳𝑨𝑪𝑲 𝑩𝑬𝑨𝑺𝑻 — 𝑸𝑼𝑰𝑪𝑲 𝑴𝑬𝑵𝑼
+  const shortMenu = `💒 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐁𝐎𝐓 — 𝐐𝐔𝐈𝐂𝐊 𝐌𝐄𝐍𝐔
 
 ♛ 𝐁𝐎𝐓
 ┃ \${prefix}menu
