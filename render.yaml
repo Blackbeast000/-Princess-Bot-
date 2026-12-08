@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: princess-bot-api-ld2f
+    name: princess-bot-api
     runtime: node
     repo: https://github.com/Blackbeast000/-Princess-Bot-.git
     branch: main
@@ -46,7 +46,7 @@ services:
         sync: false
 
   - type: web
-    name: princess-pairing-portal-ld2f
+    name: princess-pairing-portal
     runtime: static
     repo: https://github.com/Blackbeast000/-princess-pairing-site.git
     branch: main
