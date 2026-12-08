@@ -1,0 +1,55 @@
+services:
+  - type: web
+    name: princess-bot-api
+    runtime: node
+    repo: https://github.com/Blackbeast000/-Princess-Bot-.git
+    branch: main
+    region: singapore
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/status
+    disk:
+      name: princess-whatsapp-auth
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: SESSION_PATH
+        value: /var/data/auth_info
+      - key: MODE
+        value: private
+      - key: PREFIX
+        value: .
+      - key: BOT_NAME
+        value: ୨୧ ♡ Princess Bot ♡ ୨୧
+      - key: OWNER_NUMBER
+        sync: false
+      - key: PHONE_NUMBER
+        sync: false
+      - key: PAIRING_SITE_ORIGIN
+        value: https://princess-pairing-portal.onrender.com
+      - key: GAME_SITE_URL
+        value: https://princess-bot-api.onrender.com
+      - key: GROQ_API_KEY
+        sync: false
+      - key: POLLINATIONS_API_KEY
+        sync: false
+      - key: AUDD_API_TOKEN
+        sync: false
+      - key: OMDB_API_KEY
+        sync: false
+      - key: PIXABAY_API_KEY
+        sync: false
+      - key: REMOVE_BG_API_KEY
+        sync: false
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+
+  - type: web
+    name: princess-pairing-portal
+    runtime: static
+    repo: https://github.com/Blackbeast000/-princess-pairing-site.git
+    branch: main
+    buildCommand: echo "Static Princess Pairing site"
+    staticPublishPath: .
+    autoDeployTrigger: commit
