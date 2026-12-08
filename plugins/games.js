@@ -10,6 +10,7 @@ const BASE_URL = () => {
 
 const gameCommands = [
   ["games","menu"],["gamelist","menu"],
+  ["galaxy","galaxy"],["galaxydefender","galaxy"],["princessblocks","princessblocks"],["royalpong","royalpong"],["royalpong","royalpong"],["invadersdeluxe","invadersdeluxe"],["archery","archery"],["princessarchery","archery"],["fruitslicer","fruitslicer"],
   ["tictactoe","tictactoe"],["ttt","tictactoe"],["tttmove","tictactoe"],["xo","tictactoe"],
   ["numguess","number"],["numbergame","number"],["guess","number"],
   ["rps","rps"],["rpsgame","rps"],
@@ -32,8 +33,10 @@ for (const [name, game] of gameCommands) {
     async ({ sock, message }) => {
       const base = BASE_URL();
       const url = game === "menu" ? `${base}/games/` : `${base}/games/?game=${encodeURIComponent(game)}`;
-      const title = game === "menu" ? "🪭 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐆𝐀𝐌𝐄𝐒" : game === "snake" ? "🎀 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐒𝐍𝐀𝐊𝐄" : game === "racing" ? "🏎️ 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐑𝐀𝐂𝐈𝐍𝐆" : game === "neonbreak" ? "💗 𝐍𝐄𝐎𝐍 𝐁𝐑𝐈𝐂𝐊 𝐁𝐑𝐄𝐀𝐊𝐄𝐑" : `🎮 𝐏𝐋𝐀𝐘 ${name.toUpperCase()}`;
-      const text = game === "neonbreak"
+      const title = game === "menu" ? "🪭 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐆𝐀𝐌𝐄𝐒" : game === "galaxy" ? "🌌 𝐆𝐀𝐋𝐀𝐗𝐘 𝐃𝐄𝐅𝐄𝐍𝐃𝐄𝐑" : game === "princessblocks" ? "🧱 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐁𝐋𝐎𝐂𝐊𝐒" : game === "royalpong" ? "🏓 𝐑𝐎𝐘𝐀𝐋 𝐏𝐎𝐍𝐆" : game === "invadersdeluxe" ? "👾 𝐒𝐏𝐀𝐂𝐄 𝐈𝐍𝐕𝐀𝐃𝐄𝐑𝐒 𝐃𝐄𝐋𝐔𝐗𝐄" : game === "archery" ? "🏹 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐀𝐑𝐂𝐇𝐄𝐑𝐘" : game === "fruitslicer" ? "🍉 𝐅𝐑𝐔𝐈𝐓 𝐒𝐋𝐈𝐂𝐄𝐑" : game === "snake" ? "🎀 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐒𝐍𝐀𝐊𝐄" : game === "racing" ? "🏎️ 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐑𝐀𝐂𝐈𝐍𝐆" : game === "neonbreak" ? "💗 𝐍𝐄𝐎𝐍 𝐁𝐑𝐈𝐂𝐊 𝐁𝐑𝐄𝐀𝐊𝐄𝐑" : `🎮 𝐏𝐋𝐀𝐘 ${name.toUpperCase()}`;
+      const text = ["galaxy","princessblocks","royalpong","invadersdeluxe","archery","fruitslicer"].includes(game)
+        ? `${title}\\n\\nYour new Princess arcade game is ready! Open the game link to play with mobile controls, animated graphics and score tracking.\\n\\n${url}\\n\\n💕 Princess Games`
+        : game === "neonbreak"
         ? `💗 ${title}\n\nYour neon arcade is ready! Move the paddle, launch the ball and smash the pink glowing blocks. Catch falling power-ups, clear levels and protect your hearts. Choose EASY or HARD.\n\n${url}\n\n💕 Princess Games`
         : game === "racing"
         ? `🏎️ ${title}\n\nYour Princess Racing track is ready! Choose EASY, MEDIUM or HARD. Steer with the pink controls or drag across the track, dodge traffic and use your nitro boost.\n\n${url}\n\n💕 Princess Games`
