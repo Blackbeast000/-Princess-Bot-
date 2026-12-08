@@ -693,6 +693,11 @@ const FULL_MENU = String.raw`╭━━━〔 💒𝐏𝐑𝐈𝐍𝐂𝐄𝐒�
 │  🪭 .flappy
 │  🪭 .xo
 │  🪭 .simon
+│  🪭 .connect4
+│  🪭 .wordsearch
+│  🪭 .checkers
+│  🪭 .stacktower
+│  🪭 .airhockey
 │  🪭 .neonbreak
 │  🪭 .galaxy
 │  🪭 .princessblocks
