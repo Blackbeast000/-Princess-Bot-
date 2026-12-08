@@ -10,6 +10,15 @@ const BASE_URL = () => {
 
 const gameCommands = [
   ["games","menu"],["gamelist","menu"],
+  ["trivia","trivia"],
+  ["scramble","scramble"],
+  ["hangman","hangman"],
+  ["mathquiz","mathquiz"],
+  ["wouldyou","wouldyou"],
+  ["wordchain","wordchain"],
+  ["emojiquiz","emojiquiz"],
+  ["sporttrivia","sporttrivia"],
+  ["tetris","tetris"],
   ["chess","chess"],["ludo","ludo"],["sudoku","sudoku"],["minesweeper","minesweeper"],["memory","memory"],["whack","whack"],
   ["simon","simon"],["connect4","connect4"],["wordsearch","wordsearch"],["checkers","checkers"],["stacktower","stacktower"],["airhockey","airhockey"],
   ["galaxy","galaxy"],["galaxydefender","galaxy"],["princessblocks","princessblocks"],["royalpong","royalpong"],["invadersdeluxe","invadersdeluxe"],["archery","archery"],["princessarchery","archery"],["fruitslicer","fruitslicer"],
@@ -36,7 +45,7 @@ for (const [name, game] of gameCommands) {
       const base = BASE_URL();
       const url = game === "menu" ? `${base}/games/` : `${base}/games/?game=${encodeURIComponent(game)}`;
       const title = game === "chess" ? "♟️ 𝐑𝐎𝐘𝐀𝐋 𝐂𝐇𝐄𝐒𝐒" : game === "ludo" ? "🎲 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐋𝐔𝐃𝐎" : game === "sudoku" ? "🔢 𝐏𝐈𝐍𝐊 𝐒𝐔𝐃𝐎𝐊𝐔" : game === "minesweeper" ? "💣 𝐑𝐎𝐘𝐀𝐋 𝐌𝐈𝐍𝐄𝐒𝐖𝐄𝐄𝐏𝐄𝐑" : game === "memory" ? "🃏 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐌𝐄𝐌𝐎𝐑𝐘 𝐌𝐀𝐓𝐂𝐇" : game === "whack" ? "⭐ 𝐖𝐇𝐀𝐂𝐊-𝐀-𝐒𝐓𝐀𝐑" : game === "simon" ? "🧠 𝐒𝐈𝐌𝐎𝐍 𝐌𝐄𝐌𝐎𝐑𝐘" : game === "connect4" ? "🔴 𝐑𝐎𝐘𝐀𝐋 𝐂𝐎𝐍𝐍𝐄𝐂𝐓 𝐅𝐎𝐔𝐑" : game === "wordsearch" ? "🔤 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐖𝐎𝐑𝐃 𝐒𝐄𝐀𝐑𝐂𝐇" : game === "checkers" ? "♟️ 𝐑𝐎𝐘𝐀𝐋 𝐂𝐇𝐄𝐂𝐊𝐄𝐑𝐒" : game === "stacktower" ? "🏗️ 𝐒𝐓𝐀𝐂𝐊 𝐓𝐎𝐖𝐄𝐑" : game === "airhockey" ? "🏒 𝐏𝐈𝐍𝐊 𝐀𝐈𝐑 𝐇𝐎𝐂𝐊𝐄𝐘" : game === "menu" ? "🪭 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐆𝐀𝐌𝐄𝐒" : game === "galaxy" ? "🌌 𝐆𝐀𝐋𝐀𝐗𝐘 𝐃𝐄𝐅𝐄𝐍𝐃𝐄𝐑" : game === "princessblocks" ? "🧱 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐁𝐋𝐎𝐂𝐊𝐒" : game === "royalpong" ? "🏓 𝐑𝐎𝐘𝐀𝐋 𝐏𝐎𝐍𝐆" : game === "invadersdeluxe" ? "👾 𝐒𝐏𝐀𝐂𝐄 𝐈𝐍𝐕𝐀𝐃𝐄𝐑𝐒 𝐃𝐄𝐋𝐔𝐗𝐄" : game === "archery" ? "🏹 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐀𝐑𝐂𝐇𝐄𝐑𝐘" : game === "fruitslicer" ? "🍉 𝐅𝐑𝐔𝐈𝐓 𝐒𝐋𝐈𝐂𝐄𝐑" : game === "snake" ? "🎀 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐒𝐍𝐀𝐊𝐄" : game === "racing" ? "🏎️ 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐑𝐀𝐂𝐈𝐍𝐆" : game === "neonbreak" ? "💗 𝐍𝐄𝐎𝐍 𝐁𝐑𝐈𝐂𝐊 𝐁𝐑𝐄𝐀𝐊𝐄𝐑" : `🎮 𝐏𝐋𝐀𝐘 ${name.toUpperCase()}`;
-      const text = ["chess","ludo","sudoku","minesweeper","memory","whack","simon","connect4","wordsearch","checkers","stacktower","airhockey","galaxy","princessblocks","royalpong","invadersdeluxe","archery","fruitslicer"].includes(game)
+      const text = ["trivia","scramble","hangman","mathquiz","wouldyou","wordchain","emojiquiz","sporttrivia","tetris","chess","ludo","sudoku","minesweeper","memory","whack","simon","connect4","wordsearch","checkers","stacktower","airhockey","galaxy","princessblocks","royalpong","invadersdeluxe","archery","fruitslicer"].includes(game)
         ? `${title}\\n\\nYour new Princess arcade game is ready! Open the game link to play with mobile controls, animated graphics and score tracking.\\n\\n${url}\\n\\n💕 Princess Games`
         : game === "neonbreak"
         ? `💗 ${title}\n\nYour neon arcade is ready! Move the paddle, launch the ball and smash the pink glowing blocks. Catch falling power-ups, clear levels and protect your hearts. Choose EASY or HARD.\n\n${url}\n\n💕 Princess Games`
