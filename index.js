@@ -1184,7 +1184,14 @@ process.on(
    BOOT
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
 
-export async function processSessionMessage(sock, message) {\n  if (await handleGroupStatusProtection(sock, message)) return;\n  if (await handleGroupProtection(sock, message)) return;\n  await backgroundFeatures(sock, message);\n  await handleCommand(sock, message);\n}\n\nasync function boot() {
+export async function processSessionMessage(sock, message) {
+  if (await handleGroupStatusProtection(sock, message)) return;
+  if (await handleGroupProtection(sock, message)) return;
+  await backgroundFeatures(sock, message);
+  await handleCommand(sock, message);
+}
+
+async function boot() {
 
   config.PREFIX =
     settings.prefix ||
