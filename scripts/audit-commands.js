@@ -17,14 +17,14 @@ async function filesUnder(dir) {
 
 const menuSource = await readFile(menuPath, "utf8");
 const menuCommands = new Set(
-  [...menuSource.matchAll(/(?:^|\\s)\\.([a-z0-9][a-z0-9_-]*)/gim)].map(match => match[1].toLowerCase())
+  [...menuSource.matchAll(/(?:^|\s)\.([a-z0-9][a-z0-9_-]*)/gim)].map(match => match[1].toLowerCase())
 );
 const registrations = new Map();
 const pluginFiles = await filesUnder(pluginRoot);
 
 for (const file of pluginFiles) {
   const source = await readFile(file, "utf8");
-  for (const match of source.matchAll(/registerCommand\\s*\\(\\s*\\{[\\s\\S]*?\\bname\\s*:\\s*["'\`]([a-z0-9_-]+)["'\`][\\s\\S]*?\\}\\s*,/g)) {
+  for (const match of source.matchAll(/registerCommand\s*\(\s*\{[\s\S]*?\bname\s*:\s*["'\`]([a-z0-9_-]+)["'\`][\s\S]*?\}\s*,/g)) {
     const name = match[1].toLowerCase();
     registrations.set(name, [...(registrations.get(name) || []), file.replace(root + "/", "")]);
   }
@@ -35,7 +35,7 @@ const missing = [...menuCommands].filter(name => !registered.has(name)).sort();
 const duplicates = [...registrations.entries()].filter(([, owners]) => owners.length > 1);
 const unlisted = [...registered].filter(name => !menuCommands.has(name)).sort();
 
-console.log("\\nPRINCESS BOT COMMAND AUDIT");
+console.log("\nPRINCESS BOT COMMAND AUDIT");
 console.log("==========================");
 console.log(\`Menu commands detected: \${menuCommands.size}\`);
 console.log(\`Registered command names detected: \${registered.size}\`);
@@ -44,15 +44,15 @@ console.log(\`Duplicate registrations: \${duplicates.length}\`);
 console.log(\`Registered commands not listed in menu: \${unlisted.length}\`);
 
 if (missing.length) {
-  console.log("\\nMISSING FROM PLUGINS:");
+  console.log("\nMISSING FROM PLUGINS:");
   for (const name of missing) console.log(\`  .\${name}\`);
 }
 if (duplicates.length) {
-  console.log("\\nDUPLICATE REGISTRATIONS (needs handler review):");
+  console.log("\nDUPLICATE REGISTRATIONS (needs handler review):");
   for (const [name, owners] of duplicates) console.log(\`  .\${name}: \${owners.join(", ")}\`);
 }
 if (unlisted.length) {
-  console.log("\\nREGISTERED BUT NOT IN MENU:");
+  console.log("\nREGISTERED BUT NOT IN MENU:");
   for (const name of unlisted) console.log(\`  .\${name}\`);
 }
 
@@ -65,4 +65,4 @@ const report = {
   unlisted
 };
 await writeFile(join(root, "command-audit.json"), JSON.stringify(report, null, 2));
-console.log("\\nSaved report: command-audit.json");
+console.log("\nSaved report: command-audit.json");
