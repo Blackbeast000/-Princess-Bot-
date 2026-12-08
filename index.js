@@ -1210,6 +1210,12 @@ async function boot() {
 
   await loadPlugins();
 
+  // Render pairing deployment runs API-only: do not open an unrelated default WhatsApp socket.
+  if (process.env.PAIRING_API_ONLY === "true") {
+    startPairingApi();
+    console.log("Princess pairing API-only mode enabled; waiting for multi-account sessions.");
+    return;
+  }
 
   await startBlackBeast();
 
