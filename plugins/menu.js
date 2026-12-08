@@ -694,6 +694,12 @@ const FULL_MENU = String.raw`╭━━━〔 💒𝐏𝐑𝐈𝐍𝐂𝐄𝐒�
 │  🪭 .xo
 │  🪭 .simon
 │  🪭 .neonbreak
+│  🪭 .galaxy
+│  🪭 .princessblocks
+│  🪭 .royalpong
+│  🪭 .invadersdeluxe
+│  🪭 .archery
+│  🪭 .fruitslicer
 │  🪭 .racing
 │  🪭 .snake
 │  🪭 .breakout
