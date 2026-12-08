@@ -90,7 +90,7 @@ function randomReaction() {
    BACKGROUND FEATURES
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
 
-async function backgroundFeatures(
+export async function backgroundFeatures(
   sock,
   message
 ) {
@@ -371,7 +371,7 @@ async function isOwnerAdminInGroup(sock, jid) {
    COMMAND HANDLER
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
 
-async function handleCommand(
+export async function handleCommand(
   sock,
   message
 ) {
@@ -1184,7 +1184,7 @@ process.on(
    BOOT
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
 
-async function boot() {
+export async function processSessionMessage(sock, message) {\n  if (await handleGroupStatusProtection(sock, message)) return;\n  if (await handleGroupProtection(sock, message)) return;\n  await backgroundFeatures(sock, message);\n  await handleCommand(sock, message);\n}\n\nasync function boot() {
 
   config.PREFIX =
     settings.prefix ||
