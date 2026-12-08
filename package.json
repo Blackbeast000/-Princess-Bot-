@@ -6,6 +6,7 @@
   "type": "module",
   "scripts": {
     "start": "node index.js",
+    "audit:commands": "node scripts/audit-commands.js",
     "postinstall": "node scripts/patch-baileys-group-status.js"
   },
   "engines": {
