@@ -692,6 +692,12 @@ const FULL_MENU = String.raw`╭━━━〔 💒𝐏𝐑𝐈𝐍𝐂𝐄𝐒�
 │  🪭 .2048
 │  🪭 .flappy
 │  🪭 .xo
+│  🪭 .chess
+│  🪭 .ludo
+│  🪭 .sudoku
+│  🪭 .minesweeper
+│  🪭 .memory
+│  🪭 .whack
 │  🪭 .simon
 │  🪭 .connect4
 │  🪭 .wordsearch
