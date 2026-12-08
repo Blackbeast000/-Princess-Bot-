@@ -1,6 +1,7 @@
 import {
   DisconnectReason
 } from "@whiskeysockets/baileys";
+import { rm } from "node:fs/promises";
 
 import {
   config
@@ -1078,8 +1079,25 @@ async function startBlackBeast() {
         ) {
 
           console.log(
-            "❌ Session logged out."
+            "❌ WhatsApp session logged out. Clearing invalid saved credentials so a fresh pairing can be requested."
           );
+
+          const sessionPath = process.env.SESSION_PATH || config.SESSION_PATH || "./auth_info";
+          await rm(sessionPath, { recursive: true, force: true }).catch(error => {
+            console.log("⚠️ Could not clear logged-out session:", error?.message || error);
+          });
+
+          if (!reconnecting) {
+            reconnecting = true;
+            setTimeout(async () => {
+              reconnecting = false;
+              try {
+                await startBlackBeast();
+              } catch (error) {
+                console.log("❌ Fresh WhatsApp startup error:", error?.message || error);
+              }
+            }, 2500);
+          }
 
           return;
         }
