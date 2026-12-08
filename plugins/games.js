@@ -10,7 +10,7 @@ const BASE_URL = () => {
 
 const gameCommands = [
   ["games","menu"],["gamelist","menu"],
-  ["galaxy","galaxy"],["galaxydefender","galaxy"],["princessblocks","princessblocks"],["royalpong","royalpong"],["royalpong","royalpong"],["invadersdeluxe","invadersdeluxe"],["archery","archery"],["princessarchery","archery"],["fruitslicer","fruitslicer"],
+  ["galaxy","galaxy"],["galaxydefender","galaxy"],["princessblocks","princessblocks"],["royalpong","royalpong"],["invadersdeluxe","invadersdeluxe"],["archery","archery"],["princessarchery","archery"],["fruitslicer","fruitslicer"],
   ["tictactoe","tictactoe"],["ttt","tictactoe"],["tttmove","tictactoe"],["xo","tictactoe"],
   ["numguess","number"],["numbergame","number"],["guess","number"],
   ["rps","rps"],["rpsgame","rps"],
