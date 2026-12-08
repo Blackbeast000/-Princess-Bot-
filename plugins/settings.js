@@ -67,6 +67,26 @@ register("setname", "Change the bot display name used by the bot", async ({ sock
   return send(sock, message, "🎀 𝐁𝐎𝐓 𝐍𝐀𝐌𝐄 𝐔𝐏𝐃𝐀𝐓𝐄𝐃 !\n\n" + name);
 });
 
+register("setownername", "Change the owner display name shown in the menu", async ({ sock, message, args }) => {
+  const name = args.join(" ").trim();
+  if (!name) throw new Error("Usage: .setownername Your display name");
+  save("ownerName", name);
+  return send(sock, message, "👒 𝐎𝐖𝐍𝐄𝐑 𝐍𝐀𝐌𝐄 𝐔𝐏𝐃𝐀𝐓𝐄𝐃 ! 🎀\\n\\n" + name);
+});
+
+register("setmenuimage", "Set or clear the menu image URL", async ({ sock, message, args }) => {
+  const value = args.join(" ").trim();
+  if (!value || ["off", "none", "clear"].includes(value.toLowerCase())) {
+    save("menuImage", "");
+    return send(sock, message, "🎀 𝐌𝐄𝐍𝐔 𝐈𝐌𝐀𝐆𝐄 𝐂𝐋𝐄𝐀𝐑𝐄𝐃 !\\n\\nPrincess Bot will send the menu as text.");
+  }
+  let url;
+  try { url = new URL(value); } catch { throw new Error("Usage: .setmenuimage https://your-image-url.jpg OR .setmenuimage off"); }
+  if (!["http:", "https:"].includes(url.protocol)) throw new Error("Menu image must be an HTTP or HTTPS URL.");
+  save("menuImage", url.toString());
+  return send(sock, message, "💒 𝐌𝐄𝐍𝐔 𝐈𝐌𝐀𝐆𝐄 𝐒𝐀𝐕𝐄𝐃 ! 🎀\\n\\nUse .menu to preview it. If the image URL is inaccessible, Princess will fall back to the text menu.");
+});
+
 register("setowner", "Change the bot owner number", async ({ sock, message, args }) => {
   const number = String(args[0] || "").replace(/[^0-9]/g, "");
   if (number.length < 7 || number.length > 15) {
