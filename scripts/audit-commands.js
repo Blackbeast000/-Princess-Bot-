@@ -1,4 +1,4 @@
-import { readdir, readFile } from "node:fs/promises";
+import { readdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 
 const root = process.cwd();
@@ -24,7 +24,7 @@ const pluginFiles = await filesUnder(pluginRoot);
 
 for (const file of pluginFiles) {
   const source = await readFile(file, "utf8");
-  for (const match of source.matchAll(/registerCommand\\s*\\(\\s*\\{[\\s\\S]*?\\bname\\s*:\\s*["'`]([a-z0-9_-]+)["'`][\\s\\S]*?\\}\\s*,/g)) {
+  for (const match of source.matchAll(/registerCommand\\s*\\(\\s*\\{[\\s\\S]*?\\bname\\s*:\\s*["'\`]([a-z0-9_-]+)["'\`][\\s\\S]*?\\}\\s*,/g)) {
     const name = match[1].toLowerCase();
     registrations.set(name, [...(registrations.get(name) || []), file.replace(root + "/", "")]);
   }
@@ -37,23 +37,23 @@ const unlisted = [...registered].filter(name => !menuCommands.has(name)).sort();
 
 console.log("\\nPRINCESS BOT COMMAND AUDIT");
 console.log("==========================");
-console.log(`Menu commands detected: ${menuCommands.size}`);
-console.log(`Registered command names detected: ${registered.size}`);
-console.log(`Menu commands without a direct registration: ${missing.length}`);
-console.log(`Duplicate registrations: ${duplicates.length}`);
-console.log(`Registered commands not listed in menu: ${unlisted.length}`);
+console.log(\`Menu commands detected: \${menuCommands.size}\`);
+console.log(\`Registered command names detected: \${registered.size}\`);
+console.log(\`Menu commands without a direct registration: \${missing.length}\`);
+console.log(\`Duplicate registrations: \${duplicates.length}\`);
+console.log(\`Registered commands not listed in menu: \${unlisted.length}\`);
 
 if (missing.length) {
   console.log("\\nMISSING FROM PLUGINS:");
-  for (const name of missing) console.log(`  .${name}`);
+  for (const name of missing) console.log(\`  .\${name}\`);
 }
 if (duplicates.length) {
   console.log("\\nDUPLICATE REGISTRATIONS (needs handler review):");
-  for (const [name, owners] of duplicates) console.log(`  .${name}: ${owners.join(", ")}`);
+  for (const [name, owners] of duplicates) console.log(\`  .\${name}: \${owners.join(", ")}\`);
 }
 if (unlisted.length) {
   console.log("\\nREGISTERED BUT NOT IN MENU:");
-  for (const name of unlisted) console.log(`  .${name}`);
+  for (const name of unlisted) console.log(\`  .\${name}\`);
 }
 
 const report = {
@@ -64,7 +64,5 @@ const report = {
   duplicates: Object.fromEntries(duplicates),
   unlisted
 };
-await import("node:fs/promises").then(({ writeFile }) =>
-  writeFile(join(root, "command-audit.json"), JSON.stringify(report, null, 2))
-);
+await writeFile(join(root, "command-audit.json"), JSON.stringify(report, null, 2));
 console.log("\\nSaved report: command-audit.json");
