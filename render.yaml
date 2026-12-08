@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: princess-bot-api
+    name: princess-bot-api-ld2f
     runtime: node
     repo: https://github.com/Blackbeast000/-Princess-Bot-.git
     branch: main
@@ -27,9 +27,9 @@ services:
       - key: PHONE_NUMBER
         sync: false
       - key: PAIRING_SITE_ORIGIN
-        value: https://princess-pairing-portal.onrender.com
+        value: https://princess-pairing-portal-ld2f.onrender.com
       - key: GAME_SITE_URL
-        value: https://princess-bot-api.onrender.com
+        value: https://princess-bot-api-ld2f.onrender.com
       - key: GROQ_API_KEY
         sync: false
       - key: POLLINATIONS_API_KEY
@@ -46,7 +46,7 @@ services:
         sync: false
 
   - type: web
-    name: princess-pairing-portal
+    name: princess-pairing-portal-ld2f
     runtime: static
     repo: https://github.com/Blackbeast000/-princess-pairing-site.git
     branch: main
