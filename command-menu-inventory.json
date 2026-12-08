@@ -1,0 +1,2287 @@
+{
+  "source": "plugins/menu.js FULL_MENU",
+  "menuOccurrences": 620,
+  "uniqueCommands": 570,
+  "commands": [
+    {
+      "name": "sticker",
+      "category": "𝐌𝐄𝐃𝐈𝐀 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "stickervid",
+      "category": "𝐌𝐄𝐃𝐈𝐀 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "toimage",
+      "category": "𝐌𝐄𝐃𝐈𝐀 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "tovideo",
+      "category": "𝐌𝐄𝐃𝐈𝐀 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "toaudio",
+      "category": "𝐌𝐄𝐃𝐈𝐀 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "tovoice",
+      "category": "𝐌𝐄𝐃𝐈𝐀 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "tourl",
+      "category": "𝐌𝐄𝐃𝐈𝐀 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "togif",
+      "category": "𝐌𝐄𝐃𝐈𝐀 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "todoc",
+      "category": "𝐌𝐄𝐃𝐈𝐀 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "toview",
+      "category": "𝐌𝐄𝐃𝐈𝐀 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "toviewonce",
+      "category": "𝐌𝐄𝐃𝐈𝐀 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "vv",
+      "category": "𝐌𝐄𝐃𝐈𝐀 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "ok",
+      "category": "𝐌𝐄𝐃𝐈𝐀 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "vv2",
+      "category": "𝐌𝐄𝐃𝐈𝐀 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "take",
+      "category": "𝐌𝐄𝐃𝐈𝐀 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "mediatag",
+      "category": "𝐌𝐄𝐃𝐈𝐀 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "removebg",
+      "category": "𝐌𝐄𝐃𝐈𝐀 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "imgtext",
+      "category": "𝐌𝐄𝐃𝐈𝐀 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "ocr",
+      "category": "𝐌𝐄𝐃𝐈𝐀 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "wm",
+      "category": "𝐌𝐄𝐃𝐈𝐀 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "sub",
+      "category": "𝐌𝐄𝐃𝐈𝐀 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "subtitle",
+      "category": "𝐌𝐄𝐃𝐈𝐀 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "mtovideo",
+      "category": "𝐌𝐄𝐃𝐈𝐀 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "couplepp",
+      "category": "𝐌𝐄𝐃𝐈𝐀 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "steal",
+      "category": "𝐌𝐄𝐃𝐈𝐀 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "del",
+      "category": "𝐌𝐄𝐃𝐈𝐀 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "delete",
+      "category": "𝐌𝐄𝐃𝐈𝐀 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "forward",
+      "category": "𝐌𝐄𝐃𝐈𝐀 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "volaudio",
+      "category": "𝐌𝐄𝐃𝐈𝐀 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "volvideo",
+      "category": "𝐌𝐄𝐃𝐈𝐀 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "stickerinfo",
+      "category": "𝐒𝐓𝐈𝐂𝐊𝐄𝐑 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "txtsticker",
+      "category": "𝐒𝐓𝐈𝐂𝐊𝐄𝐑 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "tgsticker",
+      "category": "𝐒𝐓𝐈𝐂𝐊𝐄𝐑 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "album",
+      "category": "𝐒𝐓𝐈𝐂𝐊𝐄𝐑 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "owner",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "ping",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "runtime",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "profile",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "support",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "feedback",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "alive",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "setalive",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "setsudo",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "delsudo",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "listsudo",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "block",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "unblock",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "listblocked",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "setpp",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "delpp",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "setppname",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "setbio",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "getpp",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "getname",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "pinchat",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "unpinchat",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "join",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "joinch",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "leave",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "broadcast",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "broadcast2",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "save",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "sendgclink",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "reactch",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "idch",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "checkidch",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "autotyping",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "autorecording",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "autoread",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "autoviewstatus",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "alwaysonline",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "autoreact",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "anticall",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "listgc",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "totalcmd",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "totalmembers",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "membercount",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "mblock",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "mbsearch",
+      "category": "𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "setprefix",
+      "category": "𝐁𝐎𝐓 𝐒𝐄𝐓𝐓𝐈𝐍𝐆𝐒"
+    },
+    {
+      "name": "public",
+      "category": "𝐁𝐎𝐓 𝐒𝐄𝐓𝐓𝐈𝐍𝐆𝐒"
+    },
+    {
+      "name": "private",
+      "category": "𝐁𝐎𝐓 𝐒𝐄𝐓𝐓𝐈𝐍𝐆𝐒"
+    },
+    {
+      "name": "setname",
+      "category": "𝐁𝐎𝐓 𝐒𝐄𝐓𝐓𝐈𝐍𝐆𝐒"
+    },
+    {
+      "name": "setownername",
+      "category": "𝐁𝐎𝐓 𝐒𝐄𝐓𝐓𝐈𝐍𝐆𝐒"
+    },
+    {
+      "name": "setowner",
+      "category": "𝐁𝐎𝐓 𝐒𝐄𝐓𝐓𝐈𝐍𝐆𝐒"
+    },
+    {
+      "name": "setmenuimage",
+      "category": "𝐁𝐎𝐓 𝐒𝐄𝐓𝐓𝐈𝐍𝐆𝐒"
+    },
+    {
+      "name": "setwelcome",
+      "category": "𝐁𝐎𝐓 𝐒𝐄𝐓𝐓𝐈𝐍𝐆𝐒"
+    },
+    {
+      "name": "setgoodbye",
+      "category": "𝐁𝐎𝐓 𝐒𝐄𝐓𝐓𝐈𝐍𝐆𝐒"
+    },
+    {
+      "name": "modstatus",
+      "category": "𝐁𝐎𝐓 𝐒𝐄𝐓𝐓𝐈𝐍𝐆𝐒"
+    },
+    {
+      "name": "modsettings",
+      "category": "𝐁𝐎𝐓 𝐒𝐄𝐓𝐓𝐈𝐍𝐆𝐒"
+    },
+    {
+      "name": "togcstatus",
+      "category": "𝐒𝐓𝐀𝐓𝐔𝐒 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "totgstatus2",
+      "category": "𝐒𝐓𝐀𝐓𝐔𝐒 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "poststatus",
+      "category": "𝐒𝐓𝐀𝐓𝐔𝐒 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "mstatus",
+      "category": "𝐒𝐓𝐀𝐓𝐔𝐒 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "groupstatus",
+      "category": "𝐒𝐓𝐀𝐓𝐔𝐒 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "kick",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "add",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "promote",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "demote",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "promoteall",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "demoteall",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "demotealladmins",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "kickall",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "findfriends",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "ban",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "unban",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "listban",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "warn",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "unwarn",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "listwarn",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "resetwarns",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "autolink",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "mtag",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "tagall",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "hidetag",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "tagadmins",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "announce",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "open",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "close",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "opentime",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "closetime",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "setgcname",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "setgcdesc",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "setgcpp",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "delgcpp",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "getlink",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "revoke",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "acceptall",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "rejectall",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "gcinfo",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "mention",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "grouptag",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "groupid",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "listmembers",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "admins",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "pin",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "unpin",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "poll",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "creategc",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "left",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "find",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "listactive",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐂𝐎𝐌𝐌𝐀𝐍𝐃𝐒"
+    },
+    {
+      "name": "mute-gc",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐌𝐀𝐍𝐀𝐆𝐄𝐌𝐄𝐍𝐓"
+    },
+    {
+      "name": "unmute-gc",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐌𝐀𝐍𝐀𝐆𝐄𝐌𝐄𝐍𝐓"
+    },
+    {
+      "name": "announcement",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐌𝐀𝐍𝐀𝐆𝐄𝐌𝐄𝐍𝐓"
+    },
+    {
+      "name": "report",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐌𝐀𝐍𝐀𝐆𝐄𝐌𝐄𝐍𝐓"
+    },
+    {
+      "name": "event",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐌𝐀𝐍𝐀𝐆𝐄𝐌𝐄𝐍𝐓"
+    },
+    {
+      "name": "eventinfo",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐌𝐀𝐍𝐀𝐆𝐄𝐌𝐄𝐍𝐓"
+    },
+    {
+      "name": "online",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐌𝐀𝐍𝐀𝐆𝐄𝐌𝐄𝐍𝐓"
+    },
+    {
+      "name": "contact",
+      "category": "𝐆𝐑𝐎𝐔𝐏 𝐌𝐀𝐍𝐀𝐆𝐄𝐌𝐄𝐍𝐓"
+    },
+    {
+      "name": "antilink",
+      "category": "𝐏𝐑𝐎𝐓𝐄𝐂𝐓𝐈𝐎𝐍 𝐒𝐘𝐒𝐓𝐄𝐌"
+    },
+    {
+      "name": "antifwd",
+      "category": "𝐏𝐑𝐎𝐓𝐄𝐂𝐓𝐈𝐎𝐍 𝐒𝐘𝐒𝐓𝐄𝐌"
+    },
+    {
+      "name": "antibot",
+      "category": "𝐏𝐑𝐎𝐓𝐄𝐂𝐓𝐈𝐎𝐍 𝐒𝐘𝐒𝐓𝐄𝐌"
+    },
+    {
+      "name": "antigroupmention",
+      "category": "𝐏𝐑𝐎𝐓𝐄𝐂𝐓𝐈𝐎𝐍 𝐒𝐘𝐒𝐓𝐄𝐌"
+    },
+    {
+      "name": "antispam",
+      "category": "𝐏𝐑𝐎𝐓𝐄𝐂𝐓𝐈𝐎𝐍 𝐒𝐘𝐒𝐓𝐄𝐌"
+    },
+    {
+      "name": "antitag",
+      "category": "𝐏𝐑𝐎𝐓𝐄𝐂𝐓𝐈𝐎𝐍 𝐒𝐘𝐒𝐓𝐄𝐌"
+    },
+    {
+      "name": "antibadword",
+      "category": "𝐏𝐑𝐎𝐓𝐄𝐂𝐓𝐈𝐎𝐍 𝐒𝐘𝐒𝐓𝐄𝐌"
+    },
+    {
+      "name": "antibadwords",
+      "category": "𝐏𝐑𝐎𝐓𝐄𝐂𝐓𝐈𝐎𝐍 𝐒𝐘𝐒𝐓𝐄𝐌"
+    },
+    {
+      "name": "antipromote",
+      "category": "𝐏𝐑𝐎𝐓𝐄𝐂𝐓𝐈𝐎𝐍 𝐒𝐘𝐒𝐓𝐄𝐌"
+    },
+    {
+      "name": "antidemote",
+      "category": "𝐏𝐑𝐎𝐓𝐄𝐂𝐓𝐈𝐎𝐍 𝐒𝐘𝐒𝐓𝐄𝐌"
+    },
+    {
+      "name": "flood",
+      "category": "𝐏𝐑𝐎𝐓𝐄𝐂𝐓𝐈𝐎𝐍 𝐒𝐘𝐒𝐓𝐄𝐌"
+    },
+    {
+      "name": "antidelete",
+      "category": "𝐏𝐑𝐎𝐓𝐄𝐂𝐓𝐈𝐎𝐍 𝐒𝐘𝐒𝐓𝐄𝐌"
+    },
+    {
+      "name": "antigroupstatus",
+      "category": "𝐏𝐑𝐎𝐓𝐄𝐂𝐓𝐈𝐎𝐍 𝐒𝐘𝐒𝐓𝐄𝐌"
+    },
+    {
+      "name": "onlyadminpost",
+      "category": "𝐏𝐑𝐎𝐓𝐄𝐂𝐓𝐈𝐎𝐍 𝐒𝐘𝐒𝐓𝐄𝐌"
+    },
+    {
+      "name": "button",
+      "category": "𝐈𝐍𝐓𝐄𝐑𝐀𝐂𝐓𝐈𝐕𝐄 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "list",
+      "category": "𝐈𝐍𝐓𝐄𝐑𝐀𝐂𝐓𝐈𝐕𝐄 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "edit",
+      "category": "𝐈𝐍𝐓𝐄𝐑𝐀𝐂𝐓𝐈𝐕𝐄 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "keep",
+      "category": "𝐈𝐍𝐓𝐄𝐑𝐀𝐂𝐓𝐈𝐕𝐄 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "fwdviewonce",
+      "category": "𝐈𝐍𝐓𝐄𝐑𝐀𝐂𝐓𝐈𝐕𝐄 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "reactto",
+      "category": "𝐈𝐍𝐓𝐄𝐑𝐀𝐂𝐓𝐈𝐕𝐄 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "pollresults",
+      "category": "𝐈𝐍𝐓𝐄𝐑𝐀𝐂𝐓𝐈𝐕𝐄 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "mich-meme",
+      "category": "𝐈𝐌𝐀𝐆𝐄 𝐏𝐑𝐎𝐂𝐄𝐒𝐒𝐈𝐍𝐆"
+    },
+    {
+      "name": "quoteimg",
+      "category": "𝐈𝐌𝐀𝐆𝐄 𝐏𝐑𝐎𝐂𝐄𝐒𝐒𝐈𝐍𝐆"
+    },
+    {
+      "name": "crop",
+      "category": "𝐈𝐌𝐀𝐆𝐄 𝐏𝐑𝐎𝐂𝐄𝐒𝐒𝐈𝐍𝐆"
+    },
+    {
+      "name": "resize",
+      "category": "𝐈𝐌𝐀𝐆𝐄 𝐏𝐑𝐎𝐂𝐄𝐒𝐒𝐈𝐍𝐆"
+    },
+    {
+      "name": "filter",
+      "category": "𝐈𝐌𝐀𝐆𝐄 𝐏𝐑𝐎𝐂𝐄𝐒𝐒𝐈𝐍𝐆"
+    },
+    {
+      "name": "wanted",
+      "category": "𝐈𝐌𝐀𝐆𝐄 𝐏𝐑𝐎𝐂𝐄𝐒𝐒𝐈𝐍𝐆"
+    },
+    {
+      "name": "wasted",
+      "category": "𝐈𝐌𝐀𝐆𝐄 𝐏𝐑𝐎𝐂𝐄𝐒𝐒𝐈𝐍𝐆"
+    },
+    {
+      "name": "jail",
+      "category": "𝐈𝐌𝐀𝐆𝐄 𝐏𝐑𝐎𝐂𝐄𝐒𝐒𝐈𝐍𝐆"
+    },
+    {
+      "name": "invert",
+      "category": "𝐈𝐌𝐀𝐆𝐄 𝐏𝐑𝐎𝐂𝐄𝐒𝐒𝐈𝐍𝐆"
+    },
+    {
+      "name": "rainbow",
+      "category": "𝐄𝐏𝐇𝐎𝐓𝐎 𝐄𝐅𝐅𝐄𝐂𝐓𝐒"
+    },
+    {
+      "name": "hd",
+      "category": "𝐈𝐌𝐀𝐆𝐄 𝐏𝐑𝐎𝐂𝐄𝐒𝐒𝐈𝐍𝐆"
+    },
+    {
+      "name": "enhance",
+      "category": "𝐈𝐌𝐀𝐆𝐄 𝐏𝐑𝐎𝐂𝐄𝐒𝐒𝐈𝐍𝐆"
+    },
+    {
+      "name": "carbon",
+      "category": "𝐈𝐌𝐀𝐆𝐄 𝐏𝐑𝐎𝐂𝐄𝐒𝐒𝐈𝐍𝐆"
+    },
+    {
+      "name": "brat",
+      "category": "𝐈𝐌𝐀𝐆𝐄 𝐏𝐑𝐎𝐂𝐄𝐒𝐒𝐈𝐍𝐆"
+    },
+    {
+      "name": "say",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "translate",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "tr",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "style",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "fancy",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "readmore",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "calc",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "timezone",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "botinfo",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "sessioninfo",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "status",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "calculator",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "morse",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "morsecode",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "ssweb",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "screenshot",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "imgur",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "get",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "checkweb",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "urlinfo",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "linkinfo",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "passcheck",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "passwordcheck",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "getdevice",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "archive",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "unarchive",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "setcmd",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "delcmd",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "listcmd",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "tts",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "speak",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "whois",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "app",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "dl",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "flip",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "reset",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "top",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "scores",
+      "category": "𝐒𝐏𝐎𝐑𝐓𝐒 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "pay",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "bet",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "rch",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "img",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "describe",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "qrcode",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "readqr",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "shorturl",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "pdftotext",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "advice",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "colorinfo",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "genderpredict",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "zipcode",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "aidetect",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "forecast",
+      "category": "𝐔𝐓𝐈𝐋𝐈𝐓𝐘 𝐓𝐎𝐎𝐋𝐒"
+    },
+    {
+      "name": "google",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "gsearch",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "wiki",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "wikipedia",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "npmsearch",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "npmstalk",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "pinterest",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "pixabay",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "gimage",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "dictionary",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "define",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "moviesearch",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "movieinfo",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "imdb",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "moviedb",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "recipe",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "weather",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "wth",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "wx",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "ipinfo",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "track-ip",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "myip",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "bible",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "quran",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "element",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "shazam",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "horoscope",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "tiktokstalk",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "igstalk",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "ytstalk",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "fbstalk",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "twstalk",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "wastalk",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "inspiration",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "nasaphoto",
+      "category": "𝐅𝐔𝐍 𝐅𝐀𝐂𝐓𝐒 & 𝐈𝐍𝐅𝐎 ⛄"
+    },
+    {
+      "name": "apod",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "news",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "randomfact",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "rfact",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "mfact",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "numberfact",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "asteroid",
+      "category": "𝐅𝐔𝐍 𝐅𝐀𝐂𝐓𝐒 & 𝐈𝐍𝐅𝐎 ⛄"
+    },
+    {
+      "name": "waifu",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "ero",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "artwork",
+      "category": "𝐅𝐔𝐍 𝐅𝐀𝐂𝐓𝐒 & 𝐈𝐍𝐅𝐎 ⛄"
+    },
+    {
+      "name": "musicinfo",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "michsearch",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "wallpaper",
+      "category": "𝐒𝐄𝐀𝐑𝐂𝐇 𝐄𝐍𝐆𝐈𝐍𝐄"
+    },
+    {
+      "name": "truth",
+      "category": "𝐅𝐔𝐍 & 𝐒𝐎𝐂𝐈𝐀𝐋"
+    },
+    {
+      "name": "dare",
+      "category": "𝐅𝐔𝐍 & 𝐒𝐎𝐂𝐈𝐀𝐋"
+    },
+    {
+      "name": "wyr",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "wouldyou",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "ship",
+      "category": "𝐅𝐔𝐍 & 𝐒𝐎𝐂𝐈𝐀𝐋"
+    },
+    {
+      "name": "riddle",
+      "category": "𝐅𝐔𝐍 & 𝐒𝐎𝐂𝐈𝐀𝐋"
+    },
+    {
+      "name": "pickupline",
+      "category": "𝐅𝐔𝐍 & 𝐒𝐎𝐂𝐈𝐀𝐋"
+    },
+    {
+      "name": "rizz",
+      "category": "𝐅𝐔𝐍 & 𝐒𝐎𝐂𝐈𝐀𝐋"
+    },
+    {
+      "name": "insult",
+      "category": "𝐅𝐔𝐍 & 𝐒𝐎𝐂𝐈𝐀𝐋"
+    },
+    {
+      "name": "simi",
+      "category": "𝐅𝐔𝐍 & 𝐒𝐎𝐂𝐈𝐀𝐋"
+    },
+    {
+      "name": "catfact",
+      "category": "𝐅𝐔𝐍 & 𝐒𝐎𝐂𝐈𝐀𝐋"
+    },
+    {
+      "name": "catpic",
+      "category": "𝐅𝐔𝐍 & 𝐒𝐎𝐂𝐈𝐀𝐋"
+    },
+    {
+      "name": "dogpic",
+      "category": "𝐅𝐔𝐍 & 𝐒𝐎𝐂𝐈𝐀𝐋"
+    },
+    {
+      "name": "emojimix",
+      "category": "𝐅𝐔𝐍 & 𝐒𝐎𝐂𝐈𝐀𝐋"
+    },
+    {
+      "name": "emix",
+      "category": "𝐅𝐔𝐍 & 𝐒𝐎𝐂𝐈𝐀𝐋"
+    },
+    {
+      "name": "meme",
+      "category": "𝐅𝐔𝐍 & 𝐒𝐎𝐂𝐈𝐀𝐋"
+    },
+    {
+      "name": "joke",
+      "category": "𝐅𝐔𝐍 & 𝐒𝐎𝐂𝐈𝐀𝐋"
+    },
+    {
+      "name": "jokeplus",
+      "category": "𝐅𝐔𝐍 & 𝐒𝐎𝐂𝐈𝐀𝐋"
+    },
+    {
+      "name": "dadjoke",
+      "category": "𝐅𝐔𝐍 & 𝐒𝐎𝐂𝐈𝐀𝐋"
+    },
+    {
+      "name": "chucknorris",
+      "category": "𝐅𝐔𝐍 𝐅𝐀𝐂𝐓𝐒 & 𝐈𝐍𝐅𝐎 ⛄"
+    },
+    {
+      "name": "breakingbad",
+      "category": "𝐅𝐔𝐍 & 𝐒𝐎𝐂𝐈𝐀𝐋"
+    },
+    {
+      "name": "fact",
+      "category": "𝐅𝐔𝐍 & 𝐒𝐎𝐂𝐈𝐀𝐋"
+    },
+    {
+      "name": "quote",
+      "category": "𝐅𝐔𝐍 & 𝐒𝐎𝐂𝐈𝐀𝐋"
+    },
+    {
+      "name": "numbergame",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "fortune",
+      "category": "𝐅𝐔𝐍 & 𝐒𝐎𝐂𝐈𝐀𝐋"
+    },
+    {
+      "name": "tarot",
+      "category": "𝐅𝐔𝐍 & 𝐒𝐎𝐂𝐈𝐀𝐋"
+    },
+    {
+      "name": "battle",
+      "category": "𝐅𝐔𝐍 & 𝐒𝐎𝐂𝐈𝐀𝐋"
+    },
+    {
+      "name": "economy",
+      "category": "𝐄𝐂𝐎𝐍𝐎𝐌𝐘 𝐒𝐘𝐒𝐓𝐄𝐌"
+    },
+    {
+      "name": "bal",
+      "category": "𝐄𝐂𝐎𝐍𝐎𝐌𝐘 𝐒𝐘𝐒𝐓𝐄𝐌"
+    },
+    {
+      "name": "balance",
+      "category": "𝐄𝐂𝐎𝐍𝐎𝐌𝐘 𝐒𝐘𝐒𝐓𝐄𝐌"
+    },
+    {
+      "name": "wallet",
+      "category": "𝐄𝐂𝐎𝐍𝐎𝐌𝐘 𝐒𝐘𝐒𝐓𝐄𝐌"
+    },
+    {
+      "name": "daily",
+      "category": "𝐄𝐂𝐎𝐍𝐎𝐌𝐘 𝐒𝐘𝐒𝐓𝐄𝐌"
+    },
+    {
+      "name": "work",
+      "category": "𝐄𝐂𝐎𝐍𝐎𝐌𝐘 𝐒𝐘𝐒𝐓𝐄𝐌"
+    },
+    {
+      "name": "deposit",
+      "category": "𝐄𝐂𝐎𝐍𝐎𝐌𝐘 𝐒𝐘𝐒𝐓𝐄𝐌"
+    },
+    {
+      "name": "withdraw",
+      "category": "𝐄𝐂𝐎𝐍𝐎𝐌𝐘 𝐒𝐘𝐒𝐓𝐄𝐌"
+    },
+    {
+      "name": "give",
+      "category": "𝐄𝐂𝐎𝐍𝐎𝐌𝐘 𝐒𝐘𝐒𝐓𝐄𝐌"
+    },
+    {
+      "name": "rob",
+      "category": "𝐄𝐂𝐎𝐍𝐎𝐌𝐘 𝐒𝐘𝐒𝐓𝐄𝐌"
+    },
+    {
+      "name": "gamble",
+      "category": "𝐄𝐂𝐎𝐍𝐎𝐌𝐘 𝐒𝐘𝐒𝐓𝐄𝐌"
+    },
+    {
+      "name": "lb",
+      "category": "𝐄𝐂𝐎𝐍𝐎𝐌𝐘 𝐒𝐘𝐒𝐓𝐄𝐌"
+    },
+    {
+      "name": "leaderboard",
+      "category": "𝐄𝐂𝐎𝐍𝐎𝐌𝐘 𝐒𝐘𝐒𝐓𝐄𝐌"
+    },
+    {
+      "name": "shop",
+      "category": "𝐄𝐂𝐎𝐍𝐎𝐌𝐘 𝐒𝐘𝐒𝐓𝐄𝐌"
+    },
+    {
+      "name": "buy",
+      "category": "𝐄𝐂𝐎𝐍𝐎𝐌𝐘 𝐒𝐘𝐒𝐓𝐄𝐌"
+    },
+    {
+      "name": "inv",
+      "category": "𝐄𝐂𝐎𝐍𝐎𝐌𝐘 𝐒𝐘𝐒𝐓𝐄𝐌"
+    },
+    {
+      "name": "inventory",
+      "category": "𝐄𝐂𝐎𝐍𝐎𝐌𝐘 𝐒𝐘𝐒𝐓𝐄𝐌"
+    },
+    {
+      "name": "crime",
+      "category": "𝐄𝐂𝐎𝐍𝐎𝐌𝐘 𝐒𝐘𝐒𝐓𝐄𝐌"
+    },
+    {
+      "name": "hunt",
+      "category": "𝐄𝐂𝐎𝐍𝐎𝐌𝐘 𝐒𝐘𝐒𝐓𝐄𝐌"
+    },
+    {
+      "name": "fish",
+      "category": "𝐄𝐂𝐎𝐍𝐎𝐌𝐘 𝐒𝐘𝐒𝐓𝐄𝐌"
+    },
+    {
+      "name": "mine",
+      "category": "𝐄𝐂𝐎𝐍𝐎𝐌𝐘 𝐒𝐘𝐒𝐓𝐄𝐌"
+    },
+    {
+      "name": "level",
+      "category": "𝐄𝐂𝐎𝐍𝐎𝐌𝐘 𝐒𝐘𝐒𝐓𝐄𝐌"
+    },
+    {
+      "name": "ecoinfo",
+      "category": "𝐄𝐂𝐎𝐍𝐎𝐌𝐘 𝐒𝐘𝐒𝐓𝐄𝐌"
+    },
+    {
+      "name": "bail",
+      "category": "𝐄𝐂𝐎𝐍𝐎𝐌𝐘 𝐒𝐘𝐒𝐓𝐄𝐌"
+    },
+    {
+      "name": "animenews",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "animewlp",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "animewallpaper",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "animechar",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "animerec",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "animesearch",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "animequote",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "digimon",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "hug",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "kiss",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "kill",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "slap",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "pat",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "lick",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "bite",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "yeet",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "bully",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "bonk",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "wink",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "poke",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "nom",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "smile",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "wave",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "blush",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "dance",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "cry",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "happy",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "laugh",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "angry",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "cuddle",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "highfive",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "shoot",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "sleep",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "awoo",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "smug",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "glomp",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "cringe",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "handhold",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "shinobu",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "fox",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "koala",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "bird",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "panda",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "dog",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "cat",
+      "category": "𝐀𝐍𝐈𝐌𝐄 & 𝐆𝐈𝐅"
+    },
+    {
+      "name": "ephotolist",
+      "category": "𝐄𝐏𝐇𝐎𝐓𝐎 𝐄𝐅𝐅𝐄𝐂𝐓𝐒"
+    },
+    {
+      "name": "ephotostyles",
+      "category": "𝐄𝐏𝐇𝐎𝐓𝐎 𝐄𝐅𝐅𝐄𝐂𝐓𝐒"
+    },
+    {
+      "name": "glitchtext",
+      "category": "𝐄𝐏𝐇𝐎𝐓𝐎 𝐄𝐅𝐅𝐄𝐂𝐓𝐒"
+    },
+    {
+      "name": "cyberpunk",
+      "category": "𝐄𝐏𝐇𝐎𝐓𝐎 𝐄𝐅𝐅𝐄𝐂𝐓𝐒"
+    },
+    {
+      "name": "neonmetal",
+      "category": "𝐄𝐏𝐇𝐎𝐓𝐎 𝐄𝐅𝐅𝐄𝐂𝐓𝐒"
+    },
+    {
+      "name": "gaminglogo",
+      "category": "𝐄𝐏𝐇𝐎𝐓𝐎 𝐄𝐅𝐅𝐄𝐂𝐓𝐒"
+    },
+    {
+      "name": "graffiti",
+      "category": "𝐄𝐏𝐇𝐎𝐓𝐎 𝐄𝐅𝐅𝐄𝐂𝐓𝐒"
+    },
+    {
+      "name": "sandwriting",
+      "category": "𝐄𝐏𝐇𝐎𝐓𝐎 𝐄𝐅𝐅𝐄𝐂𝐓𝐒"
+    },
+    {
+      "name": "galaxy",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "matrix",
+      "category": "𝐄𝐏𝐇𝐎𝐓𝐎 𝐄𝐅𝐅𝐄𝐂𝐓𝐒"
+    },
+    {
+      "name": "watercolor",
+      "category": "𝐄𝐏𝐇𝐎𝐓𝐎 𝐄𝐅𝐅𝐄𝐂𝐓𝐒"
+    },
+    {
+      "name": "neonlight",
+      "category": "𝐄𝐏𝐇𝐎𝐓𝐎 𝐄𝐅𝐅𝐄𝐂𝐓𝐒"
+    },
+    {
+      "name": "glitch2",
+      "category": "𝐄𝐏𝐇𝐎𝐓𝐎 𝐄𝐅𝐅𝐄𝐂𝐓𝐒"
+    },
+    {
+      "name": "chalkboard",
+      "category": "𝐄𝐏𝐇𝐎𝐓𝐎 𝐄𝐅𝐅𝐄𝐂𝐓𝐒"
+    },
+    {
+      "name": "goldflag",
+      "category": "𝐄𝐏𝐇𝐎𝐓𝐎 𝐄𝐅𝐅𝐄𝐂𝐓𝐒"
+    },
+    {
+      "name": "smoke",
+      "category": "𝐄𝐏𝐇𝐎𝐓𝐎 𝐄𝐅𝐅𝐄𝐂𝐓𝐒"
+    },
+    {
+      "name": "ice",
+      "category": "𝐄𝐏𝐇𝐎𝐓𝐎 𝐄𝐅𝐅𝐄𝐂𝐓𝐒"
+    },
+    {
+      "name": "underwater",
+      "category": "𝐀𝐔𝐃𝐈𝐎 𝐄𝐅𝐅𝐄𝐂𝐓𝐒"
+    },
+    {
+      "name": "vaporwave",
+      "category": "𝐀𝐔𝐃𝐈𝐎 𝐄𝐅𝐅𝐄𝐂𝐓𝐒"
+    },
+    {
+      "name": "color",
+      "category": "𝐄𝐏𝐇𝐎𝐓𝐎 𝐄𝐅𝐅𝐄𝐂𝐓𝐒"
+    },
+    {
+      "name": "currency",
+      "category": "𝐄𝐏𝐇𝐎𝐓𝐎 𝐄𝐅𝐅𝐄𝐂𝐓𝐒"
+    },
+    {
+      "name": "ask",
+      "category": "𝐀𝐑𝐓𝐈𝐅𝐈𝐂𝐈𝐀𝐋 𝐈𝐍𝐓𝐄𝐋𝐋𝐈𝐆𝐄𝐍𝐂𝐄"
+    },
+    {
+      "name": "ai",
+      "category": "𝐀𝐑𝐓𝐈𝐅𝐈𝐂𝐈𝐀𝐋 𝐈𝐍𝐓𝐄𝐋𝐋𝐈𝐆𝐄𝐍𝐂𝐄"
+    },
+    {
+      "name": "gpt",
+      "category": "𝐀𝐑𝐓𝐈𝐅𝐈𝐂𝐈𝐀𝐋 𝐈𝐍𝐓𝐄𝐋𝐋𝐈𝐆𝐄𝐍𝐂𝐄"
+    },
+    {
+      "name": "codeai",
+      "category": "𝐀𝐑𝐓𝐈𝐅𝐈𝐂𝐈𝐀𝐋 𝐈𝐍𝐓𝐄𝐋𝐋𝐈𝐆𝐄𝐍𝐂𝐄"
+    },
+    {
+      "name": "codegen",
+      "category": "𝐀𝐑𝐓𝐈𝐅𝐈𝐂𝐈𝐀𝐋 𝐈𝐍𝐓𝐄𝐋𝐋𝐈𝐆𝐄𝐍𝐂𝐄"
+    },
+    {
+      "name": "imagine",
+      "category": "𝐀𝐑𝐓𝐈𝐅𝐈𝐂𝐈𝐀𝐋 𝐈𝐍𝐓𝐄𝐋𝐋𝐈𝐆𝐄𝐍𝐂𝐄"
+    },
+    {
+      "name": "imagine-ai",
+      "category": "𝐀𝐑𝐓𝐈𝐅𝐈𝐂𝐈𝐀𝐋 𝐈𝐍𝐓𝐄𝐋𝐋𝐈𝐆𝐄𝐍𝐂𝐄"
+    },
+    {
+      "name": "imagine2",
+      "category": "𝐀𝐑𝐓𝐈𝐅𝐈𝐂𝐈𝐀𝐋 𝐈𝐍𝐓𝐄𝐋𝐋𝐈𝐆𝐄𝐍𝐂𝐄"
+    },
+    {
+      "name": "sdimage",
+      "category": "𝐀𝐑𝐓𝐈𝐅𝐈𝐂𝐈𝐀𝐋 𝐈𝐍𝐓𝐄𝐋𝐋𝐈𝐆𝐄𝐍𝐂𝐄"
+    },
+    {
+      "name": "aiimage",
+      "category": "𝐀𝐑𝐓𝐈𝐅𝐈𝐂𝐈𝐀𝐋 𝐈𝐍𝐓𝐄𝐋𝐋𝐈𝐆𝐄𝐍𝐂𝐄"
+    },
+    {
+      "name": "aiimage2",
+      "category": "𝐀𝐑𝐓𝐈𝐅𝐈𝐂𝐈𝐀𝐋 𝐈𝐍𝐓𝐄𝐋𝐋𝐈𝐆𝐄𝐍𝐂𝐄"
+    },
+    {
+      "name": "aigenimage",
+      "category": "𝐀𝐑𝐓𝐈𝐅𝐈𝐂𝐈𝐀𝐋 𝐈𝐍𝐓𝐄𝐋𝐋𝐈𝐆𝐄𝐍𝐂𝐄"
+    },
+    {
+      "name": "flux",
+      "category": "𝐀𝐑𝐓𝐈𝐅𝐈𝐂𝐈𝐀𝐋 𝐈𝐍𝐓𝐄𝐋𝐋𝐈𝐆𝐄𝐍𝐂𝐄"
+    },
+    {
+      "name": "fluxxmd",
+      "category": "𝐀𝐑𝐓𝐈𝐅𝐈𝐂𝐈𝐀𝐋 𝐈𝐍𝐓𝐄𝐋𝐋𝐈𝐆𝐄𝐍𝐂𝐄"
+    },
+    {
+      "name": "pollinations",
+      "category": "𝐀𝐑𝐓𝐈𝐅𝐈𝐂𝐈𝐀𝐋 𝐈𝐍𝐓𝐄𝐋𝐋𝐈𝐆𝐄𝐍𝐂𝐄"
+    },
+    {
+      "name": "genimage",
+      "category": "𝐀𝐑𝐓𝐈𝐅𝐈𝐂𝐈𝐀𝐋 𝐈𝐍𝐓𝐄𝐋𝐋𝐈𝐆𝐄𝐍𝐂𝐄"
+    },
+    {
+      "name": "nanobananapro",
+      "category": "𝐀𝐑𝐓𝐈𝐅𝐈𝐂𝐈𝐀𝐋 𝐈𝐍𝐓𝐄𝐋𝐋𝐈𝐆𝐄𝐍𝐂𝐄"
+    },
+    {
+      "name": "gen",
+      "category": "𝐀𝐑𝐓𝐈𝐅𝐈𝐂𝐈𝐀𝐋 𝐈𝐍𝐓𝐄𝐋𝐋𝐈𝐆𝐄𝐍𝐂𝐄"
+    },
+    {
+      "name": "generate",
+      "category": "𝐀𝐑𝐓𝐈𝐅𝐈𝐂𝐈𝐀𝐋 𝐈𝐍𝐓𝐄𝐋𝐋𝐈𝐆𝐄𝐍𝐂𝐄"
+    },
+    {
+      "name": "gemini-vision",
+      "category": "𝐀𝐑𝐓𝐈𝐅𝐈𝐂𝐈𝐀𝐋 𝐈𝐍𝐓𝐄𝐋𝐋𝐈𝐆𝐄𝐍𝐂𝐄"
+    },
+    {
+      "name": "chatbot",
+      "category": "𝐀𝐑𝐓𝐈𝐅𝐈𝐂𝐈𝐀𝐋 𝐈𝐍𝐓𝐄𝐋𝐋𝐈𝐆𝐄𝐍𝐂𝐄"
+    },
+    {
+      "name": "summarize",
+      "category": "𝐀𝐑𝐓𝐈𝐅𝐈𝐂𝐈𝐀𝐋 𝐈𝐍𝐓𝐄𝐋𝐋𝐈𝐆𝐄𝐍𝐂𝐄"
+    },
+    {
+      "name": "summary",
+      "category": "𝐀𝐑𝐓𝐈𝐅𝐈𝐂𝐈𝐀𝐋 𝐈𝐍𝐓𝐄𝐋𝐋𝐈𝐆𝐄𝐍𝐂𝐄"
+    },
+    {
+      "name": "tldr",
+      "category": "𝐀𝐑𝐓𝐈𝐅𝐈𝐂𝐈𝐀𝐋 𝐈𝐍𝐓𝐄𝐋𝐋𝐈𝐆𝐄𝐍𝐂𝐄"
+    },
+    {
+      "name": "rewrite",
+      "category": "𝐀𝐑𝐓𝐈𝐅𝐈𝐂𝐈𝐀𝐋 𝐈𝐍𝐓𝐄𝐋𝐋𝐈𝐆𝐄𝐍𝐂𝐄"
+    },
+    {
+      "name": "explain",
+      "category": "𝐀𝐑𝐓𝐈𝐅𝐈𝐂𝐈𝐀𝐋 𝐈𝐍𝐓𝐄𝐋𝐋𝐈𝐆𝐄𝐍𝐂𝐄"
+    },
+    {
+      "name": "bass",
+      "category": "𝐀𝐔𝐃𝐈𝐎 𝐄𝐅𝐅𝐄𝐂𝐓𝐒"
+    },
+    {
+      "name": "blown",
+      "category": "𝐀𝐔𝐃𝐈𝐎 𝐄𝐅𝐅𝐄𝐂𝐓𝐒"
+    },
+    {
+      "name": "deep",
+      "category": "𝐀𝐔𝐃𝐈𝐎 𝐄𝐅𝐅𝐄𝐂𝐓𝐒"
+    },
+    {
+      "name": "robot",
+      "category": "𝐀𝐔𝐃𝐈𝐎 𝐄𝐅𝐅𝐄𝐂𝐓𝐒"
+    },
+    {
+      "name": "tiny",
+      "category": "𝐀𝐔𝐃𝐈𝐎 𝐄𝐅𝐅𝐄𝐂𝐓𝐒"
+    },
+    {
+      "name": "chipmunk",
+      "category": "𝐀𝐔𝐃𝐈𝐎 𝐄𝐅𝐅𝐄𝐂𝐓𝐒"
+    },
+    {
+      "name": "slowed",
+      "category": "𝐀𝐔𝐃𝐈𝐎 𝐄𝐅𝐅𝐄𝐂𝐓𝐒"
+    },
+    {
+      "name": "reverb",
+      "category": "𝐀𝐔𝐃𝐈𝐎 𝐄𝐅𝐅𝐄𝐂𝐓𝐒"
+    },
+    {
+      "name": "nightcore",
+      "category": "𝐀𝐔𝐃𝐈𝐎 𝐄𝐅𝐅𝐄𝐂𝐓𝐒"
+    },
+    {
+      "name": "earrape",
+      "category": "𝐀𝐔𝐃𝐈𝐎 𝐄𝐅𝐅𝐄𝐂𝐓𝐒"
+    },
+    {
+      "name": "echo",
+      "category": "𝐀𝐔𝐃𝐈𝐎 𝐄𝐅𝐅𝐄𝐂𝐓𝐒"
+    },
+    {
+      "name": "telephone",
+      "category": "𝐀𝐔𝐃𝐈𝐎 𝐄𝐅𝐅𝐄𝐂𝐓𝐒"
+    },
+    {
+      "name": "reverse",
+      "category": "𝐀𝐔𝐃𝐈𝐎 𝐄𝐅𝐅𝐄𝐂𝐓𝐒"
+    },
+    {
+      "name": "play",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "song",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "sing",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "music",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "sonu",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "scdlsearch",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "gitclone",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "pinterestdl",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "ytmp3",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "ytmp4",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "ytaudio",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "ytvideo",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "ytsearch",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "tiktok",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "tt",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "tiktokmp3",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "tiktokimg",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "ttsearch",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "ig",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "igdl",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "fbdl",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "scdl",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "soundcloud",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "tw",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "dlall",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "downloadall",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "apk",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "apkdl",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "apkdownload",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "mediafire",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "mfdl",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "pintdl",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "gdrive",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "spotifysearch",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "spsearch",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "spotifydl",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "lyrics",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "lyric",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "lyric2",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "film",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "movie",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "movie2",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "movie2detail",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "moviebox",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "moviedetail",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "movie-dl",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "cinesubz",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "video",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "moviedl",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "seriesdl",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "trending",
+      "category": "𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "livescore",
+      "category": "𝐒𝐏𝐎𝐑𝐓𝐒 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "fixtures",
+      "category": "𝐒𝐏𝐎𝐑𝐓𝐒 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "schedule",
+      "category": "𝐒𝐏𝐎𝐑𝐓𝐒 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "sportnews",
+      "category": "𝐒𝐏𝐎𝐑𝐓𝐒 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "standings",
+      "category": "𝐒𝐏𝐎𝐑𝐓𝐒 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "table",
+      "category": "𝐒𝐏𝐎𝐑𝐓𝐒 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "team",
+      "category": "𝐒𝐏𝐎𝐑𝐓𝐒 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "player",
+      "category": "𝐒𝐏𝐎𝐑𝐓𝐒 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "league",
+      "category": "𝐒𝐏𝐎𝐑𝐓𝐒 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "h2h",
+      "category": "𝐒𝐏𝐎𝐑𝐓𝐒 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "sporttrivia",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "sportanswer",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "transfers",
+      "category": "𝐒𝐏𝐎𝐑𝐓𝐒 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "transfernews",
+      "category": "𝐒𝐏𝐎𝐑𝐓𝐒 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "sportstats",
+      "category": "𝐒𝐏𝐎𝐑𝐓𝐒 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "f1",
+      "category": "𝐒𝐏𝐎𝐑𝐓𝐒 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "nhl",
+      "category": "𝐒𝐏𝐎𝐑𝐓𝐒 𝐂𝐄𝐍𝐓𝐄𝐑"
+    },
+    {
+      "name": "cocktail",
+      "category": "𝐅𝐔𝐍 𝐅𝐀𝐂𝐓𝐒 & 𝐈𝐍𝐅𝐎 ⛄"
+    },
+    {
+      "name": "makeup",
+      "category": "𝐅𝐔𝐍 𝐅𝐀𝐂𝐓𝐒 & 𝐈𝐍𝐅𝐎 ⛄"
+    },
+    {
+      "name": "disney",
+      "category": "𝐅𝐔𝐍 𝐅𝐀𝐂𝐓𝐒 & 𝐈𝐍𝐅𝐎 ⛄"
+    },
+    {
+      "name": "remotejobs",
+      "category": "𝐅𝐔𝐍 𝐅𝐀𝐂𝐓𝐒 & 𝐈𝐍𝐅𝐎 ⛄"
+    },
+    {
+      "name": "games",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "gamelist",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "trivia",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "scramble",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "hangman",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "mathquiz",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "wordchain",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "emojiquiz",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "invaders",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "tetris",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "flappy",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "wordle",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "bubblepop",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "reaction",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "number",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "rps",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "dice",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "coin",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "tictactoe",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "connect4",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "checkers",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "stacktower",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "airhockey",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "ludo",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "ttt",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "tttmove",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "numguess",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "guess",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "answer",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "unscramble",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "hmguess",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "mathans",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "coinflip",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "wcg",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "eqanswer",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "endgame",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "xo",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "chess",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "sudoku",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "minesweeper",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "memory",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "whack",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "simon",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "wordsearch",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "neonbreak",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "princessblocks",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "royalpong",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "invadersdeluxe",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "archery",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "fruitslicer",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "racing",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "snake",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "breakout",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "pong",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "hangmangame",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    },
+    {
+      "name": "rpsgame",
+      "category": "𝐆𝐀𝐌𝐄 𝐙𝐎𝐍𝐄"
+    }
+  ]
+}
