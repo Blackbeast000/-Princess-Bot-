@@ -1184,11 +1184,13 @@ process.on(
    BOOT
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
 
-export async function processSessionMessage(sock, message) {
-  if (await handleGroupStatusProtection(sock, message)) return;
-  if (await handleGroupProtection(sock, message)) return;
-  await backgroundFeatures(sock, message);
-  await handleCommand(sock, message);
+export async function processSessionMessage(sock, message, accountNumber = "") {
+  return withAccountContext(accountNumber, async () => {
+    if (await handleGroupStatusProtection(sock, message)) return;
+    if (await handleGroupProtection(sock, message)) return;
+    await backgroundFeatures(sock, message);
+    await handleCommand(sock, message);
+  });
 }
 
 async function boot() {
