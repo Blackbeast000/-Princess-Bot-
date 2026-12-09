@@ -28,7 +28,8 @@ import {
 
 import {
   settings,
-  saveSettings
+  saveSettings,
+  withAccountContext
 } from "./lib/database.js";
 
 import {
